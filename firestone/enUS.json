@@ -69,7 +69,7 @@
 		"duration": {
 			"min-sec": "{{min}}:{{sec}} min",
 			"hrs-min-short": "{{hrs}}:{{min}} hours",
-			"hrs-min": "{{hrs}} hours {{min}} min",
+			"hrs-min": "{{hrs}}h {{min}}m",
 			"min": "{{min}} min",
 			"sec": "{{sec}} s",
 			"ago": {
@@ -88,7 +88,28 @@
 		"cards": {
 			"stats": "Stats",
 			"back-to-discover": "All Discover cards",
-			"back-to-assemble": "All Assemble cards"
+			"back-to-assemble": "All Assemble cards",
+			"search-card-placeholder": "Search a card…",
+			"class-filter-placeholder": "Class",
+			"no-card-matches": "No card matches these filters",
+			"assemble-base-header": "Base minion · all {{value}}",
+			"assemble-seen-tooltip": "Seen: how often the minion was offered among the base choices",
+			"assemble-show-all": "Show all {{value}} minions",
+			"assemble-show-less": "Show less",
+			"assemble-left-part": "Left part",
+			"assemble-right-part": "Right part",
+			"class-header": "Class",
+			"discover-filters": {
+				"all-costs": "All costs",
+				"cost": "{{value}} mana",
+				"all-rarities": "All rarities",
+				"rarity-common": "Common",
+				"rarity-rare": "Rare",
+				"rarity-epic": "Epic",
+				"rarity-legendary": "Legendary",
+				"all-formats": "All",
+				"standard-only": "Standard only"
+			}
 		},
 		"feature-spotlights": {
 			"bgsEnableDarkGiftOverlay": {
@@ -416,7 +437,8 @@
 				"multiselect-reset-button": "Reset",
 				"hotkey-text": "Show/Hide:",
 				"no-hotkey-assigned": "No hotkey assigned",
-				"close-button-tooltip": "Close the window"
+				"close-button-tooltip": "Close the window",
+				"multiselect-remove": "Remove"
 			},
 			"ads": {
 				"support-the-dev": "Support the dev and remove the ads",
@@ -436,6 +458,12 @@
 				"time": {
 					"all-time-tooltip": "Includes all the games you have loaded in the app. By default these are for the last 100 days, but you can change this in the Settings, under General > Data."
 				}
+			},
+			"redesign": {
+				"low-sample": "Low sample",
+				"low-sample-tooltip": "Few games behind this stat, so it can change a lot",
+				"locked-tooltip": "Premium feature: subscribe to unlock it",
+				"other": "Other"
 			}
 		},
 		"tray": {
@@ -703,7 +731,8 @@
 				"underground-run-name": "Underground Arena {{value}} wins",
 				"average-match-time": "Average match time is {{value}}",
 				"deck-score-tooltip": "This is your deck score, and is computed using the Deck Winrate of all the cards in your deck.",
-				"load-runs-button": "Click to load more runs"
+				"load-runs-button": "Click to load more runs",
+				"in-draft": "In draft"
 			},
 			"empty-state": {
 				"title": "Nothing here yet",
@@ -713,6 +742,7 @@
 				"header-hero-name": "Name",
 				"header-winrate": "Winrate",
 				"header-placement-distribution": "Wins profile",
+				"header-placements": "Placements",
 				"header-placement-distribution-tooltip": "Shows how much skewed a class each towards a given number of wins compared to the average. ",
 				"graph-placement-tooltip": "Gets to this total wins {{value}}% as often as the global average",
 				"header-tip": "How to play",
@@ -754,6 +784,8 @@
 				"header-pickrate-high-wins-variable-tooltip": "Pick rate for runs that went to at least {{value}} wins in Underground Arena, or {{value2}} wins in Arena",
 				"header-discovered": "Data points",
 				"header-current-options": "Current options",
+				"header-your-deck": "Your deck",
+				"header-picked": "Picked",
 				"low-data-text": "Low data. This card has only appeared in {{value}} games, stats can therefore be inaccurate."
 			},
 			"legendaries": {
@@ -815,6 +847,9 @@
 				"card-drawn-impact": "Drawn Impact",
 				"card-drawn-impact-tooltip": "The Drawn Impact is the difference between the card raw drawn winrate ({{drawWinrate}}) and the class winrate",
 				"card-deck-impact": "Deck Impact",
+				"draft-title": "Draft",
+				"close-tracker-tooltip": "Hide the draft tracker. You can show it again from the Settings",
+				"no-data-tooltip": "Not enough data: this card is rarely or never offered on its own",
 				"card-deck-impact-tooltip": "The Deck Impact is the difference between the card raw deck winrate ({{deckWinrate}}) and the class winrate",
 				"locked-premium-info": "Unlock stats with premium",
 				"locked-premium-info-tooltip": "The first card pick stats is availble to all users. Hero and other card picks are only available to Premium users. Click to open the subscription page, or go to the Settings to disable these info boxes.",
@@ -822,7 +857,9 @@
 			},
 			"deck-details": {
 				"deck-summary-header": "Run overview",
-				"picks-header": "Draft picks"
+				"picks-header": "Draft picks",
+				"deck-title": "Deck · {{value}} cards",
+				"option-header": "Option {{value}}"
 			},
 			"card-search-tooltip": "You can use commas (,) to search for multiple cards at the same time."
 		},
@@ -1067,7 +1104,9 @@
 				"in-packs": "In {{value}} packs",
 				"browse-set-button": "Browse Set",
 				"total-non-golden-cards": "Total non-golden cards collected",
-				"total-golden-cards": "Total golden, diamond and signature cards collected"
+				"total-golden-cards": "Total golden, diamond and signature cards collected",
+				"owned": "Owned",
+				"golden": "Golden"
 			},
 			"empty-state": {
 				"no-missing-card-in-set": {
@@ -1090,6 +1129,18 @@
 					"title": "Nothing to show here",
 					"subtitle": "Please start Hearthstone to synchronize the collection."
 				}
+			},
+			"card-back": {
+				"owned": "Owned",
+				"not-owned": "Not owned"
+			},
+			"card-versions": {
+				"normal": "Normal",
+				"golden": "Golden",
+				"diamond": "Diamond",
+				"signature": "Signature",
+				"title": "Versions",
+				"owned": "{{value}} owned"
 			}
 		},
 		"share": {
@@ -1205,17 +1256,17 @@
 				"turn-start-message": "It's your turn to play (turn {{value}})!"
 			},
 			"matchup-info": {
-				"opponents-popularity-header": "Opponent class breakdown",
-				"total-matches-header": "Total matches",
-				"win-percent-header": "Win%",
-				"win-total-header": "Wins",
-				"win-play-percent-header": "Win% Play",
-				"win-play-total-header": "Wins Play",
+				"opponents-popularity-header": "Opponent classes",
+				"total-matches-header": "Games",
+				"win-percent-header": "Win",
+				"win-total-header": "W - L",
+				"win-play-percent-header": "First",
+				"win-play-total-header": "First",
 				"matches-going-first": "Played {{totalMatches}} matches going first",
-				"win-coin-percent-header": "Win% Coin",
-				"win-coin-total-header": "Wins Coin",
+				"win-coin-percent-header": "Coin",
+				"win-coin-total-header": "Coin",
 				"matches-going-second": "Played {{totalMatches}} matches going second",
-				"total-header": "Total",
+				"total-header": "All",
 				"show-as-percent-button-label": "Show as %",
 				"reset-button-label": "Reset stats",
 				"reset-button-tooltip": "Reset the win/loss stats of the current deck. The previous matches will still appear in the replays tab.",
@@ -1224,18 +1275,21 @@
 				"delete-button-label": "Delete deck",
 				"delete-button-step-2": "Delete",
 				"delete-confirmation": "This will permanently delete the deck from all your stats and can't be undone.",
-				"delete-tooltip": "Delete your deck. This can't be undone. If you just want to hide it, consider archiving it instead."
+				"delete-tooltip": "Delete your deck. This can't be undone. If you just want to hide it, consider archiving it instead.",
+				"title": "Matchups",
+				"opponent-header": "Opponent"
 			},
 			"deck-details": {
 				"copy-deck-code-button": "Copy deck code",
-				"export-deck-picture-button": "Copy image",
+				"export-deck-picture-button": "Copy deck image",
 				"export-deck-picture-tooltip": "Copy the deck list as an image to your clipboard",
-				"export-deck-picture-working": "Taking high-res screenshot...",
+				"export-deck-picture-working": "Building the image...",
 				"export-deck-picture-still-working": "Still working...",
 				"export-deck-picture-copied": "Copied to clipboard!",
 				"export-deck-picture-copied-tooltip": "You can now paste it to your favorite social network",
-				"export-deck-picture-failed": "Screenshot failed",
-				"deck-archived": "Deck is archived, but still counts towards the global stats. Eject this version if you want it stats to be ignored"
+				"export-deck-picture-failed": "Could not build the image",
+				"deck-archived": "Deck is archived, but still counts towards the global stats. Eject this version if you want it stats to be ignored",
+				"deck-list-title": "Deck list"
 			},
 			"deck-recap": {
 				"overall-stats-header": "Overall stats",
@@ -1252,7 +1306,11 @@
 				"move-button-tooltip": "Drag and drop this deck to another deck of the same class to merge them",
 				"archive-button-tooltip": "Archive this deck (you can restore it later)",
 				"restore-button-tooltip": "Restore this deck",
-				"default-deck-name": "Deck name"
+				"default-deck-name": "Deck name",
+				"games-one": "1 game",
+				"games-many": "{{value}} games",
+				"created-short": "Created {{value}}",
+				"few-games-tooltip": "Fewer than {{value}} games: this winrate can still change a lot"
 			},
 			"decks": {
 				"empty-state-title": "Nothing here yet",
@@ -1265,7 +1323,9 @@
 					"title": "Deck versions",
 					"click-to-view-version-stats-tooltip": "Click to view stats for this version only",
 					"click-to-view-all-stats-tooltip": "Click again to view stats for all versions together"
-				}
+				},
+				"deck-count-one": "1 deck",
+				"deck-count-many": "{{value}} decks"
 			},
 			"meta": {
 				"class-header": "Class",
@@ -1298,8 +1358,10 @@
 					"cards-header-details": "({{value}} cards)",
 					"removed-cards-header": "Removed cards",
 					"removed-cards-header-tooltip": "The core cards that are not in this deck",
+					"removed-cards-empty": "This deck runs all the core cards",
 					"added-cards-header": "Added cards",
 					"added-cards-header-tooltip": "The cards that are in this deck but not in the core cards",
+					"added-cards-empty": "This deck adds no cards to the core list",
 					"deviation-tooltip": "The sample size adds uncertainty to each deck's winrate. There is a 95% confidence that the true winrate is between the base winrate plus or minus the uncertainty shown here. You can toggle the \"conservative winrate\" option in the filters to view a new winrate score taking this uncertainty into account.",
 					"view-online-button": "View online",
 					"view-online-button-tooltip": "View more stats online at https://www.hsguru.com",
@@ -1308,7 +1370,8 @@
 					"copy-deckstring-button": "Copy to Hearthstone",
 					"view-decks-button": "View decks",
 					"view-decks-button-tooltip": "View all decks for this archetype",
-					"no-data-empty-state-title": "We have no data for this deck/rank/time/format combination"
+					"no-data-empty-state-title": "We have no data for this deck/rank/time/format combination",
+					"cards-count": "· {{value}}"
 				},
 				"archetype": {
 					"archetype-core-cards-header": "Core cards"
@@ -1346,9 +1409,42 @@
 							"all": "Coin and Play",
 							"play": "Going first",
 							"coin": "On coin"
-						}
+						},
+						"toss-hint": "Kept in over 50% of games, yet keeping them costs winrate",
+						"times-discovered-header": "Times discovered",
+						"times-discovered-header-tooltip": "How many times the card was discovered. Also tells you how reliable the number next to it is."
+					},
+					"overview": {
+						"best-matchups": "Best matchups",
+						"worst-matchups": "Worst matchups",
+						"mulligan-advice": "Mulligan advice",
+						"mana-curve": "Mana curve",
+						"compared-with-archetype": "Compared with its archetype",
+						"keep": "Keep",
+						"toss": "Toss",
+						"keep-tooltip": "Winrate points gained when the card is kept in the opening hand, compared with the deck average",
+						"toss-tooltip": "Kept in {{keepRate}}% of games, yet keeping it costs winrate",
+						"games": "{{value}} games",
+						"no-matchups": "Not enough games against each class yet",
+						"no-mulligan": "Not enough mulligan data yet",
+						"curve-tooltip": "{{count}} cards costing {{cost}}",
+						"variations-summary": "{{added}} cards added · {{removed}} core cards removed",
+						"variants": "Variants",
+						"variant-header": "Variant",
+						"share-header": "Share",
+						"vs-core-header": "Vs core list",
+						"most-played-list": "Most played list",
+						"variant-name": "Variant {{value}}",
+						"core-only": "core only",
+						"no-variants": "Open the archetype's decks to see its decklists",
+						"variants-legend": "Games, share of the archetype, winrate, and the cards added (green) or removed (red) compared with the core list."
 					}
-				}
+				},
+				"games-label": "games",
+				"free-deck": "Free",
+				"dust-unit": "dust",
+				"low-sample-tooltip": "Fewer than {{value}} games: treat this winrate with care",
+				"overview-header": "Overview"
 			},
 			"ladder-stats": {
 				"title-player": "Player class breakdown",
@@ -1361,7 +1457,10 @@
 				"tab-selection": {
 					"overview": "Overview",
 					"matchups": "Matchups"
-				}
+				},
+				"matrix-title": "Winrate by matchup",
+				"turn-order-all": "Coin and play",
+				"cell-tooltip": "{{games}} games"
 			},
 			"personal-stats-ranking": {
 				"header": "Rank evolution / Matches"
@@ -1381,15 +1480,33 @@
 				"turns-to-lose": "Turns to lose",
 				"winrate": "Winrate",
 				"winrate-first": "Winrate (first)",
-				"winrate-coin": "Winrate (coin)"
+				"winrate-coin": "Winrate (coin)",
+				"games": "Games",
+				"time-played": "Time played",
+				"going-first": "Going first",
+				"on-the-coin": "On the coin"
 			},
 			"deckbuilder": {
 				"choose-your-format-title": "Choose your Format",
-				"choose-your-class-title": "Choose your Class",
+				"choose-your-class-title": "New deck: choose a format and a class",
 				"build-your-deck-title": "Build your Deck",
 				"go-back-format": "Format: {{formatName}} - Click to go back to the format selection screen",
 				"go-back-class": "Class: {{className}} - Click to go back to the class selection screen",
-				"import-deck-button-tooltip": "Import the deck code currently in your clipboard."
+				"import-deck-button-tooltip": "Import the deck code currently in your clipboard.",
+				"format-label": "Format",
+				"rename-tooltip": "Rename the deck",
+				"average-cost": "Average cost",
+				"dust-to-craft": "Dust to craft",
+				"cards-to-go": "{{value}} cards to go",
+				"deck-complete": "Deck complete",
+				"issue-too-many-cards": "{{value}} cards too many",
+				"issue-too-many-copies": "Too many copies of {{value}}",
+				"owned-only": "Owned only",
+				"owned-only-tooltip": "Only show the cards you own",
+				"craft-cost-tooltip": "Not in your collection: dust to craft one copy",
+				"drafts-title": "Your drafts",
+				"drafts-continue": "Continue",
+				"drafts-delete": "Delete this draft"
 			}
 		},
 		"battlegrounds": {
@@ -1512,7 +1629,9 @@
 						"avg-mmr-gain": "Avg. Rating gain",
 						"avg-mmr-gain-tooltip": "Average Rating gain per match",
 						"avg-mmr-loss": "Avg. Rating loss",
-						"avg-mmr-loss-tooltip": "Average Rating loss per match"
+						"avg-mmr-loss-tooltip": "Average Rating loss per match",
+						"you": "You",
+						"everyone": "Everyone"
 					},
 					"last-warbands": {
 						"title": "Last {{value}} matches",
@@ -1531,29 +1650,37 @@
 						"place-default": "{{value}}th"
 					},
 					"winrate-stats": {
-						"community-label": "Average for hero",
+						"community-label": "Hero average",
 						"community-tooltip": "Average winrate (% chance to win a battle) per turn for this hero",
-						"your-label": "Current run",
+						"your-label": "Your average",
 						"your-tooltip": "Your values for this hero",
 						"turn-label": "Turn",
 						"winrate-label": "Winrate"
 					},
 					"warband-stats": {
-						"community-label": "Average for hero",
+						"community-label": "Hero average",
 						"community-tooltip": "Average total stats (attack + health) on board at the beginning of each turn battle",
-						"your-label": "Current run",
+						"your-label": "Your average",
 						"your-tooltip": "Your values for this hero",
 						"turn-label": "Turn",
 						"stat-label": "Stat"
 					},
 					"mmr": {
 						"empty-state-message": "Start playing Battlegrounds with this hero to collect some information"
+					},
+					"brackets": {
+						"all": "All players",
+						"top": "Top {{value}}%",
+						"chip-tooltip": "Show or hide this line",
+						"empty": "No data for this hero yet",
+						"period-tooltip": "Which of your games the gold line counts. The bracket lines always use the latest global stats."
 					}
 				},
 				"rating": {
 					"title": "Rating / Matches",
 					"empty-state-message": "Start playing Battlegrounds to collect some information",
-					"axis-label": "Rating"
+					"axis-label": "Rating",
+					"auto-region": "Showing {{value}}, the region of your latest game. Pick another region in the filter above."
 				},
 				"records": {
 					"title": "Best record heroes",
@@ -1591,7 +1718,13 @@
 						"watch-replay-tooltip": "Watch the replay where this value was obtained"
 					},
 					"record-broken-tooltip": "You broke your personal record!"
-				}
+				},
+				"highest-rating": "Highest rating",
+				"matches": "Matches",
+				"average-placement": "Avg. placement",
+				"top-4": "Top 4",
+				"time-played": "Time played",
+				"placements": "Placements"
 			},
 			"tier-list": {
 				"header": "Heroes tier list ({{value}} matches) ",
@@ -1613,7 +1746,7 @@
 				"header-pickrate": "Pick rate",
 				"header-average-position": "Placement",
 				"header-impact": "Impact",
-				"header-impact-tooltip": "How much the overall final position changes when playing this card, on average",
+				"header-impact-tooltip": "Change in final placement when the card is played on that turn (negative is better). Only cards played at least 50 times on that turn are shown.",
 				"impact-hidden-tooltip": "Please select a specific turn in the dropdown above to show the impact of playing that card this turn",
 				"header-average-turns-to-complete": "Avg. Turns to Complete",
 				"header-placement-distribution": "Placement Distribution",
@@ -1641,7 +1774,11 @@
 				"header-average-position-high-mmr-tooltip": "Average final position for the top {{value}}% of players",
 				"header-pick-rate": "Pick rate",
 				"header-pick-rate-high-mmr": "Pick rate Top {{value}}%",
-				"header-pick-rate-high-mmr-tooltip": "Pick rate for the top {{value}}% of players"
+				"header-pick-rate-high-mmr-tooltip": "Pick rate for the top {{value}}% of players",
+				"header-your-position": "Your avg.",
+				"impact-needs-turn": "Impact depends on the turn the card is played: pick a turn in the Turn filter to see it.",
+				"quests-empty-title": "No quest stats",
+				"quests-empty-subtitle": "Quests are not in the current Battlegrounds rotation, or no games match these filters yet."
 			},
 			"compositions": {
 				"columns": {
@@ -1662,7 +1799,8 @@
 				"contributors": {
 					"header": "Powered by Experts",
 					"info": "Combines pure data with insights from top Battlegrounds players.",
-					"text": "Comps and tips are crafted by top Battlegrounds players"
+					"text": "Comps and tips are crafted by top Battlegrounds players",
+					"credentials": "Multiple leaderboard #1 finishes"
 				},
 				"advice": {
 					"title": "Strategy"
@@ -1743,7 +1881,7 @@
 				"reach-cell-tooltip": "Tier {{tier}} on turn {{turn}} - {{games}} games<br/>They finished {{avg}} on average.<br/>Top-25% players still in the game on turn {{turn}}: {{reference}}.",
 				"reach-never-tooltip": "Never reached Tier {{tier}} - {{games}} games<br/>They finished {{avg}} on average, against {{reference}} for all the games that reached Tier {{from}}.",
 				"hover": {
-					"title": "{{hero}} - Tier {{tier}} → {{next}}",
+					"title": "{{hero}} · Tier {{tier}} → {{next}}",
 					"reach-title": "When {{hero}} reaches Tier {{tier}}",
 					"now": "now"
 				}
@@ -1861,7 +1999,15 @@
 						"level": "Level to {{value}}",
 						"hero-power": "Hero power"
 					}
-				}
+				},
+				"written-by-top-player": "Written by a top player"
+			},
+			"perfect-games": {
+				"header-rating": "Rating",
+				"header-composition": "Composition",
+				"header-tribes": "Tribes in lobby",
+				"header-board": "Final board",
+				"all-perfect": "All perfect"
 			}
 		},
 		"duels": {
@@ -2198,7 +2344,9 @@
 			},
 			"class-icon-toggle": {
 				"label": "Use class icons",
-				"tooltip": "Toggle between class icons and hero icons"
+				"tooltip": "Toggle between class icons and hero icons",
+				"hero-portraits": "Hero portraits",
+				"class-icons": "Class icons"
 			},
 			"merc-details-toggle": {
 				"label": "Show details",
@@ -2207,7 +2355,9 @@
 			"list": {
 				"load-more-button": "Click to load more replays...",
 				"empty-state-title": "No history yet",
-				"empty-state-subtitle": "Play a match to get started"
+				"empty-state-subtitle": "Play a match to get started",
+				"day-summary-rating": "Rating change over {{games}} games this day",
+				"day-summary-record": "Wins and losses over {{games}} games this day"
 			},
 			"in-game": {
 				"error": {
@@ -2302,7 +2452,15 @@
 			"copy-deck-tooltip": "Click to copy a high-winrate deck to your clipboard",
 			"with-name": "This week's Tavern Brawl is: {{name}} (started on {{date}})",
 			"no-name": "Tavern Brawl, started on {{date}}",
-			"non-buildable-warning-tooltip": "All top decks for this class require cards that you don't have in your collection"
+			"non-buildable-warning-tooltip": "All top decks for this class require cards that you don't have in your collection",
+			"started": "Started",
+			"games": "Games",
+			"average-winrate": "Average winrate",
+			"buildable": "You can build a top deck from your collection",
+			"copy-deck": "Copy deck",
+			"few-games": "Few games",
+			"top-decks": "Top decks",
+			"average-mark-tooltip": "The mark is the brawl average winrate ({{value}}%)"
 		},
 		"lottery": {
 			"overlay-toggle-label": "Set overlay",
@@ -2740,12 +2898,14 @@
 		"mulligan": "Mulligan",
 		"current-turn": "Turn {{value}}",
 		"player-current-turn-tooltip": "How long your current turn has been going on. By default, turns are 75 seconds long, but can extend beyond that because of animations.",
-		"player-total-turn-tooltip": "Total time spent in this match."
+		"player-total-turn-tooltip": "Total time spent in this match.",
+		"turn-label": "Turn",
+		"total-label": "Total"
 	},
 	"counters": {
 		"grouped": {
 			"title": "Counters",
-			"player": "Player",
+			"player": "You",
 			"opponent": "Opponent"
 		},
 		"attack": {
@@ -3409,7 +3569,7 @@
 		}
 	},
 	"new-version": {
-		"title": "Version {{value}}",
+		"title": "What's new · version {{value}}",
 		"view-online": "View online",
 		"view-in-english": "View in English",
 		"view-in-app-language": "View in {{language}}",
@@ -3646,7 +3806,13 @@
 				},
 				"deck-mulligan-filter-stats-source-tooltip": "Show {{source}} per-card keep rate and mulligan impact. Click to change.",
 				"mulligan-card": "Card",
-				"deck-mulligan-overview-title": "Deck mulligan overview",
+				"deck-mulligan-overview-title": "Mulligan",
+				"chip-rank": "Rank",
+				"chip-opponent": "Opponent",
+				"chip-period": "Period",
+				"chip-turn": "Turn",
+				"chip-format": "Format",
+				"loading": "Loading mulligan data…",
 				"deck-mulligan-filter-rank-bracket-tooltip": "Show games from {{rankBracket}}. Click to change.",
 				"deck-mulligan-filter-opponent-tooltip": "Show games against {{opponent}}. Click to change.",
 				"deck-mulligan-filter-play-coin-tooltip": {
@@ -3667,6 +3833,8 @@
 			},
 			"lobby": {
 				"close-button-tooltip": "Deactivate the deck overview. You will be able to reactivate it from the Settings",
+				"tab-cards": "Cards",
+				"tab-mulligan": "Mulligan",
 				"toggle-button-tooltip": "Toggle between List and Details views",
 				"toggle-button-locked-tooltip": "Premium users can view the mulligan guide and stats for the deck. Click to subscribe and unlock all premium perks!",
 				"deck-stats": {
@@ -3701,6 +3869,9 @@
 		"unknown-class-card": "Unknown {{playerClass}} card",
 		"unknown-mechanics-card": "Unknown {{mechanics}} card",
 		"unknown-card": "Unknown card",
+		"unknown-cards-count": "{{value}} unknown cards",
+		"unknown-card-drawn": "Drawn turn {{value}}",
+		"unknown-card-kept": "Kept in mulligan",
 		"unknown-mana-spell": "Unknown {{manaCost}} mana spell",
 		"unknown-mana-minion": "Unknown {{manaCost}} mana minion",
 		"unknown-info": "Unknown {{info}}",
@@ -3776,6 +3947,8 @@
 				"lost": "lost"
 			},
 			"temp-result-text": "Sim ongoing",
+			"waiting-for-boards": "Simulating the next combat…",
+			"waiting-for-next-board": "Combat odds appear once the next opponent's board is known",
 			"temp-result-tooltip": "You're seeing intermediary results; the simulation is still ongoing, and final results may change",
 			"locked-premium-info": "Unlock quick sim",
 			"locked-premium-info-tooltip": "Become premium to activate intermediate results in the simulator and have results earlier",
@@ -3936,7 +4109,33 @@
 			"cards-played-this-turn": "Cards Played This Turn",
 			"cards-played-this-turn-tooltip": "How many cards you have played during the current recruit turn",
 			"back-to-back-cast-this-game": "Back to Back Cast This Game",
-			"back-to-back-cast-this-game-tooltip": "How many Back to Back tavern spells you have cast this game"
+			"back-to-back-cast-this-game-tooltip": "How many Back to Back tavern spells you have cast this game",
+			"enchantment-search-placeholder": "Search an enchantment…",
+			"mode-solo": "Solo",
+			"mode-duos": "Duos",
+			"enchantments-all": "All",
+			"enchantments-set": "Set",
+			"out-of-date": "Out of date",
+			"minion-edit": "Edit",
+			"minion-duplicate": "Duplicate",
+			"minion-remove": "Remove",
+			"swap-teammate": "Swap",
+			"add-and-pick-next": "Add and pick next",
+			"enchantments-title": "Enchantments",
+			"enchantments-none": "No enchantment",
+			"add-enchantment-placeholder": "Add an enchantment…",
+			"stored-values-title": "Stored values",
+			"stored-value-1": "Value 1",
+			"stored-value-2": "Value 2",
+			"select-a-hero": "Select a hero",
+			"select-a-hero-power": "Select a hero power",
+			"select-a-trinket": "Select a trinket",
+			"select-a-quest-reward": "Select a quest reward",
+			"minion-move": "Move to teammate",
+			"add-minion-title": "Add a minion",
+			"add-button": "Add",
+			"keywords-title": "Keywords",
+			"shared-health": "Health, shared by the team"
 		},
 		"hero-stats": {
 			"finishes-title": "Finishes",
@@ -3958,6 +4157,12 @@
 			"winning-tribes-title-tooltip": "Percentage of each tribe present in average in top 4 warbands",
 			"place": "Place: {{value}}",
 			"strategies-link": "Click to see recommended strategies",
+			"placements-title": "Placements",
+			"best-timings-title": "Best timings",
+			"card-avg-place": "Avg. place",
+			"card-pick-rate": "Pick rate",
+			"card-your-games": "Your games",
+			"you-value": "you {{value}}",
 			"strategies-link-tooltip": "Will open the app's main window to show this hero's strategies"
 		},
 		"turn-counter": {},
@@ -3969,8 +4174,8 @@
 			"tier-list-title-footer": "Last updated on {{lastUpdateDate}}",
 			"not-enough-data-points-warning": "The sample size for this hero is low (only {{value}} data points), so the stats may be off. You can try disabling some filters in the Battlegrounds window's hero selection screen",
 			"tier": "Tier",
-			"average-position": "Position",
-			"pickrate": "Pick rate",
+			"average-position": "Avg. place",
+			"pickrate": "Picked",
 			"tribes-impact": "Tribes impact",
 			"locked-premium-info-tooltip": "Become premium to see detailed hero stats. You can use this feature for free {{value}} times every day.",
 			"recap": {
@@ -4040,14 +4245,22 @@
 				"reward-turn-tooltip": "Quest reward received on turn {{turn}}",
 				"trinkets-title": "Trinkets",
 				"trinkets-empty-state": "No trinkets",
+				"last-opponent-tag": "Last opponent",
+				"turn-short": "T{{value}}",
+				"last-fights-title": "Last fights",
+				"last-fight-tooltip": "Turn {{turn}} against {{hero}}: {{damage}} damage",
+				"win-streak": "{{value}}-win streak",
 				"mmr": "{{value}} Rating",
+				"mmr-unit": "MMR",
+				"mmr-unknown-tooltip": "MMR unknown: this player wasn't found on the public leaderboard",
+				"leaderboard-list-title": "Lobby",
 				"mmr-tooltip": "The supposed Rating of this player. We use a lookup by name on the leaderboard to get this value, so it may not be accurate, especially at the lower Ratings."
 			},
 			"minions-list": {
 				"navigation": {
 					"tiers": "Tiers",
-					"tiers-tribes": "Minions",
-					"mechanics": "Powers",
+					"tiers-tribes": "Cards",
+					"mechanics": "Mechanics",
 					"tribes": "Tribes",
 					"compositions": "Comps",
 					"compositions-tooltip": "Compositions"
@@ -4082,7 +4295,8 @@
 						"browsing": "Browsing"
 					}
 				},
-				"reset-button": "Reset",
+				"card-count": "{{value}} cards",
+				"reset-button": "Reset highlights",
 				"show-all-mechanics-tooltip": "Expands the Power tab to show all supported keywords",
 				"hide-all-mechanics-tooltip": "Collapses the Power tab to show only the main keywords",
 				"mechanics-tier-tooltip": "View all {{value}} cards. Right click to highlight all {{value}} cards in the tavern.",
@@ -4154,6 +4368,10 @@
 					"rarer-gifts": "Gilding, Persisting Horror, Titanic Strength, and Invulnerability are rarer than other gifts."
 				},
 				"wiki-source": "Source:",
+				"group-last-chance": "Last chance",
+				"group-open": "Open now",
+				"group-later": "Arrives later",
+				"expired-folded": "{{value}} gifts no longer offered",
 				"wiki-link": "Hearthstone Wiki - Dark Gift",
 				"reason": {
 					"requires-minion-type": "Only offered on minions with a type",
@@ -4198,6 +4416,11 @@
 			},
 			"trinkets": {
 				"placement-title": "Avg. placement",
+				"avg-place": "Avg. place",
+				"picked": "Picked",
+				"bracket-top-25": "Top 25% players",
+				"bracket-all": "All players",
+				"stats-for": "Stats for {{value}}. Hover a number to see {{other}}.",
 				"placement-title-tooltip": "Average final position for players who picked this trinket.",
 				"pick-rate-title": "Pick rate",
 				"pick-rate-title-tooltip": "How frequently was this trinket picked by players.",
@@ -4234,6 +4457,9 @@
 		},
 		"post-match-stats": {
 			"title": "Last match stats",
+			"damage-legend": "Damage this game:",
+			"damage-dealt": "dealt",
+			"damage-taken": "taken",
 			"final-board": "Your final board",
 			"current-board": "Your current board",
 			"final-position": "You finished #{{position}}",
@@ -4256,14 +4482,14 @@
 				"empty-state-subtitle": "Older games, or very long games, don't have the turn-by-turn composition stored."
 			},
 			"winrate-stats": {
-				"community-label": "Average for hero",
-				"your-label": "Current run",
+				"community-label": "Hero average",
+				"your-label": "This game",
 				"turn-label": "Turn",
 				"winrate-label": "Winrate"
 			},
 			"warband-stats": {
-				"community-label": "Average for hero",
-				"your-label": "Current run",
+				"community-label": "Hero average",
+				"your-label": "This game",
 				"turn-label": "Turn",
 				"stat-label": "Stat",
 				"delta-label": "+{{delta}} this turn"
@@ -4275,7 +4501,9 @@
 		"banned-tribes": {
 			"exceptions": "Exceptions: {{value}}",
 			"exceptions-tooltip": "{{tribeNames}} won't appear in this run. {{exceptions}}",
-			"available-tooltip": "{{tribeNames}} will appear in this run."
+			"available-tooltip": "{{tribeNames}} will appear in this run.",
+			"title-available": "Lobby tribes",
+			"title-banned": "Banned tribes"
 		},
 		"board": {
 			"seen-just-now": "Board as seen just now",
@@ -4283,7 +4511,9 @@
 			"opponent-not-met": "You have not fought that player yet",
 			"last-board-empty": "Last board was empty",
 			"total-damage": "Total Dmg",
-			"stats-share-warning": "Multiple distinct minions, as well as golden minions, share the same stats (because of how Battlegrounds is coded)"
+			"stats-share-warning": "Multiple distinct minions, as well as golden minions, share the same stats (because of how Battlegrounds is coded)",
+			"seen-one-turn-ago": "Board as seen 1 turn ago",
+			"final-board": "Your final board"
 		},
 		"empty-state-title": "Nothing here yet",
 		"empty-state-subtitle": "Start playing Battlegrounds to receive information"
@@ -4314,6 +4544,7 @@
 	"session": {
 		"title": "Session Recap",
 		"title-tooltip": "Shows a recap of all your BG games since the last time you reset the session (with the button at the top). You can activate / deactivate it from the settings.",
+		"unknown-rating-change": "The rating change of this game is not known",
 		"arena-title": "Season Recap",
 		"arena-title-tooltip": "Shows a recap of all your latest Arena games since. The timeframe depends on your current settings.",
 		"display-mode": {
@@ -4522,6 +4753,8 @@
 						"loss": "Loss",
 						"scale-low": "Stat scale (worst)",
 						"scale-high": "Stat scale (best)",
+						"result-win": "Match history win",
+						"result-loss": "Match history loss",
 						"rarity-free": "Free rarity",
 						"rarity-common": "Common rarity",
 						"rarity-rare": "Rare rarity",
@@ -4946,10 +5179,11 @@
 				"hide-premium-lock-buttons-label": "Hide premium lock buttons",
 				"hide-premium-lock-buttons-tooltip": "Hide the go premium buttons that appear after the free daily uses have been used up for premium features",
 				"perks-title": "Why sign in?",
+				"perks-intro": "With a free account, you get:",
 				"perks-sync-title": "Keep your data",
 				"perks-sync-detail": "Get your full match history and stats when you reinstall or switch computers.",
 				"perks-replays-title": "Keep your replays longer",
-				"perks-replays-detail": "Without an account, replay files are removed after 60 days, and one year when logged in (they stay forever for preimum users).",
+				"perks-replays-detail": "Without an account, replay files are removed after 60 days, and one year when logged in (they stay forever for premium users).",
 				"perks-history-title": "Lifelong match history",
 				"perks-history-detail": "Games that aren't tied to an account are cleaned up after about a year.",
 				"perks-lottery-title": "Enter the lottery raffle",
@@ -5680,6 +5914,8 @@
 				"show-quest-stats-tooltip": "Show the average turns you need to complete each of the quests being offered, and show the average final placement of players who picked their associated reward. Be sure to consider both when choosing what to pick!",
 				"show-trinket-stats-label": "Show trinket stats",
 				"show-trinket-stats-tooltip": "Show the pick rate and average placement for the trinkets you are offered.",
+				"trinket-stats-bracket-label": "Trinket stats from",
+				"trinket-stats-bracket-tooltip": "Which players the trinket shop stats come from. Hovering a value in game shows the other one.",
 				"show-timewarped-stats-label": "Show timewarped stats",
 				"show-timewarped-stats-tooltip": "Show the average placement for the timewarped cards you are offered.",
 				"show-minions-auto-highlight-label": "Auto highlight minions",
@@ -5715,6 +5951,9 @@
 				"last-opponent-icon-tooltip": "Adds an icon next to your last opponent in the leaderboard",
 				"always-show-tavern-tier-label": "Always show tavern tier",
 				"always-show-tavern-tier-tooltip": "Show each player's current tavern tier next to their portrait on the Battlegrounds leaderboard.",
+				"leaderboard-as-list-label": "Leaderboard info in its own list",
+				"leaderboard-as-list-tooltip": "Show the players' names, MMR and tavern tier in a separate list that you can move anywhere on the screen, instead of under each hero portrait.",
+				"leaderboard-list-size-label": "Leaderboard list size",
 				"last-opponent-board-label": "Last opponent board",
 				"last-opponent-board-tooltip": "Show the last known opponent's board (and additional info) when mousing over their portrait in the leaderboard",
 				"dark-gift-overlay-label": "Dark Gift overlay",
