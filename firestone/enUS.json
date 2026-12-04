@@ -367,6 +367,30 @@
 			"replayViewerInApp": {
 				"title": "New replay viewer",
 				"blurb": "The new replay viewer is now in the app, including solo Battlegrounds. You can switch back to the classic viewer."
+			},
+			"overlayAppearanceTheme": {
+				"title": "One theme for the app and overlays",
+				"blurb": "The theme you pick now colours the app windows and the in-game overlays. New presets: Brown, Plum and Magenta."
+			},
+			"overlayAppearanceThemeConstructed": {
+				"title": "Separate overlay theme",
+				"blurb": "Use a different theme for the Hearthstone, Arena and Mercenaries overlays than for the app windows."
+			},
+			"overlayAppearanceThemeBattlegrounds": {
+				"title": "Separate Battlegrounds theme",
+				"blurb": "Use a different theme for the Battlegrounds overlays than for the app windows."
+			},
+			"keepLocalGamesOnRefresh": {
+				"title": "Keep local games",
+				"blurb": "When you refresh games from the server, games that exist only on this device stay in the list. On by default."
+			},
+			"bgsDarkGiftStats": {
+				"title": "Dark Gift stats",
+				"blurb": "See when each hero uses Dark Gifts, and open a Dark Gifts tab with pick stats."
+			},
+			"arenaLegendaries": {
+				"title": "Arena legendaries",
+				"blurb": "Arena > Cards > Legendaries lists each legendary offered in the draft, with its package, pick rate and average wins."
 			}
 		},
 		"menu": {
@@ -1789,6 +1813,7 @@
 					"core-cards": "Core cards",
 					"recommended-cards": "Recommended cards",
 					"addon-cards": "Add-ons",
+					"timewarped-cards": "Timewarped",
 					"cycle-cards": "Cycle cards",
 					"expert-rating": "Rating",
 					"expert-rating-tooltip": "Strength rating based on expert insights",
@@ -3719,6 +3744,7 @@
 			"global-effects": "Global effects",
 			"current-effects": "Current effects",
 			"in-deck": "In deck",
+			"legendary-bucket": "Bucket - {{cardName}}",
 			"void": "The Void",
 			"bottom-of-deck": "Bottom of deck",
 			"top-of-deck": "Top of deck",
@@ -3768,7 +3794,7 @@
 			"invalid-deck-code-button-text": "Ok"
 		},
 		"stats": {
-			"deck-winrate": "Deck's winrate",
+			"deck-winrate": "Deck winrate",
 			"deck-winrate-tooltip": "This deck's winrate in ranked since {{value}}",
 			"deck-winrate-vs-class": "vs {{value}}",
 			"deck-winrate-vs-class-tooltip": "This deck's winrate in ranked against {{opponent}} since {{date}}"
@@ -3859,6 +3885,7 @@
 		"card-in-graveyard": "In graveyard",
 		"gift-created-by-single-card": "Created by <br/> {{value}}",
 		"gift-created-by-multiple-cards": "Created by <br/> multiple entities",
+		"gift-created-by-unknown": "Created by another card",
 		"gift-reborn-from": "Reborn from <br/> {{value}}",
 		"unnamed-player": "Unnamed player",
 		"created-by": "Created by {{value}}",
@@ -4274,6 +4301,8 @@
 					"recommended-cards-header-tooltip": "Cards that are strongly recommended to have in the composition, even if the comp is still viable without them",
 					"add-ons-header": "Add-ons",
 					"add-ons-header-tooltip": "Cards that are good to have in the composition",
+					"timewarped-header": "Timewarped",
+					"timewarped-header-tooltip": "Rare Timewarped cards that strongly boost the composition if you manage to get them",
 					"cycles-header": "Cycles",
 					"cycles-header-tooltip": "Cards that are good to cycle, i.e. buy and sell to trigger their effects, but you don't need to stay on your board",
 					"trinkets-header": "Trinkets",
@@ -4663,7 +4692,6 @@
 				"addons": "Add-ons",
 				"data": "Data",
 				"account": "Account",
-				"privacy": "Privacy",
 				"admin": "Admin",
 				"appearance": "Appearance",
 				"widgets": "Widgets",
@@ -4988,6 +5016,13 @@
 				"title": "Launch options",
 				"launch-on-game-start-label": "Launch Firestone when game starts",
 				"launch-on-game-start-tooltip": "When turned off, you need to manually launch Firestone every time",
+				"startup-launch-action-label": "On Firestone launch",
+				"startup-launch-action-tooltip": "Choose what Firestone opens when you start it manually.",
+				"startup-launch-action-options": {
+					"off": "Off",
+					"battle-net": "Open Battle.net",
+					"hearthstone": "Launch Hearthstone"
+				},
 				"launch-on-windows-start-label": "Start Firestone with Windows",
 				"launch-on-windows-start-tooltip": "Starts Firestone with Windows and keeps it in the system tray so overlays are ready when Hearthstone starts. If you fully Exit from the tray, start Firestone again before playing.",
 				"show-main-window-on-launch-label": "Open main window on launch",
@@ -5405,6 +5440,11 @@
 				"ai-decklist-tooltip": "When active, the tracker will try to load the decklist of the current AI opponent. Be aware that some decks are pseudo random, so the decklist will often be only indicative",
 				"known-decklist-label": "Load Known decklists",
 				"known-decklist-tooltip": "When active, the tracker will try to load the decklist of the current opponent if is a known list at the start of the game (like when playing the Whizbang's Heroes Twist season)",
+				"legendary-buckets-label": "Arena legendary buckets",
+				"legendary-buckets-tooltip": "In Arena and Underground, show the guessed legendary package on the opponent's deck. Collapsed still shows the header, so it can be opened during the game.",
+				"legendary-buckets-expanded": "Expanded",
+				"legendary-buckets-collapsed": "Collapsed",
+				"legendary-buckets-off": "Off",
 				"group-cards-by-zone-label": "Modern tracker",
 				"group-cards-by-zone-tooltip": "When active, the tracker will split the cards into collapsable sections (Deck, Hand and Other), which enable some new features. Turn that off to use the Legacy display mode, where all cards are grouped together in a single section",
 				"used-cards-go-to-bottom-label": "Used cards go to bottom",
@@ -5874,6 +5914,7 @@
 				"tribes": "Tribes"
 			},
 			"full-toggle-label": "Enable Battlegrounds",
+			"use-new-tribe-icons-label": "Use new tribe icons",
 			"full-toggle-tooltip": "Turn off to disable all Battlegrounds live features",
 			"general": {
 				"companion-app-title": "Companion App",
@@ -5951,7 +5992,7 @@
 				"last-opponent-icon-label": "Last opponent icon",
 				"last-opponent-icon-tooltip": "Adds an icon next to your last opponent in the leaderboard",
 				"always-show-tavern-tier-label": "Always show tavern tier",
-				"always-show-tavern-tier-tooltip": "Show each player's current tavern tier next to their portrait on the Battlegrounds leaderboard.",
+				"always-show-tavern-tier-tooltip": "Show each player's current tavern tier next to their portrait on the Battlegrounds leaderboard, and their tier and main tribe in the lobby list.",
 				"leaderboard-as-list-label": "Leaderboard info in its own list",
 				"leaderboard-as-list-tooltip": "Show the players' names, MMR and tavern tier in a separate list that you can move anywhere on the screen, instead of under each hero portrait.",
 				"leaderboard-list-size-label": "Leaderboard list size",
@@ -6478,6 +6519,7 @@
 			"assemble-appearance-rate-hint": "How frequently was this option offered",
 			"assemble-game": "game",
 			"assemble-games": "games",
+			"assemble-class-label": "Class",
 			"assemble-games-hint": "Games in which a base was offered. A game that assembled more than one base is counted once per base.",
 			"discover-offered-count-hint": "Times this card was offered",
 			"assemble-pick-rate": "Picked",
@@ -7406,7 +7448,7 @@
 				"title": "The free Hearthstone companion",
 				"subtitle": "Track your deck and stats inside the game, with advanced features for Constructed, Arena and Battlegrounds. Manage your Collection and Achievements, and view your replays all in one app.",
 				"download": "Download for Windows",
-				"browse": "Browse this patch's stats",
+				"browse": "Check the meta",
 				"champions": "Used by World Champions, including OTGxhh, 2026 World Champion.",
 				"best-hero": "Best Battlegrounds hero",
 				"shot-battlegrounds": "Firestone in a Battlegrounds game: minion list, session recap, APM and lobby tribes",
@@ -7427,7 +7469,6 @@
 				"arena": "Arena classes",
 				"win-rate": "win rate",
 				"all-classes": "All classes",
-				"totals": "{{battlegrounds}} Battlegrounds games and {{arena}} Arena games this patch.",
 				"hsguru": "Full meta on HS Guru"
 			},
 			"features": {
@@ -7450,6 +7491,13 @@
 				"intro-hide": "Hide this message",
 				"placements-header": "Final placements",
 				"empty": "No hero matches your search.",
+				"tier-note-top": "Top heroes this patch",
+				"tier-note-S": "Top heroes this patch",
+				"tier-note-A": "Strong picks",
+				"tier-note-B": "Solid picks",
+				"tier-note-C": "Situational picks",
+				"tier-note-D": "Weak picks",
+				"tier-note-E": "Avoid when you can",
 				"note": "The four gold bars are top-four finishes. Open a hero for its tavern timings and Dark Gift stats."
 			},
 			"bg-hero": {
@@ -7471,6 +7519,7 @@
 			},
 			"bg-comp": {
 				"back": "All compositions",
+				"advice-coming-soon": "Written advice on how to play this comp is coming soon.",
 				"by": "By {{author}} - updated {{date}}",
 				"core-subtitle": "Very important to get the most out of this comp",
 				"addons-subtitle": "Useful to get once you're set up",
@@ -8588,7 +8637,16 @@
 		"undead_apm": "APM Undead",
 		"quilboar_gem_spam": "Gem Spam Quilboar",
 		"murloc_end_of_turn": "End of Turn Murloc",
-		"undead_eternal_knight": "Eternal Knight Undead"
+		"undead_eternal_knight": "Eternal Knight Undead",
+		"aberration_ooze": "Ooze Aberrations",
+		"beast_goldrinn's_blessing": "Goldrinn's Blessing Beasts",
+		"demon_shop_buff": "Shop Buff Demons",
+		"dragon_end_of_turn": "End of Turn Dragons",
+		"elemental_bonus_keyword": "Bonus Keyword Elementals",
+		"mech_divine_shield": "Divine Shield Mechs",
+		"murloc_spell": "Spell Murlocs",
+		"quilboar_bonus_keyword": "Bonus Keyword Quilboar",
+		"elemental_deathrattle": "Deathrattle Elementals"
 	},
 	"androidDeckTracker": {
 		"onboarding": {
