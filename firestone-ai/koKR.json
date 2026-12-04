@@ -10,7 +10,8 @@
 					"global-row-tooltip": "이 영웅 능력의 모든 직업에 대한 집계 승률",
 					"reset-sort-corner": "기본 행/열 순서로 되돌리기"
 				},
-				"show-more-tip": "더 보기"
+				"show-more-tip": "더 보기",
+				"header-placements": "순위"
 			},
 			"filters": {
 				"class-stats-matrix": {
@@ -20,12 +21,59 @@
 			},
 			"menu": {
 				"cards": "카드"
+			},
+			"card-stats": {
+				"header-picked": "선택됨",
+				"header-your-deck": "내 덱"
+			},
+			"deck-details": {
+				"deck-title": "덱 – 카드 {{value}}장",
+				"option-header": "옵션 {{value}}"
+			},
+			"draft": {
+				"close-tracker-tooltip": "드래프트 트래커를 숨깁니다. 설정에서 다시 표시할 수 있습니다.",
+				"draft-title": "드래프트",
+				"no-data-tooltip": "데이터가 충분하지 않습니다"
+			},
+			"legendaries": {
+				"avg-wins": "평균 승수",
+				"avg-wins-tooltip": "이 전설 카드를 선택한 투기장 도전의 최종 승수 평균",
+				"comes-with": "함께 제공되는 카드",
+				"empty-error-text": "불러올 수 없습니다. 잠시 후 다시 시도하세요.",
+				"empty-error-title": "전설 카드 통계를 사용할 수 없습니다",
+				"empty-mode-text": "전설 카드 묶음은 투기장과 지하 투기장에서만 집계합니다. 통계를 보려면 모드를 전환하세요.",
+				"empty-mode-title": "이 모드에 대한 데이터가 없습니다",
+				"empty-text": "기간을 늘리거나 다른 직업을 선택하거나 검색어를 지워 보세요.",
+				"empty-title": "이 필터에 대한 데이터가 없습니다",
+				"hide-low-data": "숨기기 low data",
+				"hide-low-data-tooltip": "제시 횟수가 {{value}}회 미만인 전설 카드를 숨깁니다. 가장 저평가된 순으로 정렬하면 승수가 높은 도전에서 제시 횟수가 {{value}}회 미만인 카드도 숨깁니다.",
+				"legendaries-count": "전설",
+				"legendary-picks": "전설 카드 선택",
+				"low-data": "데이터 부족",
+				"low-data-tooltip": "{{value}}회 미만으로 제공됨",
+				"offered": "제안",
+				"pick-rate": "픽률",
+				"pick-rate-high-wins-tooltip": "최소 {{value}}승을 기록한 도전에서의 픽률(제시 {{offers}}회)입니다. 전체보다 자주 선택된 카드는 녹색, 덜 선택된 카드는 빨간색으로 표시합니다.",
+				"pick-rate-tooltip": "이 전설 카드가 제시되었을 때 선택된 비율입니다.",
+				"sort": {
+					"avg-wins": "정렬: 평균 승수",
+					"name": "정렬: 이름",
+					"offered": "정렬: 제공된 횟수",
+					"pick-rate": "정렬: 픽률",
+					"pick-rate-high-wins": "정렬: 승수가 높은 도전의 픽률",
+					"pick-rate-high-wins-gap": "정렬: 가장 저평가된 순"
+				},
+				"tab": "전설 카드"
+			},
+			"runs": {
+				"in-draft": "드래프트 중"
 			}
 		},
 		"battlegrounds": {
 			"compositions": {
 				"columns": {
-					"cycle-cards": "순환 카드"
+					"cycle-cards": "순환 카드",
+					"timewarped-cards": "타임워프 카드"
 				},
 				"tabs": {
 					"details": "상세",
@@ -33,7 +81,10 @@
 					"example-boards-header": "클릭하여 예시 보드 보기",
 					"example-boards-locked-tooltip": "프리미엄을 구독하면 게임 종료 시 이 조합이 고 MMR에서 어떤 모습인지 예시를 볼 수 있습니다"
 				},
-				"loading-example-boards": "예시 보드를 불러오는 중"
+				"loading-example-boards": "예시 보드를 불러오는 중",
+				"contributors": {
+					"credentials": "순위표 1위 다수 달성"
+				}
 			},
 			"hero-power-tips": {
 				"title": "Firestone 팁",
@@ -42,14 +93,35 @@
 				"variant-lobby-lacks": "로비에 {{tribes}} 없음"
 			},
 			"strategies": {
-				"outdated": "이 영웅 능력의 이전 버전 기준으로 작성됨"
+				"outdated": "이 영웅 능력의 이전 버전 기준으로 작성됨",
+				"written-by-top-player": "상위권 플레이어 작성"
 			},
 			"personal-stats": {
 				"hero-details": {
 					"tabs": {
 						"tavern-timings": "선술집 타이밍"
+					},
+					"brackets": {
+						"all": "모든 플레이어",
+						"chip-tooltip": "이 선을 표시하거나 숨기기",
+						"empty": "이 영웅에 대한 데이터가 아직 없습니다",
+						"period-tooltip": "금색 선에 포함할 내 경기를 정합니다. 각 구간의 선은 항상 최신 전체 통계를 사용합니다.",
+						"top": "상위 {{value}}%"
+					},
+					"stats": {
+						"everyone": "모든 사람",
+						"you": "나"
 					}
-				}
+				},
+				"average-placement": "평균 순위",
+				"highest-rating": "최고 평점",
+				"matches": "대전",
+				"placements": "순위",
+				"rating": {
+					"auto-region": "최신 게임의 지역인 {{value}}를 표시합니다. 위의 필터에서 다른 지역을 선택하세요."
+				},
+				"time-played": "플레이 시간",
+				"top-4": "상위 4"
 			},
 			"tavern-timings": {
 				"compare-heroes-tooltip": "MMR 상위 25% 중 1위 또는 2위로 끝난 플레이어: {{hero}} 대 모든 영웅",
@@ -62,21 +134,17 @@
 				"group-top-10": "상위 10%",
 				"group-winners": "1–2위",
 				"hover": {
-					"curve-step": "턴 {{turn}}에 T{{tier}}",
-					"no-placement-past-t4": "4등급 이후 순위는 없습니다. 5등급에 늦게 도달한 플레이어는 그만큼 오래 살아남은 사람입니다.",
 					"now": "지금",
 					"reach-title": "{{hero}}이(가) {{tier}}등급에 도달할 때",
-					"tier-on": "{{value}}등급",
-					"title": "{{hero}} · {{tier}}등급 → {{next}}",
-					"your-curve": "같은 커브의 플레이어 ({{curve}})"
+					"title": "{{hero}} - 티어 {{tier}} → {{next}}"
 				},
 				"legend-left": "왼쪽: {{group}}",
 				"legend-right": "오른쪽: {{group}}",
 				"never": "없음",
 				"no-data": "이 필터로는 이 영웅의 선술집 통계가 아직 없습니다.",
-				"openings-curve-header": "턴에 도달한 T2 · T3 · T4",
+				"openings-curve-header": "선술집 2·3·4단계 도달 턴",
 				"played": "플레이",
-				"reach-cell-tooltip": "턴 {{turn}}에 {{tier}}등급 · {{games}}게임<br/>평균 순위 {{avg}}.<br/>턴 {{turn}}에 아직 남은 상위 25% 플레이어: {{reference}}.",
+				"reach-cell-tooltip": "턴 {{turn}}의 티어 {{tier}} · {{games}} 게임<br/>평균 순위 {{avg}}.<br/>턴 {{turn}}에 아직 남은 상위 25% 플레이어: {{reference}}.",
 				"reach-column-header": "도달한 턴",
 				"reach-legend-better": "더 좋은 순위",
 				"reach-legend-never": "미도달: 그 등급에 도달한 모든 사람과 비교",
@@ -84,20 +152,20 @@
 				"reach-never": "미도달",
 				"reach-never-tooltip": "{{tier}}등급에 도달하지 않음 · {{games}}게임<br/>평균 순위 {{avg}}. {{from}}등급에 도달한 모든 게임의 {{reference}}와 비교.",
 				"reach-row": "{{from}}등급 → {{to}}",
-				"reach-subtitle": "MMR 상위 25% · 그 턴에 아직 남은 상위 25% 전체와의 순위 차이",
+				"reach-subtitle": "MMR 상위 25% - 그 턴에 아직 남은 상위 25% 플레이어들과의 순위 차이",
 				"reach-title": "각 등급에 언제 도달할지",
 				"recommended-best": "최고",
 				"recommended-curves-title": "추천 커브",
 				"recommended-delta-header": "평균 대비",
-				"recommended-delta-tooltip": "이 커브의 평균 순위를 같은 플레이어({{group}})의 모든 게임과 비교한 값입니다.",
+				"recommended-delta-tooltip": "이 커브의 평균 순위를 평균 ({{group}})과 비교한 값.",
 				"recommended-most-played": "최다 플레이",
 				"takeaway-ahead-text": "턴 {{turn}}에 {{tier}}등급 이상인 비율은 {{a}}%이고, 비교 대상은 {{b}}%입니다.",
 				"takeaway-ahead-title": "턴 {{turn}}에서 앞섬",
 				"takeaway-behind-title": "턴 {{turn}}에서 뒤처짐",
 				"takeaway-hold-range-title": "턴 {{from}}–{{to}}: 유지",
 				"takeaway-hold-title": "턴 {{turn}}: 유지",
-				"takeaway-level-range-title": "턴 {{from}}–{{to}}: 더 자주 업그레이드",
-				"takeaway-level-title": "턴 {{turn}}: 더 자주 업그레이드",
+				"takeaway-level-range-title": "{{from}}–{{to}}턴: 선술집 단계 상승",
+				"takeaway-level-title": "{{turn}}턴: 선술집 단계 상승",
 				"takeaway-points": "{{value}}점",
 				"takeaway-upgrade-text": "턴 {{turn}}: {{from}}등급인 사람의 {{a}}%가 {{to}}등급으로 가고, 비교 대상은 {{b}}%입니다.",
 				"takeaways-none": "두 집단 사이에 뚜렷한 차이가 없습니다.",
@@ -108,23 +176,106 @@
 				"tier-mix-tooltip-end-of-turn": "턴 종료 시 등급",
 				"tier-mix-tooltip-from-tier": "{{from}}등급 → {{to}}",
 				"tier-mix-tooltip-games": "플레이어",
-				"tier-mix-tooltip-title": "턴 {{turn}} · 아직 남은 플레이어",
-				"tier-mix-tooltip-upgraded": "이 턴에 업그레이드"
+				"tier-mix-tooltip-title": "턴 {{turn}} - 게임에 남아있는 플레이어",
+				"tier-mix-tooltip-upgraded": "이 턴에 업그레이드",
+				"board-all": "전체",
+				"board-all-tooltip": "보드 상태와 관계없이 모든 플레이어",
+				"board-avg": "평균",
+				"board-avg-tooltip": "해당 시점에 이 영웅의 보드 능력치 합계가 25~75백분위에 해당한 플레이어",
+				"board-label": "보드",
+				"board-strong": "강함",
+				"board-strong-tooltip": "해당 시점에 이 영웅의 보드 능력치 합계가 상위 25%에 해당한 플레이어",
+				"board-weak": "약함",
+				"board-weak-tooltip": "해당 시점에 이 영웅의 보드 능력치 합계가 하위 25%에 해당한 플레이어",
+				"compare-label": "비교",
+				"level-rate-from-row": "시작",
+				"level-rate-legend": "턴 시작 시 가장 많은 플레이어가 속한 선술집 단계 기준",
+				"level-rate-title": "턴별 선술집 단계 상승 비율",
+				"reach-all-boards": "모든 보드"
+			},
+			"dark-gift-picks": {
+				"games-range": "게임: {{range}}",
+				"gift-tooltip": "{{name}}: 제시 시 픽률 {{pickRate}}%, 영향도 {{impact}}(제시 {{offers}}회)",
+				"no-data": "이 필터로 아직 어둠의 선물 통계가 없습니다.",
+				"phase-all": "모든 턴",
+				"phase-early": "초반",
+				"phase-late": "후반",
+				"phase-mid": "중반",
+				"popularity-title": "인기도와 영향도",
+				"popularity-tooltip": "각 점은 1,000회 이상 제시된 어둠의 선물입니다. 오른쪽일수록 제시되었을 때 더 자주 선택하며, 위쪽일수록 같은 턴에 선물을 고른 다른 플레이어보다 최종 순위가 높습니다.",
+				"quadrant-overlooked": "저평가: 선택률이 낮지만 순위가 높음",
+				"quadrant-popular-better": "인기가 높고 순위도 높음",
+				"quadrant-popular-no-gain": "과대평가: 인기는 높지만 순위가 오르지 않음",
+				"quadrant-rare-worse": "선택률이 낮고 순위도 낮음",
+				"turn-by-turn-title": "턴별 통계",
+				"turn-by-turn-tooltip": "픽률: 세 가지 선택지 중 하나로 제시되었을 때 이 선물을 고른 비율입니다.<br/>영향도: 그 턴에 이 선물을 고른 플레이어의 평균 최종 순위에서, 같은 턴에 어둠의 발견에서 선택한 모든 플레이어의 평균 최종 순위를 뺀 값입니다."
+			},
+			"dark-gift-timings": {
+				"all-heroes-fallback": "{{hero}}의 경기 수가 아직 부족하여 모든 영웅을 표시합니다.",
+				"compare-heroes-tooltip": "상위 10% MMR: {{hero}} 대 모든 영웅",
+				"delta-header": "생존 플레이어 대비",
+				"delta-tooltip": "이 시점에 사용한 플레이어의 평균 순위를 두 번째 사용 시점에 생존한 그룹({{group}}) 전체의 평균과 비교합니다.",
+				"grid-cell-tooltip": "{{turn}}턴의 {{use}}: {{games}}경기<br/>평균 최종 순위: {{avg}}.<br/>{{turn}}턴에 생존한 같은 그룹의 플레이어: {{reference}}.",
+				"grid-column-header": "턴",
+				"grid-subtitle": "MMR 상위 25% 기준입니다. 해당 턴에 어둠의 선물을 사용한 플레이어를 같은 턴에 생존한 전체 플레이어와 비교합니다.",
+				"grid-title": "각 어둠의 발견을 사용해야 하는 시점",
+				"histogram-never": "이 단계까지 사용하지 않은 플레이어: {{value}}%",
+				"in-game-histogram-title": "플레이어가 {{use}}를 한 턴",
+				"in-game-timings-source": "첫 번째 및 두 번째 사용, {{group}}",
+				"in-game-yours-so-far": "내가 사용한 턴: {{turns}}",
+				"no-data": "이 필터로 이 영웅에 대한 어둠의 선물 통계가 아직 없습니다.",
+				"recommended-subtitle": "첫 번째 및 두 번째 사용의 턴, {{group}}.",
+				"recommended-title": "권장 타이밍",
+				"takeaway-ahead-text": "{{turn}}턴 종료까지 한 번 이상 사용한 비율은 {{a}}%로, 비교 그룹의 {{b}}%와 대비됩니다.",
+				"takeaway-ahead-title": "{{turn}}턴까지 더 많은 플레이어가 어둠의 선물을 사용함",
+				"takeaway-behind-title": "{{turn}}턴까지 더 적은 플레이어가 어둠의 선물을 사용함",
+				"takeaway-earlier-range-title": "{{from}}–{{to}}턴: 어둠의 선물을 더 자주 사용",
+				"takeaway-earlier-title": "{{turn}}턴: 어둠의 선물을 더 자주 사용",
+				"takeaway-later-range-title": "{{from}}–{{to}}턴: 어둠의 선물을 덜 자주 사용",
+				"takeaway-later-title": "{{turn}}턴: 어둠의 선물을 덜 자주 사용",
+				"takeaway-use-text-1": "{{turn}}턴, 사용 기회가 한 번 남았을 때 사용한 비율: {{a}}%(비교 그룹 {{b}}%).",
+				"takeaway-use-text-2": "{{turn}}턴, 사용 기회가 2번 남았을 때 한 번 사용한 비율: {{a}}%(비교 그룹 {{b}}%).",
+				"takeaway-use-text-3": "{{turn}}턴, 사용 기회가 3번 모두 남았을 때 한 번 사용한 비율: {{a}}%(비교 그룹 {{b}}%).",
+				"takeaways-title-heroes": "상위 플레이어가 다르게 하는 점",
+				"third-use": "세 번째 사용 턴의 중앙값: 상위 10%는 {{high}}, 하위 50%는 {{low}}.",
+				"use-1": "첫 번째 사용",
+				"use-2": "두 번째 사용",
+				"use-3": "세 번째 사용",
+				"uses-left-title": "턴별 남은 어둠의 발견 사용 횟수",
+				"uses-left-tooltip-from": "{{value}} 남음",
+				"uses-left-tooltip-groups": "턴 종료 시 남은 사용 횟수 ({{a}} - {{b}})",
+				"uses-left-tooltip-used": "이번 턴에 사용함"
+			},
+			"perfect-games": {
+				"all-perfect": "모두 완벽",
+				"header-board": "최종 전장",
+				"header-composition": "구성",
+				"header-rating": "평점",
+				"header-tribes": "로비의 종족"
+			},
+			"tier-list": {
+				"header-your-position": "내 평균 순위",
+				"impact-needs-turn": "영향은 카드가 사용된 턴에 따라 달라집니다. 턴 필터에서 턴을 선택하여 확인하세요.",
+				"quests-empty-subtitle": "현재 전장에 퀘스트가 등장하지 않거나 이 필터에 해당하는 경기가 아직 없습니다.",
+				"quests-empty-title": "퀘스트 통계 없음"
 			}
 		},
 		"decktracker": {
 			"deck-details": {
-				"export-deck-picture-button": "이미지 복사",
+				"export-deck-picture-button": "덱 이미지 복사",
 				"export-deck-picture-copied": "클립보드에 복사되었습니다!",
 				"export-deck-picture-copied-tooltip": "이제 원하는 소셜 네트워크에 붙여넣을 수 있습니다",
-				"export-deck-picture-failed": "스크린샷에 실패했습니다",
+				"export-deck-picture-failed": "이미지를 생성할 수 없습니다",
 				"export-deck-picture-still-working": "아직 작업 중...",
 				"export-deck-picture-tooltip": "덱 목록을 이미지로 클립보드에 복사합니다",
-				"export-deck-picture-working": "고해상도 스크린샷을 찍는 중..."
+				"export-deck-picture-working": "이미지 생성 중...",
+				"deck-list-title": "덱 목록"
 			},
 			"decks": {
 				"group-name-edit-tooltip": "그룹 이름 수정",
-				"group-name-label": "그룹 이름"
+				"group-name-label": "그룹 이름",
+				"deck-count-many": "덱 {{value}}개",
+				"deck-count-one": "덱 1개"
 			},
 			"filters": {
 				"time-filter": {
@@ -137,12 +288,97 @@
 			},
 			"meta": {
 				"load-error": "연결을 확인하고 다시 시도하세요.",
-				"load-error-title": "이 통계를 불러오지 못했습니다"
+				"load-error-title": "이 통계를 불러오지 못했습니다",
+				"deck": {
+					"added-cards-empty": "이 덱은 핵심 목록에 카드를 추가하지 않습니다",
+					"cards-count": "- {{value}}",
+					"removed-cards-empty": "이 덱은 모든 핵심 카드를 사용합니다"
+				},
+				"details": {
+					"cards": {
+						"times-discovered-header": "발견 횟수",
+						"times-discovered-header-tooltip": "카드가 발견된 횟수.",
+						"toss-hint": "경기의 50% 넘게 가져갔지만, 가져가면 승률이 낮아지는 카드입니다"
+					},
+					"overview": {
+						"best-matchups": "최적의 매치업",
+						"compared-with-archetype": "원형과 비교하여",
+						"core-only": "핵심만",
+						"curve-tooltip": "비용이 {{cost}}인 카드 {{count}}장",
+						"games": "{{value}} 게임",
+						"keep": "가져가기",
+						"keep-tooltip": "시작 손패에 이 카드를 가져갔을 때 덱의 평균 승률보다 높아지는 정도(%p)",
+						"mana-curve": "마나 곡선",
+						"most-played-list": "가장 많이 플레이된 목록",
+						"mulligan-advice": "멀리건 조언",
+						"no-matchups": "각 직업에 대한 게임이 아직 충분하지 않음",
+						"no-mulligan": "아직 멀리건 데이터가 충분하지 않음",
+						"no-variants": "원형의 덱을 열어 덱 목록을 확인하세요",
+						"share-header": "점유율",
+						"toss": "교체하기",
+						"toss-tooltip": "{{keepRate}}%의 경기에서 가져갔지만, 가져가면 승률이 낮아집니다",
+						"variant-header": "변형",
+						"variant-name": "변형 {{value}}",
+						"variants": "변형",
+						"variants-legend": "게임 수, 원형의 점유율, 승률, 그리고 핵심 목록과 비교하여 추가된 카드(녹색) 또는 제거된 카드(빨간색)",
+						"variations-summary": "카드 {{added}}장 추가 · 핵심 카드 {{removed}}장 제외",
+						"vs-core-header": "핵심 목록 대비",
+						"worst-matchups": "불리한 매치업"
+					}
+				},
+				"dust-unit": "가루",
+				"free-deck": "무료",
+				"games-label": "게임",
+				"low-sample-tooltip": "게임 {{value}}개 미만: 이 승률을 참고용으로만 사용하세요",
+				"overview-header": "개요"
+			},
+			"deck-summary": {
+				"created-short": "생성: {{value}}",
+				"few-games-tooltip": "{{value}}경기 미만의 기록을 바탕으로 하므로 정확도가 낮을 수 있습니다.",
+				"games-many": "{{value}} 게임",
+				"games-one": "1 게임"
+			},
+			"deckbuilder": {
+				"average-cost": "평균 비용",
+				"cards-to-go": "카드 {{value}}장 필요",
+				"craft-cost-tooltip": "보유하지 않은 카드 1장을 제작하는 데 필요한 가루",
+				"deck-complete": "덱 완성됨",
+				"drafts-continue": "시작합니다",
+				"drafts-delete": "이 임시 덱 삭제",
+				"drafts-title": "내 임시 덱",
+				"dust-to-craft": "제작에 필요한 가루",
+				"format-label": "형식",
+				"issue-too-many-cards": "카드 {{value}}장 초과",
+				"issue-too-many-copies": "{{value}}의 복사본이 너무 많습니다",
+				"owned-only": "보유 카드만",
+				"owned-only-tooltip": "소유한 카드만 표시",
+				"rename-tooltip": "덱 이름 변경"
+			},
+			"ladder-stats": {
+				"cell-tooltip": "{{games}} 게임",
+				"matrix-title": "매치업별 승률",
+				"turn-order-all": "선공과 후공"
+			},
+			"matchup-info": {
+				"opponent-header": "상대방",
+				"title": "매치업"
+			},
+			"stats": {
+				"games": "게임",
+				"going-first": "선공",
+				"on-the-coin": "후공",
+				"time-played": "플레이 시간"
 			}
 		},
 		"lottery": {
 			"hide-account-name": "계정 이름 숨기기",
-			"hide-account-name-tooltip": "복권 창에서 계정 이름을 숨깁니다"
+			"hide-account-name-tooltip": "복권 창에서 계정 이름을 숨깁니다",
+			"lottery": {
+				"stats": {
+					"aberrationsPlayed-label": "낸 변형물",
+					"aberrationsPlayed-tooltip": "변형물을 낼 때마다 {{pointsGained}}점을 획득합니다"
+				}
+			}
 		},
 		"premium": {
 			"billing": {
@@ -182,6 +418,14 @@
 				"copy-web-link": "웹 링크 복사",
 				"watch-replay-in-app-button": "앱에서",
 				"played-on-mobile": "모바일에서 플레이"
+			},
+			"class-icon-toggle": {
+				"class-icons": "직업 아이콘",
+				"hero-portraits": "영웅 초상화"
+			},
+			"list": {
+				"day-summary-rating": "이날 {{games}}경기의 평점 변동",
+				"day-summary-record": "이날 {{games}}경기의 승패"
 			}
 		},
 		"tray": {
@@ -189,7 +433,7 @@
 			"log-out": "로그아웃 ({{username}})",
 			"main-window-requires-premium": "메인 창 (프리미엄 필요)",
 			"open-log-folder": "로그 폴더 열기",
-			"premium-required-tooltip": "Firestone — 프리미엄 계정이 필요합니다. 메뉴에서 로그인해 주세요.",
+			"premium-required-tooltip": "Firestone - 프리미엄 계정이 필요합니다. 메뉴에서 로그인하세요.",
 			"settings-requires-premium": "설정 (프리미엄 필요)"
 		},
 		"updates": {
@@ -204,7 +448,28 @@
 		"cards": {
 			"back-to-assemble": "모든 조립 카드",
 			"back-to-discover": "모든 발견 카드",
-			"stats": "통계"
+			"stats": "통계",
+			"assemble-base-header": "기본 하수인 - 전체 {{value}}개",
+			"assemble-left-part": "왼쪽 부분",
+			"assemble-right-part": "오른쪽 부분",
+			"assemble-seen-tooltip": "제시율: 기본 선택지로 이 하수인이 제시된 비율",
+			"assemble-show-all": "{{value}}개 하수인 모두 표시",
+			"assemble-show-less": "접기",
+			"class-filter-placeholder": "직업",
+			"class-header": "직업",
+			"discover-filters": {
+				"all-costs": "모든 비용",
+				"all-formats": "모두",
+				"all-rarities": "모든 희귀도",
+				"cost": "{{value}} 마나",
+				"rarity-common": "일반",
+				"rarity-epic": "특급",
+				"rarity-legendary": "전설",
+				"rarity-rare": "희귀",
+				"standard-only": "정규전만"
+			},
+			"no-card-matches": "이 필터와 일치하는 카드가 없습니다",
+			"search-card-placeholder": "카드 검색..."
 		},
 		"feature-spotlights": {
 			"cardTooltipUseCanvasFallback": {
@@ -245,9 +510,9 @@
 				"base": "기반",
 				"before": "이전",
 				"bottom-taken": "아래 절반을 가져옴",
-				"choice-tag": "선택 · {{kind}}",
+				"choice-tag": "선택 - {{kind}}",
 				"decided": "{{seconds}}초 만에 결정",
-				"deck-change": "덱 {{before}}장 → {{after}}장 · 마나 {{cost}}",
+				"deck-change": "덱 {{before}}장 → {{after}}장 - {{cost}} 마나",
 				"drawn": "뽑음",
 				"end-of-game": "게임 종료",
 				"forged": "제련",
@@ -273,7 +538,7 @@
 				"other-option": "다른 쪽",
 				"picked": "선택함",
 				"picked-option": "고른 쪽",
-				"progress": "{{position}} / {{count}}단계 · {{elapsed}} / {{total}}",
+				"progress": "{{count}} 중 {{position}}단계 - {{elapsed}} / {{total}}",
 				"restart": "멀리건부터 다시",
 				"result-label": "결과",
 				"result": {
@@ -291,7 +556,7 @@
 				},
 				"top-taken": "위 절반을 가져옴",
 				"turn": "턴 {{turn}}",
-				"turn-source": "턴 {{turn}} · {{source}}",
+				"turn-source": "턴 {{turn}} - {{source}}",
 				"watch-key-moments": "주요 순간 {{count}}개 보기",
 				"you-forged": "카드를 제련했습니다",
 				"you-offered": "내가 받은 제안",
@@ -366,7 +631,7 @@
 				"lobby": "로비",
 				"minutes": "{{n}}분",
 				"mode": "모드",
-				"mode-solo": "전장 · 솔로",
+				"mode-solo": "전장 - 솔로",
 				"next": "다음:",
 				"offer-from": "{{source}}의 {{title}}",
 				"other-players": "다른 플레이어",
@@ -486,7 +751,7 @@
 				"label": "리플레이 준비 중",
 				"parsing": "리플레이 분석 중",
 				"preparing": "리플레이를 준비하는 중",
-				"progress": "리플레이 준비 중 · {{turn}} / {{total}}턴"
+				"progress": "다시 보기 준비 중 – 전체 {{total}}턴 중 {{turn}}턴"
 			},
 			"minion": {
 				"ability-available": "사용 가능",
@@ -505,7 +770,7 @@
 			},
 			"stage": {
 				"cast": "시전한 주문",
-				"deck-title": "{{name}} · 덱",
+				"deck-title": "{{name}} - 덱",
 				"enchantments": "마법 부여",
 				"keyword": {
 					"colossal": "거수",
@@ -528,7 +793,7 @@
 				"hint": "줄을 누르면 그 시점으로 이동합니다",
 				"key-moments": "주요 순간",
 				"title": "이벤트",
-				"turn-title": "턴 {{turn}} · {{side}}"
+				"turn-title": "턴 {{turn}} - {{side}}"
 			},
 			"story": {
 				"a-card": "카드",
@@ -601,6 +866,46 @@
 				"previous": "오른쪽으로 밀어 이전 단계",
 				"title": "밀어서 리플레이 이동"
 			}
+		},
+		"collection": {
+			"card-back": {
+				"not-owned": "소유하지 않음",
+				"owned": "소유함"
+			},
+			"card-versions": {
+				"diamond": "다이아몬드",
+				"golden": "황금",
+				"normal": "일반",
+				"owned": "{{value}}개 소유함",
+				"signature": "특별 일러스트",
+				"title": "버전"
+			},
+			"sets": {
+				"golden": "황금",
+				"owned": "소유함"
+			}
+		},
+		"global": {
+			"controls": {
+				"multiselect-remove": "제거"
+			},
+			"redesign": {
+				"locked-tooltip": "프리미엄 기능: 구독하여 잠금 해제하세요",
+				"low-sample": "경기 수 부족",
+				"low-sample-tooltip": "이 통계에 대한 게임이 많지 않으므로 정보를 참고용으로만 사용하세요",
+				"other": "기타",
+				"placement-bar-tooltip": "{{place}}위: 전체 경기의 {{value}}%"
+			}
+		},
+		"tavern-brawl": {
+			"average-mark-tooltip": "표시는 해당 선술집 난투에서 Firestone 사용자들의 평균 승률({{value}}%)입니다.",
+			"average-winrate": "평균 승률",
+			"buildable": "수집품에서 최고 덱을 만들 수 있습니다",
+			"copy-deck": "덱 복사",
+			"few-games": "경기 수가 적음",
+			"games": "게임",
+			"started": "시작됨",
+			"top-decks": "최고 덱"
 		}
 	},
 	"archetype": {
@@ -836,11 +1141,28 @@
 		"void-cthun-dh": "공허 크툰 악마사냥꾼",
 		"yogg-paladin": "요그 성기사",
 		"yshaarj-warrior": "이샤라즈 전사",
-		"zee-cthun-shaman": "지 크툰 주술사"
+		"zee-cthun-shaman": "지 크툰 주술사",
+		"ayaya-harold-rogue": "아야야 해롤드 도적",
+		"bbb-vyranoth-dk": "비라노스 혈기 죽음의 기사",
+		"bfu-vyranoth-dk": "비라노스 BFU 죽음의 기사",
+		"bu-nzoth-dk": "느조스 BU 죽음의 기사",
+		"deathrattle-druid": "죽음의 메아리 드루이드",
+		"ff-stego-herenn-dk": "스테고 헤렌 FF 죽음의 기사",
+		"harold-blood-dk": "해롤드 혈기 죽음의 기사",
+		"loh-cky-druid": "로흐 CKY 드루이드",
+		"nzoth-dh": "느조스 악마사냥꾼",
+		"nzoth-paladin": "느조스 성기사",
+		"unholy-nzoth-dk": "느조스 부정 죽음의 기사",
+		"uuu-nzoth-handbuff-dk": "느조스 손패 강화 부정 죽음의 기사",
+		"yogg-priest": "요그 사제",
+		"yogg-warlock": "요그 흑마법사",
+		"yogg-warrior": "요그 전사"
 	},
 	"battlegrounds": {
 		"battle": {
-			"odds-banner-label": "전투 승률"
+			"odds-banner-label": "전투 승률",
+			"waiting-for-boards": "다음 전투 시뮬레이션 중…",
+			"waiting-for-next-board": "다음 상대의 보드가 확인되면 전투 승패 확률을 표시합니다"
 		},
 		"in-game": {
 			"dark-gifts": {
@@ -910,12 +1232,39 @@
 				"turns-open": "{{min}}–{{max}}",
 				"turns-plus": "{{min}}+",
 				"uses-left": "{{value}}회 남음",
-				"wiki-link": "Hearthstone 위키 — 어둠의 선물",
-				"wiki-source": "출처:"
+				"wiki-link": "하스스톤 위키 – 어둠의 선물",
+				"wiki-source": "출처:",
+				"expired-folded": "더 이상 제시되지 않는 선물 {{value}}개",
+				"group-last-chance": "마지막 기회",
+				"group-later": "나중에 도착",
+				"group-open": "지금 선택 가능",
+				"timings": "타이밍"
 			},
 			"minions-list": {
 				"hide-all-mechanics-tooltip": "능력 탭을 접어 주요 키워드만 표시합니다",
-				"show-all-mechanics-tooltip": "능력 탭을 펼쳐 지원되는 모든 키워드를 표시합니다"
+				"show-all-mechanics-tooltip": "능력 탭을 펼쳐 지원되는 모든 키워드를 표시합니다",
+				"card-count": "{{value}}장",
+				"compositions": {
+					"timewarped-header": "타임워프",
+					"timewarped-header-tooltip": "획득하면 조합을 크게 향상시키는 희귀한 타임워프 카드"
+				}
+			},
+			"opponents": {
+				"last-fight-tooltip": "{{hero}} 상대로 {{turn}}턴: {{damage}} 피해",
+				"last-fights-title": "최근 전투",
+				"last-opponent-tag": "최근 상대방",
+				"leaderboard-list-title": "로비",
+				"mmr-unit": "레이팅",
+				"mmr-unknown-tooltip": "MMR 알 수 없음: 이 플레이어는 공개 순위표에서 찾을 수 없습니다",
+				"turn-short": "T{{value}}",
+				"win-streak": "{{value}}연승"
+			},
+			"trinkets": {
+				"avg-place": "순위",
+				"bracket-all": "모든 플레이어",
+				"bracket-top-25": "상위 25% 플레이어",
+				"picked": "선택됨",
+				"stats-for": "{{value}} 통계입니다. 숫자에 마우스를 올리면 {{other}} 통계를 확인할 수 있습니다."
 			}
 		},
 		"sim": {
@@ -940,7 +1289,33 @@
 			"undead-army-health": "언데드 군대 체력",
 			"undead-army-health-tooltip": "언데드가 추가로 받는 체력",
 			"cards-discarded-this-game": "이번 게임에서 버린 카드",
-			"cards-discarded-this-game-tooltip": "이번 게임에서 버린 카드 수"
+			"cards-discarded-this-game-tooltip": "이번 게임에서 버린 카드 수",
+			"add-and-pick-next": "추가 및 다음 선택",
+			"add-button": "추가",
+			"add-enchantment-placeholder": "마법 부여 추가...",
+			"add-minion-title": "하수인 추가",
+			"enchantment-search-placeholder": "마법 부여 검색...",
+			"enchantments-all": "모두",
+			"enchantments-none": "마법 부여 없음",
+			"enchantments-set": "확장팩:",
+			"enchantments-title": "마법 부여",
+			"keywords-title": "키워드",
+			"minion-duplicate": "복제",
+			"minion-edit": "수정",
+			"minion-move": "팀원의 보드로 이동",
+			"minion-remove": "제거",
+			"mode-duos": "듀오",
+			"mode-solo": "솔로",
+			"out-of-date": "업데이트 필요",
+			"select-a-hero": "영웅 선택",
+			"select-a-hero-power": "Select a 영웅 power",
+			"select-a-quest-reward": "Select a 퀘스트 reward",
+			"select-a-trinket": "장신구 선택",
+			"shared-health": "공유 총 체력",
+			"stored-value-1": "값 1",
+			"stored-value-2": "값 2",
+			"stored-values-title": "저장된 값",
+			"swap-teammate": "교체"
 		},
 		"hero-selection": {
 			"recap": {
@@ -969,7 +1344,26 @@
 			"avg-position-details-tooltip-estimated-position": "예상 순위",
 			"avg-position-details-tooltip-hero-average": "영웅 평균",
 			"avg-position-details-tooltip-lobby-tribes": "이 로비의 종족",
-			"pick-rate-label": "선택률:"
+			"pick-rate-label": "선택률:",
+			"best-timings-title": "최고 타이밍",
+			"card-avg-place": "순위",
+			"card-pick-rate": "픽률",
+			"card-your-games": "당신의 게임",
+			"placements-title": "순위",
+			"you-value": "나: {{value}}"
+		},
+		"banned-tribes": {
+			"title-available": "로비의 하수인 종족",
+			"title-banned": "차단 종족"
+		},
+		"board": {
+			"final-board": "최종 보드",
+			"seen-one-turn-ago": "1턴 전 보드"
+		},
+		"post-match-stats": {
+			"damage-dealt": "입힌",
+			"damage-legend": "이번 게임의 피해:",
+			"damage-taken": "받은"
 		}
 	},
 	"bgs-comp": {
@@ -1041,12 +1435,18 @@
 		"murloc_end_of_turn": "턴 종료 멀록",
 		"quilboar_gem_spam": "보석 난사 가시멧돼지",
 		"undead_apm": "APM 언데드",
-		"undead_eternal_knight": "영원의 기사 언데드"
+		"undead_eternal_knight": "영원의 기사 언데드",
+		"aberration_ooze": "수액 변형물",
+		"beast_goldrinn's_blessing": "골드린의 축복 야수",
+		"demon_shop_buff": "선술집 강화 악마",
+		"dragon_end_of_turn": "턴 종료 효과 용족",
+		"elemental_bonus_keyword": "추가 키워드 정령",
+		"elemental_deathrattle": "죽음의 메아리 정령",
+		"mech_divine_shield": "천상의 보호막 기계",
+		"murloc_spell": "주문 멀록",
+		"quilboar_bonus_keyword": "추가 키워드 가시멧돼지"
 	},
 	"counters": {
-		"ancestral-automaton": {
-			"player": "이번 게임에서 고대의 자동인형을 {{value}}회 소환했습니다"
-		},
 		"animal-companion-aura": {
 			"opponent": "동물 친구 카드가 비용 ({{value}})의 야수를 소환합니다",
 			"player": "동물 친구 카드가 비용 ({{value}})의 야수를 소환합니다"
@@ -1264,7 +1664,17 @@
 					"both": "둘 다",
 					"community": "커뮤니티",
 					"personal": "내 통계"
-				}
+				},
+				"chip-format": "형식",
+				"chip-opponent": "상대방",
+				"chip-period": "기간",
+				"chip-rank": "순위",
+				"chip-turn": "턴",
+				"loading": "멀리건 데이터 로딩 중…"
+			},
+			"lobby": {
+				"tab-cards": "카드",
+				"tab-mulligan": "멀리건"
 			}
 		},
 		"prepared-tooltip": "이 카드는 {{value}} 마나로 준비되었습니다",
@@ -1273,7 +1683,8 @@
 			"on-board-secret": "이 비밀은 전장에 있습니다"
 		},
 		"zones": {
-			"void": "공허"
+			"void": "공허",
+			"legendary-bucket": "카드 묶음 – {{cardName}}"
 		},
 		"created-by-label": "생성한 이",
 		"drawn-by-label": "뽑은 이",
@@ -1286,7 +1697,11 @@
 		"card-tooltip-assemble-pick-rate": "픽률",
 		"card-tooltip-assemble-sort-by": "정렬",
 		"gift-reborn-from": "환생：<br/> {{value}}",
-		"assembled-card": "조립: {{value}}"
+		"assembled-card": "조립: {{value}}",
+		"gift-created-by-unknown": "다른 카드가 생성함",
+		"unknown-card-drawn": "{{value}}턴에 뽑음",
+		"unknown-card-kept": "멀리건에서 가져감",
+		"unknown-cards-count": "{{value}}개의 알 수 없는 카드"
 	},
 	"ftue": {
 		"experience": {
@@ -1333,28 +1748,37 @@
 			},
 			"title": "Firestone이 하는 일"
 		},
-		"setup-intro": "이 짧은 설정으로 시작하기 전에 앱을 취향에 맞게 맞출 수 있습니다.",
+		"setup-intro": "짧은 설정을 마치면 플레이 전에 앱을 원하는 대로 구성할 수 있습니다.",
 		"subtitle-2": "두 가지 주요 구성이 있습니다. 최선의 결정을 돕는 실시간 정보가 있는 게임 내 오버레이, 그리고 모든 게임 통계와 카드 수집품 등이 있는 데스크톱 앱입니다."
 	},
 	"global": {
 		"mechanics": {
 			"interactable_object": "활성화",
-			"cards_discarded_this_game": "버리기"
+			"cards_discarded_this_game": "버리기",
+			"bacon_elemental_invocation": "원소의 기원",
+			"bacon_mission": "임무",
+			"bacon_old_god": "신",
+			"keyword_resilient": "튼튼함"
 		},
 		"set": {
 			"azeroths_most_wanted": "아제로스의 현상수배범",
 			"restoration_of_azeroth": "아제로스의 복원"
+		},
+		"hs-terms": {
+			"resilient": "튼튼함"
 		}
 	},
 	"settings": {
 		"battlegrounds": {
 			"general": {
 				"show-timewarped-stats-label": "시간왜곡 통계 표시",
-				"show-timewarped-stats-tooltip": "제안되는 시간왜곡 카드의 평균 순위를 표시합니다."
+				"show-timewarped-stats-tooltip": "제안되는 시간왜곡 카드의 평균 순위를 표시합니다.",
+				"trinket-stats-bracket-label": "장신구 통계의 대상 그룹",
+				"trinket-stats-bracket-tooltip": "장신구 상점 통계를 집계할 플레이어 그룹을 선택합니다. 경기 중 값에 마우스를 올리면 다른 그룹의 통계를 표시합니다."
 			},
 			"overlay": {
 				"always-show-tavern-tier-label": "선술집 등급 항상 표시",
-				"always-show-tavern-tier-tooltip": "전장 리더보드에서 각 플레이어의 현재 선술집 등급을 초상화 옆에 표시합니다.",
+				"always-show-tavern-tier-tooltip": "전장 순위표에서 각 플레이어 초상화 옆에 현재 선술집 단계를 표시하고, 로비 목록에는 단계와 주 종족을 표시합니다.",
 				"counter-fodder-refresh-label": "먹잇감 새로고침",
 				"counter-fodder-refresh-tooltip": "남은 먹잇감 새로고침 횟수를 표시합니다",
 				"counter-mrrglton-played-label": "낸 멀글톤",
@@ -1378,8 +1802,12 @@
 				"quest-stats-frame-size-label": "퀘스트 위젯 크기",
 				"quest-stats-size-label": "퀘스트 통계 크기",
 				"tavern-stats-label": "마우스를 올리면 선술집 통계",
-				"tavern-stats-tooltip": "선술집 업그레이드 버튼에 마우스를 올리면 영웅의 추천 커브와 다음 등급에 보통 도달하는 시점을 보여 줍니다."
-			}
+				"tavern-stats-tooltip": "선술집 업그레이드 버튼에 마우스를 올리면 영웅의 추천 커브와 다음 등급에 보통 도달하는 시점을 보여 줍니다.",
+				"leaderboard-as-list-label": "순위표 정보를 별도 목록에 표시",
+				"leaderboard-as-list-tooltip": "각 영웅 초상화 아래가 아닌, 화면의 아무 곳에나 이동할 수 있는 별도의 목록에 플레이어 이름, MMR 및 선술집 티어를 표시합니다.",
+				"leaderboard-list-size-label": "리더보드 목록 크기"
+			},
+			"use-new-tribe-icons-label": "새로운 종족 아이콘 사용"
 		},
 		"decktracker": {
 			"global": {
@@ -1415,8 +1843,7 @@
 			},
 			"opponent-deck": {
 				"counters": {
-					"ancestral-automaton-label": "고대의 자동인형",
-					"ancestral-automaton-tooltip": "상대가 고대의 자동인형을 소환한 횟수를 표시합니다",
+					"ancestral-automaton-label": "{{cardName}}",
 					"bashana-label": "바샤나",
 					"bashana-tooltip": "바샤나의 나무정령에서 시전할 마나가 얼마나 남았는지 표시합니다",
 					"flesh-giant-tooltip": "상대가 {{classes}}(으)로 플레이할 때, 상대 턴 동안 상대 영웅의 체력이 몇 번 변경되었는지 표시합니다",
@@ -1433,7 +1860,12 @@
 					"nzoth-dreams-end-tooltip": "켜 두면, 상대가 죽음의 메아리 하수인을 한 마리 이상 소환한 뒤 소환한 수와 느조스, 꿈의 끝의 현재 비용을 표시합니다"
 				},
 				"extra-info-label": "추가 정보 표시",
-				"extra-info-tooltip": "비용 감소처럼 추가 정보를 알 때 상대 손패의 카드에 표시를 보여 줍니다"
+				"extra-info-tooltip": "비용 감소처럼 추가 정보를 알 때 상대 손패의 카드에 표시를 보여 줍니다",
+				"legendary-buckets-collapsed": "접힘",
+				"legendary-buckets-expanded": "펼침",
+				"legendary-buckets-label": "투기장 전설 카드 묶음",
+				"legendary-buckets-off": "끄기",
+				"legendary-buckets-tooltip": "투기장과 지하 투기장에서 상대 덱의 전설 카드 묶음을 추정하여 표시합니다. 접은 상태에서도 제목이 표시되어 경기 중에 열 수 있습니다."
 			},
 			"your-deck": {
 				"counters": {
@@ -1508,7 +1940,6 @@
 					"nzoth-dreams-end-tooltip": "느조스, 꿈의 끝이 손패나 덱에 있을 때, 소환한 죽음의 메아리 하수인 수와 현재 비용을 표시합니다",
 					"yshaarj-titan-bane-label": "이샤라즈, 티탄의 파멸",
 					"yshaarj-titan-bane-tooltip": "이샤라즈, 티탄의 파멸이 손패나 덱에 있을 때, 하수인에 써야 할 마나가 얼마나 남았는지 표시합니다",
-					"ancestral-automaton-tooltip": "고대의 전투로봇을 소환한 횟수를 표시합니다",
 					"crash-of-thunder-label": "빗발치는 천둥",
 					"crash-of-thunder-tooltip": "손패나 덱에 빗발치는 천둥이 있으면, 이번 턴에 시전한 자연 주문 수를 표시합니다",
 					"cthun-cost-label": "크툰 비용",
@@ -1527,10 +1958,10 @@
 		},
 		"general": {
 			"account": {
-				"intro": "기존 Overwolf Firestone 로그인에 Battle.net 계정을 연결하면 Battle.net으로 로그인하고 같은 게임 기록을 유지할 수 있습니다.",
-				"intro-battlenet": "Battle.net으로 로그인되어 있습니다. 기존 Overwolf 계정을 연결하면 그 대전 기록을 이 로그인으로 가져옵니다.",
-				"intro-battlenet-linked": "이 Battle.net 로그인은 Overwolf Firestone 계정에 연결되어 있습니다. 연결을 해제하면 각 로그인을 따로 사용합니다.",
-				"intro-battlenet-linked-overwolf": "이 Battle.net 로그인은 Overwolf 계정에 연결되어 해당 대전 기록을 볼 수 있습니다. Overwolf 연결을 해제하면 각 로그인을 따로 사용합니다.",
+				"intro": "Battle.net 계정을 기존 Overwolf Firestone 계정에 연결하여 Battle.net으로 로그인하고 동일한 게임 기록을 유지할 수 있습니다.",
+				"intro-battlenet": "Battle.net으로 로그인되어 있습니다. 기존 Overwolf 계정을 연결하여 해당 대전 기록을 이 계정으로 가져옵니다.",
+				"intro-battlenet-linked": "이 Battle.net 계정은 귀하의 Overwolf Firestone 계정에 연결되어 있습니다. 각 로그인을 별도로 사용하려면 연결을 해제하십시오.",
+				"intro-battlenet-linked-overwolf": "이 Battle.net 계정은 Overwolf 계정에 연결되어 있습니다. 각 계정을 별도로 사용하려면 Overwolf 연결을 해제하십시오.",
 				"intro-signed-out": "로그인하면 게임 기록을 동기화합니다. 그다음 다른 로그인 제공자를 연결할 수 있습니다.",
 				"link-battlenet-button": "연결",
 				"link-battlenet-label": "Battle.net",
@@ -1546,10 +1977,10 @@
 				"not-signed-in": "로그인되어 있지 않습니다.",
 				"perks-history-detail": "계정에 묶이지 않은 게임은 약 1년 후 정리됩니다.",
 				"perks-history-title": "평생 대전 기록",
-				"perks-intro": "로그인은 무료입니다. Firestone이 더 잘 동작하게 해 줄 뿐입니다.",
+				"perks-intro": "무료 계정으로 다음을 받습니다:",
 				"perks-lottery-detail": "2주마다 2개월 프리미엄 구독에 당첨될 기회가 있습니다.",
 				"perks-lottery-title": "복권 추첨에 참여",
-				"perks-replays-detail": "계정이 없으면 리플레이 파일은 60일 뒤에 삭제되고, 로그인한 상태에서는 1년 뒤입니다(프리미엄 사용자는 영구 보관).",
+				"perks-replays-detail": "계정이 없으면 리플레이 파일은 60일 후에 삭제되며, 로그인한 상태에서는 1년 후에 삭제됩니다(프리미엄 사용자는 영구 보관).",
 				"perks-replays-title": "리플레이를 더 오래 보관",
 				"perks-sync-detail": "다시 설치하거나 컴퓨터를 바꿔도 대전 기록과 통계를 모두 가져옵니다.",
 				"perks-sync-title": "데이터 유지",
@@ -1590,7 +2021,8 @@
 				"unlink-generic-label": "계정",
 				"unlink-provider-button": "해제",
 				"unlink-provider-confirmation": "계속할까요?",
-				"unlink-provider-tooltip": "{{provider}}을(를) 이 Firestone 계정의 로그인 수단에서 제거합니다."
+				"unlink-provider-tooltip": "{{provider}}을(를) 이 Firestone 계정의 로그인 수단에서 제거합니다.",
+				"link-provider-failed": "연결을 시작할 수 없습니다. 나중에 다시 시도해 주세요."
 			},
 			"addons": {
 				"empty": "애드온이 없습니다. 폴더를 열고 애드온 패키지를 넣으세요.",
@@ -1622,7 +2054,41 @@
 						"common-2": "하이라이트 색",
 						"secondary-text": "보조 텍스트 색",
 						"text": "텍스트 색",
-						"title": "제목 색"
+						"title": "제목 색",
+						"class-deathknight": "죽음의 기사",
+						"class-demonhunter": "악마사냥꾼",
+						"class-druid": "드루이드",
+						"class-hunter": "사냥꾼",
+						"class-mage": "마법사",
+						"class-neutral": "중립",
+						"class-paladin": "성기사",
+						"class-priest": "사제",
+						"class-rogue": "도적",
+						"class-shaman": "주술사",
+						"class-warlock": "흑마법사",
+						"class-warrior": "전사",
+						"loss": "패배",
+						"rarity-common": "일반 희귀도",
+						"rarity-epic": "특급 희귀도",
+						"rarity-free": "무료 희귀도",
+						"rarity-legendary": "전설 희귀도",
+						"rarity-rare": "희귀 희귀도",
+						"result-loss": "경기 기록의 패배",
+						"result-win": "경기 기록의 승리",
+						"scale-high": "통계 색상 범위(최고)",
+						"scale-low": "통계 색상 범위(최저)",
+						"stat-attack": "공격 시",
+						"stat-cost": "비용",
+						"stat-health": "체력",
+						"tie": "무승부",
+						"tier-a": "티어 A",
+						"tier-b": "티어 B",
+						"tier-c": "티어 C",
+						"tier-d": "티어 D",
+						"tier-e": "티어 E",
+						"tier-s": "티어 S",
+						"win": "승리",
+						"window-background": "창 배경"
 					},
 					"custom": "사용자 지정",
 					"customize-button": "사용자 지정 테마 만들기",
@@ -1636,7 +2102,8 @@
 					"firestone-dark": "Firestone 다크",
 					"group": {
 						"battlegrounds": "전장 색",
-						"general": "색"
+						"general": "색",
+						"results": "결과 색상"
 					},
 					"import-button": "파일에서 가져오기",
 					"import-error": "올바른 Firestone 오버레이 테마가 아닌 것 같습니다.",
@@ -1646,7 +2113,15 @@
 					"save-button": "새 테마로 저장",
 					"saved-themes": "저장한 테마",
 					"selector-label": "테마",
-					"title": "오버레이 테마"
+					"title": "테마",
+					"app-selector-label": "앱 테마",
+					"battlegrounds-selector-label": "전장 오버레이",
+					"brown": "갈색",
+					"constructed-selector-label": "하스스톤, 투기장 및 용병단 오버레이",
+					"follow-app": "앱 테마와 동일",
+					"magenta": "마젠타",
+					"plum": "플럼",
+					"results-hint": "승리, 무승부, 패배와 통계의 좋고 나쁜 값을 색상으로 구분할 때 사용합니다."
 				}
 			},
 			"launch": {
@@ -1669,13 +2144,19 @@
 				"disable-overlay-shared-texture-label": "빠른 게임 내 오버레이 끄기",
 				"disable-overlay-shared-texture-tooltip": "기본적으로 게임 내 오버레이는 그래픽 카드를 통해 게임에 바로 전달되어 CPU를 훨씬 덜 씁니다. 오버레이가 안 보이거나, 이상해 보이거나, 게임 클릭을 막으면 이 옵션을 켜세요. 다음번 Hearthstone 시작부터 적용됩니다.",
 				"show-main-window-on-launch-label": "실행 시 메인 창 열기",
-				"show-main-window-on-launch-tooltip": "끄면 Firestone이 시스템 트레이에서 시작합니다. 메인 창은 트레이 아이콘에서 여세요."
+				"show-main-window-on-launch-tooltip": "끄면 Firestone이 시스템 트레이에서 시작합니다. 메인 창은 트레이 아이콘에서 여세요.",
+				"startup-launch-action-label": "Firestone 실행 시",
+				"startup-launch-action-options": {
+					"battle-net": "Battle.net 열기",
+					"hearthstone": "하스스톤 실행",
+					"off": "끄기"
+				},
+				"startup-launch-action-tooltip": "Firestone을 수동으로 시작할 때 Firestone이 열게 할 것을 선택하세요."
 			},
 			"menu": {
 				"account": "계정",
 				"addons": "애드온",
-				"hotkeys": "단축키",
-				"privacy": "개인정보"
+				"hotkeys": "단축키"
 			},
 			"mods": {
 				"auto-update-all": "모두",
@@ -1762,10 +2243,12 @@
 				"list-size-label": "퀘스트 목록 크기"
 			},
 			"data": {
-				"refresh-signed-out": "서버에서 전체 게임 기록을 다시 받으려면 로그인해야 합니다."
+				"refresh-signed-out": "서버에서 전체 게임 기록을 다시 받으려면 로그인해야 합니다.",
+				"keep-local-games-label": "로컬 게임 유지",
+				"keep-local-games-tooltip": "새로고침 시, 앱에는 있지만 서버에는 더 이상 없는 게임(예: 자동으로 삭제된 경우)은 유지합니다. 서버에서 오는 게임만 유지하고 로컬 게임은 제거하려면 이 설정을 끕니다."
 			},
 			"privacy": {
-				"intro": "이 기기에서 Firestone과 광고 파트너가 데이터를 어떻게 쓰는지 관리합니다. 언제든지 바꿀 수 있습니다.",
+				"intro": "Firestone과 광고 파트너가 이 기기에서 데이터를 사용하는 방법을 관리합니다.",
 				"manage-button": "관리",
 				"manage-label": "광고 개인정보 설정",
 				"manage-tooltip": "광고 개인정보 설정을 엽니다. 표시되는 항목은 지역에 따라 다릅니다.",
@@ -1830,7 +2313,7 @@
 				"fallback-link": "여기를 클릭하여 Firestone 열기",
 				"fallback-prefix": "아무 일도 일어나지 않으면 ",
 				"fallback-suffix": ".",
-				"hint": "브라우저가 Firestone 앱을 열지 물을 수 있습니다 — 허용 또는 열기를 선택하세요.",
+				"hint": "브라우저가 Firestone 앱을 열지 물을 수 있습니다 - 허용 또는 열기를 선택하세요.",
 				"link-returning": "Firestone 앱으로 돌아가는 중입니다. 이제 Battle.net으로 로그인할 수 있습니다.",
 				"link-returning-overwolf": "Firestone 앱으로 돌아가는 중입니다. 이 Battle.net 로그인에서 Overwolf 대전 기록을 사용할 수 있습니다.",
 				"link-success": "Battle.net이 연결되었습니다!",
@@ -1917,7 +2400,13 @@
 			"link-subtitle-wechat": "WeChat을 Firestone 계정에 연결",
 			"linking-google": "Google로 이동 중…",
 			"linking-wechat": "WeChat으로 이동 중…",
-			"privacy-suffix": "."
+			"privacy-suffix": ".",
+			"pitch": {
+				"premium": "프리미엄 구독으로 Firestone을 제한 없이 사용하세요",
+				"replays": "다시 보기 기록을 더 오래 온라인에 유지하세요",
+				"sync": "내 통계를 기록하고, 기기를 바꾸거나 앱을 다시 설치해도 설정을 동기화하세요",
+				"title": "Firestone에 로그인"
+			}
 		},
 		"docs": {
 			"back-label": "모든 문서",
@@ -1928,7 +2417,8 @@
 				"twitch-battlegrounds-window": "방송에서 전장 창을 캡처하는 설정",
 				"twitch-connected": "계정을 연결한 후의 Firestone Twitch 설정",
 				"twitch-main-window": "방송에서 Firestone 메인 창을 캡처하는 설정",
-				"twitch-settings": "로그아웃 상태의 Firestone Twitch 설정"
+				"twitch-settings": "로그아웃 상태의 Firestone Twitch 설정",
+				"premium-code-checkout": "‘Coupon/Gift Card’ 항목이 있는 Tebex 결제 페이지"
 			},
 			"nav-label": "문서",
 			"page-subtitle": "Firestone 설정, 스트리밍, 모드, 공개 API 가이드.",
@@ -1971,7 +2461,7 @@
 					"title": "개발자 자료"
 				},
 				"lottery": {
-					"blurb": "플레이하면서 포인트를 모아 프리미엄에 당첨될 기회를 얻으세요.",
+					"blurb": "플레이하면서 포인트를 모아 프리미엄 구독권에 응모하세요.",
 					"intro": "<p>Firestone 복권은 Firestone 프리미엄 2개월 구독에 당첨될 기회를 줍니다.</p><p>복권 창을 열고 보이게 한 채 플레이하면 Firestone 복권에 참여할 수 있습니다 (업적을 추적 중이어도 됩니다).</p><p>매 시즌(현재 2주)마다 게임 내 특정 행동을 하면 포인트를 얻으며, 이 행동은 복권 창에 표시됩니다. 각 행동은 포인트를 주고, 게임마다 시즌 동안 누적됩니다. 시즌이 끝나면 참가자 전원 중에서 포인트에 가중치를 두어 무작위로 당첨자 2명을 뽑습니다. 포인트가 많을수록 당첨 확률이 높아집니다.</p>",
 					"subtitle": "Firestone 프리미엄 2개월 구독을 받으세요.",
 					"title": "Firestone 복권"
@@ -2013,7 +2503,7 @@
 					"title": "모드"
 				},
 				"setup": {
-					"blurb": "플레이 방식에 맞게 오버레이와 위젯을 조정하도록 Firestone 설정을 다듬으세요.",
+					"blurb": "Firestone 설정을 조정하여 모든 것이 원하는 대로 설정되도록 하세요.",
 					"intro": "<p>설정은 (제 생각엔) 꽤 찾기 쉽습니다. 기능이 메뉴별로 묶여 있고, 위쪽 검색 상자로 필요한 것을 찾을 수 있습니다.</p>",
 					"sections": {
 						"general": {
@@ -2029,7 +2519,7 @@
 					"title": "Firestone 설정하기"
 				},
 				"twitch": {
-					"blurb": "Firestone을 Twitch에 연결하고 방송에서 오버레이를 캡처하세요.",
+					"blurb": "Firestone을 Twitch에 연결해 시청자에게 게임 내 앱과 비슷한 기능을 제공하세요.",
 					"sections": {
 						"capturing-main-and-battlegrounds": {
 							"intro": "<p><em>게임플레이만 방송하고 싶다면 이 섹션은 건너뛰어도 됩니다.</em></p><p>Firestone에는 시청자에게 통계를 보여 주는 두 개의 주요 창이 있습니다. 하나는 현재 게임 통계가 있는 전장 전용 창이고, 다른 하나는 지난 게임의 모든 통계가 있는 창입니다. 기본적으로 Firestone 메인 창과 전장 창은 오버레이가 아닙니다. 그래서 게임 영역 밖으로 옮길 수 있지만, 반대로 방송에는 캡처되지 않습니다.</p><p>캡처하려면 두 가지 방법이 있습니다:</p><ul><li>두 번째 화면으로 옮기고 화면 전체를 캡처</li><li>아래의 두 \"오버레이\" 옵션을 켭니다. 창이 게임 화면에 묶여 (더 이상 밖으로 드래그할 수 없음) OBS가 자동으로 캡처할 수 있습니다 (이 옵션을 바꾸면 Firestone이 한 번 닫혔다 열릴 수 있습니다):</li></ul>",
@@ -2056,13 +2546,20 @@
 					},
 					"subtitle": "Twitch 시청자에게 덱리스트와 카드 오버레이를 보여 주세요.",
 					"title": "Twitch 확장 프로그램 설정"
+				},
+				"premium-code": {
+					"blurb": "한 달 Tebex 플랜에서 프리미엄 코드를 사용하세요.",
+					"intro": "<p>Firestone 프리미엄 코드를 사용하려면 다음 단계를 따르세요.</p><ul><li>프리미엄 페이지를 엽니다.<ul><li>앱에서는 메인 창 왼쪽 아래의 금색 하트 모양 ‘프리미엄’ 버튼이나 위쪽의 프리미엄 가입 버튼을 클릭합니다.</li><li>웹사이트에서는 위쪽의 ‘프리미엄’ 버튼을 클릭합니다.</li></ul></li><li>Tebex의 1개월 프리미엄 요금제를 선택합니다.</li><li>Tebex 페이지의 ‘Coupon/Gift Card’ 항목에 받은 코드를 입력합니다.</li></ul>",
+					"multiple-uses": "<p>일부 코드는 여러 달 연속으로 사용할 수 있습니다.</p>",
+					"subtitle": "Firestone 프리미엄 코드를 사용하려면 Premium을 열고, 한 달 Tebex 플랜을 선택한 다음, Coupon/Gift Card에 코드를 입력하세요.",
+					"title": "프리미엄 코드 사용 방법"
 				}
 			},
 			"permalink-aria": "이 섹션 링크",
 			"toc-title": "이 페이지에서"
 		},
 		"downloads": {
-			"document-title": "Firestone 다운로드 — www.firestoneapp.com",
+			"document-title": "Firestone 다운로드 - www.firestoneapp.com",
 			"editions-label": "사용 가능한 에디션",
 			"features": {
 				"battlegrounds": {
@@ -2073,39 +2570,39 @@
 				},
 				"collection": {
 					"alt": "각 Hearthstone 세트의 완성도를 보여 주는 수집품 개요",
-					"blurb": "전체 수집품을 둘러보고, 세트 완성도를 한눈에 보고, 팩, 천장, 여분 카드를 추적하세요.",
+					"blurb": "전체 수집품과 세트별 수집 진행도를 확인하고, 카드 팩과 확정 보상까지 남은 횟수를 추적하세요.",
 					"caption": "세트별 수집품 개요",
 					"title": "수집품 트래커"
 				},
 				"deck-tracker": {
 					"alt": "양쪽에 Firestone 덱 트래커 오버레이가 있는 Hearthstone 전장",
-					"blurb": "플레이하는 동안 덱, 손, 전장, 무덤에 남은 것과 상대 카드, 비밀 도우미, 카운터를 보세요.",
+					"blurb": "플레이하는 동안 덱, 손, 전장, 무덤에 남은 것과 상대 카드, 비밀 도우미, 카운터를 확인하세요.",
 					"caption": "게임 내 덱 트래커와 오버레이",
 					"title": "덱 트래커"
 				},
-				"lead": "이 앱은 무료로 쓸 수 있습니다. 구독 없이도 거의 모든 기능을 체험할 수 있고, 프리미엄이면 제한이 모두 풀립니다.",
+				"lead": "Firestone의 모든 기능과 통계는 무료로 이용할 수 있습니다. 일부 오버레이에는 프리미엄 구독 없이 이용할 경우 일간 또는 주간 한도가 적용됩니다.",
 				"mods": {
 					"alt": "켜기/끄기 토글이 있는 커뮤니티 모드를 나열하는 Firestone 모드 설정",
-					"blurb": "설정에서 커뮤니티 모드를 켜세요 — 자동 침묵, 덱 자동 완성, 수집품 조정 등 — 각각 토글 하나입니다.",
+					"blurb": "설정에서 커뮤니티 모드를 활성화하세요 — 자동 침묵, 덱 자동 완성, 수집품 조정 등 — 각각 토글 하나로 설정할 수 있습니다.",
 					"caption": "내장 모드 관리자",
 					"title": "모드"
 				},
 				"overlays": {
 					"alt": "제안된 각 카드에 드로우 영향 통계를 보여 주는 발견 오버레이",
-					"blurb": "발견과 멀리건 가이드에 일일 무료 허용량이 있어, 중요한 순간에 숫자를 볼 수 있습니다.",
+					"blurb": "일일 무료 한도를 사용하여 발견 및 멀리건 가이드를 확인하세요.",
 					"caption": "드로우 영향 통계가 있는 발견 오버레이",
 					"title": "게임 내 오버레이"
 				},
 				"related-cards": {
 					"alt": "목록의 카드에 마우스를 올리면 관련 카드를 보여 주는 덱 트래커",
-					"blurb": "트래커의 카드에 마우스를 올리면 생성하거나 관련된 카드를 목록 바로 옆에서 봅니다.",
+					"blurb": "트래커의 카드에 마우스를 올리면 생성하거나 관련된 카드를 목록 바로 옆에서 확인하세요.",
 					"caption": "마우스 올리면 관련 카드",
 					"title": "관련 카드"
 				},
 				"title": "무료로 받는 것"
 			},
 			"hero": {
-				"subtitle": "게임 안의 덱 트래커, 오버레이, 수집품, 전장 도구.",
+				"subtitle": "덱 트래커, 오버레이, 수집품 및 전장 도구를 게임에서 바로 이용하세요.",
 				"title": "모든 하스스톤 게임을 무료로 기록하세요",
 				"badge": "가장 안정적인 버전",
 				"cta": "Firestone 다운로드",
@@ -2113,7 +2610,8 @@
 				"step-2-text": "평소처럼 게임을 여세요.",
 				"step-2-title": "하스스톤 실행",
 				"step-3-text": "Firestone이 알아서 기록을 시작합니다.",
-				"step-3-title": "플레이"
+				"step-3-title": "플레이",
+				"platform": "무료 - Windows PC - Overwolf를 통해 설치"
 			},
 			"lightbox": {
 				"close": "전체 크기 이미지 닫기",
@@ -2128,17 +2626,17 @@
 			},
 			"premium": {
 				"cta": "프리미엄 보기",
-				"lead": "프리미엄은 무제한 발견 및 멀리건 오버레이, 전체 메타 분석, 전장 추가 기능을 잠금 해제합니다.",
+				"lead": "프리미엄은 무제한 발견 및 멀리건 오버레이, 전체 메타 분석 및 전장 게임 내 통계를 잠금 해제합니다.",
 				"title": "무제한 오버레이와 더 깊은 통계가 필요하신가요?"
 			},
 			"standalone": {
 				"badge": "비공개 베타",
-				"blurb": "Overwolf 없는 Firestone. 아직 비공개 베타입니다.",
+				"blurb": "Firestone 독립 실행형을 시도해 보세요. 아직 비공개 베타입니다.",
 				"cta": "Standalone 다운로드",
 				"discord-cta": "Discord에서 문의",
 				"discord-lead": "선행 접근이 필요하신가요?",
 				"title": "Standalone",
-				"skip": "Overwolf를 건너뛰고 싶나요?"
+				"skip": "Overwolf를 설치하고 싶지 않으신가요?"
 			},
 			"social-proof": {
 				"carousel": {
@@ -2182,7 +2680,7 @@
 						"portrait-alt": "Slyders의 초상"
 					}
 				},
-				"lead": "월드 챔피언, 마스터스 투어 우승자, 순위표 상위 플레이어가 Firestone과 함께 플레이합니다. 2026 월드 챔피언 OTGxhh도 포함됩니다.",
+				"lead": "2026년 월드 챔피언 OTGxhh를 비롯해 세계 챔피언, 마스터즈 투어 우승자, 순위표 상위권 플레이어들이 Firestone을 사용합니다.",
 				"title": "챔피언들이 사용합니다",
 				"titles": {
 					"bg-eu-number-one": "유럽 전장 1위 다수",
@@ -2191,6 +2689,11 @@
 					"winter-champion": "{{year}} 윈터 챔피언",
 					"world-champion": "{{year}} 월드 챔피언"
 				}
+			},
+			"phone": {
+				"copied": "링크를 복사했습니다",
+				"copy": "다운로드 링크 복사",
+				"note": "Firestone은 Windows PC에서 하스스톤과 함께 실행됩니다. 링크를 저장해 PC에서 여세요."
 			}
 		},
 		"faq": {
@@ -2328,7 +2831,7 @@
 		"monitoring": {
 			"simulator": {
 				"chart-label": "정확도",
-				"document-title": "전장 시뮬레이터 정확도 — Firestone",
+				"document-title": "전장 시뮬레이터 정확도 – Firestone",
 				"empty-range": "선택한 날짜 범위에 데이터가 없습니다.",
 				"from": "시작",
 				"legend-good": "정확도 > 0.5는 좋음",
@@ -2336,7 +2839,6 @@
 				"legend-very-good": "정확도 > 0.8은 매우 좋음",
 				"load-error": "시뮬레이터 정확도 데이터를 불러오지 못했습니다.",
 				"loading": "정확도 데이터를 불러오는 중…",
-				"page-lead": "전장 전투 시뮬레이터가 실제 게임 결과와 얼마나 자주 일치하는지 시간에 따라 추적합니다.",
 				"page-title": "전장 시뮬레이터 정확도",
 				"resolution-daily": "일별 값을 표시합니다.",
 				"resolution-monthly": "월별 합계를 표시합니다 (선택한 범위가 180일보다 깁니다).",
@@ -2346,6 +2848,41 @@
 				"tooltip-failures": "실패: {{failures}}",
 				"tooltip-games": "게임: {{games}}",
 				"tooltip-version": "버전: {{version}}"
+			},
+			"games-played": {
+				"all-total": "총",
+				"display-compare": "비교",
+				"display-label": "표시",
+				"display-stacked": "누적",
+				"display-total": "총",
+				"document-title": "플레이한 경기 – Firestone",
+				"empty-range": "선택한 날짜 범위에 데이터가 없습니다.",
+				"from": "시작",
+				"kpi-change": "7일 전과 비교",
+				"kpi-last-day": "{{unit}}, 마지막 날",
+				"kpi-peak": "경기 수가 가장 많았던 날",
+				"kpi-total": "기간 총합",
+				"load-error": "게임 플레이 데이터 로드 실패.",
+				"loading": "게임 데이터 로딩 중…",
+				"metric-games": "게임",
+				"metric-label": "Y축",
+				"metric-players": "플레이어",
+				"metric-time": "플레이 시간",
+				"modes-label": "게임 모드",
+				"page-lead": "게임 모드별 Firestone이 매일 추적한 게임 수.",
+				"page-title": "플레이한 경기",
+				"regions-label": "지역",
+				"resolution-daily": "일별 값을 표시합니다.",
+				"resolution-monthly": "월별 합계를 표시합니다 (선택한 범위가 180일보다 깁니다).",
+				"resolution-players-average": "각 집계 구간의 일일 평균 플레이어 수를 표시합니다.",
+				"resolution-weekly": "주별 합계를 표시합니다 (선택한 범위가 45일보다 깁니다).",
+				"split-label": "분류 기준",
+				"split-mode": "게임 모드",
+				"split-region": "지역",
+				"to": "종료",
+				"unit-games": "게임",
+				"unit-players": "플레이어",
+				"unit-time": "플레이 시간"
 			}
 		},
 		"nav": {
@@ -2353,7 +2890,10 @@
 			"downloads": "다운로드",
 			"home": "Firestone 홈",
 			"language": "언어",
-			"premium": "프리미엄"
+			"premium": "프리미엄",
+			"close-menu": "메뉴 닫기",
+			"menu": "메뉴",
+			"modes": "게임 모드"
 		},
 		"premium": {
 			"carousel": {
@@ -2367,18 +2907,17 @@
 				"download": "Firestone 다운로드",
 				"get": "Firestone 받기"
 			},
-			"document-title": "Firestone 프리미엄 — www.firestoneapp.com",
+			"document-title": "Firestone 프리미엄 - www.firestoneapp.com",
 			"free-tier": {
 				"arena": "투기장: 하루 발견 {{discovers}}회; 하루 멀리건 {{mulligan}}회; 주당 드래프트 오버레이 {{draft}}회",
 				"battlegrounds": "전장: 하루 영웅 선택 오버레이 {{heroSelection}}회; 하루 퀘스트 {{quests}}회; 하루 장신구 {{trinkets}}회; 하루 시간왜곡 {{timewarped}}회",
 				"constructed": "등급전: 하루 발견 오버레이 {{discovers}}회; 하루 멀리건 가이드 {{mulligan}}회",
-				"lead": "Firestone은 무료로도 쓸 수 있습니다. 많은 오버레이에 일일 또는 주간 허용량이 있고, 프리미엄은 해당 가이드를 무제한으로 잠금 해제합니다.",
-				"title": "무료 vs 프리미엄",
-				"unlimited": "프리미엄은 위 오버레이의 제한을 없애, 중요한 순간에 항상 숫자를 볼 수 있게 합니다."
+				"lead": "Firestone의 기능은 무료로 이용할 수 있습니다. 모든 통계가 제공되며, 프리미엄 구독이 없으면 일부 오버레이에 일간 또는 주간 한도가 적용됩니다.",
+				"title": "무료 vs 프리미엄"
 			},
 			"hero": {
-				"note": "Firestone 계정으로 여기서 구독하거나 앱의 프리미엄 화면에서 구독하세요.",
-				"subtitle": "전체 도우미 경험을 잠금 해제하세요: 모든 화면의 더 깊은 통계, 무제한 게임 내 오버레이, 광고 없음, 더 빠르게 실력을 올리는 방법.",
+				"note": "여기 또는 앱 내 프리미엄 화면에서 구독하세요.",
+				"subtitle": "프리미엄 기능 무제한 사용, 광고 제거 및 개발자 지원",
 				"title": "Firestone 프리미엄"
 			},
 			"lightbox": {
@@ -2436,7 +2975,7 @@
 							"screenshots": {
 								"comp-details": {
 									"alt": "조합 상세의 예시 보드",
-									"caption": "해적 APM 조합의 예시 보드"
+									"caption": "지옥멧돼지 중심 가시멧돼지 조합의 예시 보드"
 								}
 							},
 							"text": "조합 상세의 예시 보드"
@@ -2444,11 +2983,11 @@
 						"fight-by-fight": {
 							"screenshots": {
 								"chart": {
-									"alt": "전장 전투별 승률 전망 차트",
-									"caption": "전투별 승률 전망 차트"
+									"alt": "전장 전투별 승률 차트",
+									"caption": "전투별 승률 차트"
 								}
 							},
-							"text": "전투별 승률 전망 차트"
+							"text": "전투별 승률 차트"
 						},
 						"hero-page-extras": {
 							"screenshots": {
@@ -2466,7 +3005,7 @@
 									"caption": "티어와 통계가 있는 영웅 선택 오버레이"
 								}
 							},
-							"text": "초기 선택에서 가장 중요한 순간에 티어와 통계가 있는 영웅 선택 오버레이"
+							"text": "티어와 통계가 있는 영웅 선택 오버레이"
 						},
 						"lobby-history": {
 							"screenshots": {
@@ -2498,26 +3037,40 @@
 						"post-match-stats": {
 							"screenshots": {
 								"stats": {
-									"alt": "풍부한 게임 내 및 경기 후 통계를 보여 주는 전장 경기 후 통계",
-									"caption": "풍부한 게임 내 및 경기 후 통계"
+									"alt": "최종 보드 및 경기 총합을 포함한 전장 경기 후 통계",
+									"caption": "대전 후 통계"
+								},
+								"battles": {
+									"alt": "각 전투의 시뮬레이션 승패 확률과 턴별 승률을 보여 주는 전장 전투 목록",
+									"caption": "모든 전투의 승패 확률 확인"
+								},
+								"live": {
+									"alt": "경기 중 전장 실시간 통계, 턴별 보드 및 모든 플레이어의 체력",
+									"caption": "경기 중 실시간 통계"
 								}
 							},
 							"text": "풍부한 게임 내 및 경기 후 통계"
 						},
 						"quest-rewards": {
-							"screenshots": {
-								"stats": {
-									"alt": "오버레이의 전장 퀘스트 및 보상 통계",
-									"caption": "퀘스트 완료 및 보상 통계"
-								}
-							},
-							"text": "영웅과 MMR에 맞는 퀘스트 완료 및 보상 순위 맥락"
+							"text": "퀘스트 완료 및 보상 순위"
 						},
 						"remote-sim": {
-							"text": "로컬 시뮬이 PC에 부담되면 선택적 원격 전투 시뮬레이션"
+							"text": "로컬 시뮬이 PC에 부담되면 선택적 원격 전투 시뮬레이션",
+							"screenshots": {
+								"sim": {
+									"alt": "전투 중 보드 위에 승리, 무승부, 패배 확률을 표시하는 시뮬레이션 오버레이",
+									"caption": "전투별 승리, 무승부, 패배 확률"
+								}
+							}
 						},
 						"trinket-stats": {
-							"text": "오버레이의 장신구 통계"
+							"text": "오버레이의 장신구 통계",
+							"screenshots": {
+								"shop": {
+									"alt": "각 장신구 위에 표시된 평균 순위 및 픽률을 포함한 전장 장신구 상점",
+									"caption": "각 장신구의 평균 순위 및 픽률"
+								}
+							}
 						}
 					},
 					"title": "전장"
@@ -2634,20 +3187,45 @@
 			},
 			"summary": {
 				"ad-free": "앱 내 광고 제거",
-				"battlegrounds": "전장 영웅 선택 오버레이, 퀘스트 및 보상 통계, 팁, 자동 강조, 로비 인사이트, 경기 후 분석",
-				"meta-analytics": "전체 메타 덱 및 원형 분석, 카드 수준 분석, 앱의 더 풍부한 덱 페이지",
+				"battlegrounds": "전장 영웅 선택 오버레이, 퀘스트 및 보상 통계, 팁, 자동 강조 표시, 로비 통찰력 및 경기 후 통계",
+				"meta-analytics": "전체 메타 덱 및 원형 분석, 카드별 세부 정보 및 각 페이지에 대한 추가 정보",
 				"support": "Firestone의 지속적인 개발 지원",
 				"title": "받는 것",
-				"unlimited-overlays": "전통 Hearthstone의 발견 및 멀리건 오버레이와 전장 픽 및 통계 오버레이 무제한 사용 (무료 사용자는 일일 또는 주간 제한이 있습니다)"
+				"unlimited-overlays": "하스스톤 일반전에서 발견 및 멀리건 오버레이를 제한 없이 이용"
 			},
-			"apps-note": "Firestone에서 이 계정으로 로그인하거나 설정 > 계정에서 연결하면 앱에서 프리미엄 혜택을 받습니다.",
+			"apps-note": "Firestone에서 이 계정으로 로그인하거나 설정 > 계정에서 연결하세요.",
 			"checkout": {
 				"cancel": "결제를 취소했습니다. 청구되지 않았습니다.",
 				"failed": "결제 화면을 열지 못했습니다. 잠시 후 다시 시도하세요.",
 				"success-done": "완료되었습니다. 계정에서 프리미엄이 활성화되었습니다.",
 				"success-pending": "Firestone을 지원해 주셔서 감사합니다! 결제를 확인 중이며, 몇 분 안에 여기에 프리미엄이 표시됩니다."
 			},
-			"status-error": "지금 구독을 확인하지 못했습니다. 이미 구독했다면 다시 구독할 필요는 없습니다. 잠시 후 페이지를 새로고침하세요."
+			"status-error": "현재 구독을 확인할 수 없습니다. 잠시 기다린 후 페이지를 새로고침하세요.",
+			"allowances": {
+				"ads-free": "표시됨",
+				"ads-premium": "없음",
+				"everywhere": "모든 곳",
+				"feature": "기능",
+				"free": "무료",
+				"lead": "앱의 통계는 무료이며, 오버레이 통계는 매일 일정 횟수까지 무료로 이용할 수 있습니다.",
+				"per-day": "하루 {{value}}회",
+				"per-week": "주 {{value}}회",
+				"premium": "프리미엄",
+				"rows": {
+					"ads": "앱 및 웹사이트의 광고",
+					"discover": "발견 오버레이",
+					"draft": "드래프트 오버레이",
+					"hero-selection": "Hero selection 오버레이",
+					"mulligan": "멀리건 가이드",
+					"quests": "퀘스트 stats",
+					"stats": "통계 및 메타 분석",
+					"timewarped": "시간왜곡 카드 통계",
+					"trinkets": "장신구 통계"
+				},
+				"stats-free": "모든 통계",
+				"stats-premium": "모든 통계, 전체 카드 및 원형 세부 정보 포함",
+				"unlimited": "무제한"
+			}
 		},
 		"redirect": {
 			"in-game-replay": "Firestone으로 이동하는 중...",
@@ -2707,7 +3285,7 @@
 				"title": "Overwolf 없는 Firestone"
 			},
 			"thanks": {
-				"body": "언제나 다시 오시기를 바랍니다. 연락처를 남기셨다면 가능한 한 빨리 답변드리겠습니다.",
+				"body": "연락처를 남기셨다면 가능한 한 빨리 연락드리겠습니다.",
 				"title": "알려 주셔서 감사합니다"
 			}
 		},
@@ -2735,7 +3313,8 @@
 			"discover-offered": "제안",
 			"discover-offered-count-hint": "이 카드가 제안된 횟수",
 			"discover-picked": "선택",
-			"discover-search": "카드 검색"
+			"discover-search": "카드 검색",
+			"assemble-class-label": "직업"
 		},
 		"account": {
 			"account-id-copied": "계정 ID를 복사했습니다",
@@ -2743,7 +3322,9 @@
 			"sign-in": "로그인",
 			"sign-out": "로그아웃",
 			"go-premium": "프리미엄 시작",
-			"manage-subscription": "구독 관리"
+			"manage-subscription": "구독 관리",
+			"logins-title": "로그인 방법",
+			"main-login": "메인 로그인"
 		},
 		"contribute": {
 			"admin": {
@@ -2805,7 +3386,7 @@
 				"soon": "곧",
 				"subtitle": "기여자와 기록",
 				"tab-activity": "활동",
-				"tab-contributors": "기여자 · {{value}}",
+				"tab-contributors": "기여자 - {{value}}",
 				"title": "관리자",
 				"updated": "{{name}} 님의 정보를 고쳤습니다.",
 				"user-id": "계정 ID",
@@ -2854,7 +3435,7 @@
 				"delete": "삭제",
 				"deleted": "팁을 삭제했습니다.",
 				"details": "상세",
-				"details-hint": "선택 · 앱 전용",
+				"details-hint": "선택 사항 - 앱 전용",
 				"details-placeholder": "언제 벗어나는지, 상점에서 무엇을 볼지",
 				"discard": "버리기",
 				"edit": "수정",
@@ -2898,7 +3479,7 @@
 				"search-placeholder": "능력, 영웅, 카드 문구",
 				"status-count": "팁 {{value}}개",
 				"status-draft-kept": "초안이 이 기기에 남아 있습니다",
-				"status-draft-saved": "초안을 기기에 저장함 · {{time}}",
+				"status-draft-saved": "초안이 기기에 로컬로 저장됨 - {{time}}",
 				"status-editing": "게시한 팁을 수정하는 중",
 				"status-new": "새 초안",
 				"status-none": "아직 팁 없음",
@@ -2931,6 +3512,133 @@
 				"body": "기여는 승인된 계정만 할 수 있습니다. 기여자가 되려면 계정 메뉴의 계정 ID를 Firestone 팀에 보내세요.",
 				"home": "Firestone으로",
 				"title": "이 계정으로는 이용할 수 없는 섹션입니다"
+			}
+		},
+		"ads": {
+			"close": "광고 닫기",
+			"label": "광고",
+			"muted": "음소거",
+			"remove": "광고 제거"
+		},
+		"footer": {
+			"links": "사이트 링크",
+			"tagline": "덱 트래커, 오버레이, 전장 및 투기장 통계를 지원하는 무료 하스스톤 도우미입니다. Blizzard Entertainment와는 제휴하지 않습니다."
+		},
+		"help": {
+			"contact": "아직도 막혔나요? Discord에서 문의하세요",
+			"discord": "Discord에서 문의하세요",
+			"guides": "가이드",
+			"no-results": "{{query}}와 일치하는 항목이 없습니다.",
+			"search": "가이드 및 질문 검색",
+			"subtitle": "Firestone 설정 및 가장 자주 발생하는 문제에 대한 도움말을 찾으려면 가이드를 확인하세요",
+			"title": "도움말",
+			"troubleshooting": "문제 해결"
+		},
+		"home": {
+			"features": {
+				"lede": "Firestone은 오버레이에 통계를 표시하므로 Alt+Tab으로 게임을 벗어날 필요가 없습니다.",
+				"title": "게임에서 직접 통계를 확인하세요"
+			},
+			"free": {
+				"premium": "프리미엄 보기",
+				"text": "앱의 통계는 무료이며, 오버레이 통계는 매일 일정 횟수까지 무료로 이용할 수 있습니다. 프리미엄은 이용 한도와 광고를 없애고 개발자를 지원합니다.",
+				"title": "무료로 받기"
+			},
+			"glance": {
+				"all-classes": "모든 직업",
+				"all-heroes": "모든 영웅",
+				"arena": "투기장 직업",
+				"avg-place": "평균 순위",
+				"decks": "최고의 덱",
+				"decks-scope": "전설 - 지난 3일",
+				"format": "형식",
+				"games": "{{value}} 게임",
+				"heroes": "전장 영웅",
+				"hsguru": "HS Guru에 대한 전체 메타",
+				"lede": "Firestone 플레이어가 기록한 경기 기준입니다.",
+				"standard": "정규",
+				"title": "한눈에 보는 현재 메타",
+				"wild": "야생",
+				"win-rate": "승률"
+			},
+			"hero": {
+				"best-hero": "최고의 전장 영웅",
+				"browse": "메타 확인",
+				"champions": "2026년 월드 챔피언 OTGxhh를 비롯한 세계 챔피언들도 사용합니다.",
+				"download": "Windows용 다운로드",
+				"shot-battlegrounds": "전장 경기에서 Firestone이 표시하는 하수인 목록, 세션 요약, APM과 로비의 하수인 종족",
+				"shot-constructed": "보드 옆에 표시된 일반전 덱 트래커",
+				"subtitle": "하스스톤 일반전, 투기장, 전장의 고급 기능을 활용해 게임에서 덱과 통계를 확인하세요. 수집품과 업적을 관리하고 다시 보기도 한 앱에서 이용할 수 있습니다.",
+				"title": "무료 Hearthstone 동반자"
+			},
+			"page-title": "Firestone - 무료 Hearthstone 동반자"
+		},
+		"pages": {
+			"arena-cards": {
+				"title": "투기장 카드"
+			},
+			"arena-classes": {
+				"title": "투기장 직업"
+			},
+			"bg-cards": {
+				"lede": "선술집에서 구매할 수 있는 각 카드가 최종 순위에 미치는 영향을 확인하세요",
+				"title": "전장 카드"
+			},
+			"bg-comp": {
+				"addons-subtitle": "조합을 완성한 뒤 확보하면 유용한 하수인",
+				"advice-coming-soon": "이 조합의 운영 가이드는 곧 공개됩니다.",
+				"back": "모든 조합",
+				"boards-lede": "이 조합으로 승리한 보드",
+				"boards-locked-text": "모든 조합에 대한 예시 보드를 확인하세요.",
+				"boards-locked-title": "예시 보드는 프리미엄의 일부입니다",
+				"by": "{{author}} - {{date}}에 업데이트됨",
+				"core-subtitle": "이 조합을 최대한 활용하는 데 중요한 하수인",
+				"cycles-subtitle": "조합이 완성된 뒤 구매하고 판매할 하수인",
+				"not-found": "이 필터에서는 해당 조합이 표시되지 않습니다.",
+				"premium-lock": "프리미엄",
+				"see-premium": "프리미엄 보기"
+			},
+			"bg-comps": {
+				"comps-by": "조합 작성자",
+				"difficulty-any": "모든 난이도",
+				"difficulty-label": "난이도",
+				"empty": "이 필터와 일치하는 조합이 없습니다.",
+				"lede": "최고 플레이어들이 작성하고 평가한, 이번 패치에서 플레이할 가치가 있는 조합.",
+				"open": "{{name}} 열기",
+				"title": "전장 조합"
+			},
+			"bg-dark-gifts": {
+				"lede": "상위권 플레이어가 어떤 어둠의 선물을 선택하고 어떤 성적을 내는지 확인하세요",
+				"title": "어둠의 선물"
+			},
+			"bg-hero": {
+				"avg-placement": "평균 순위",
+				"games": "게임",
+				"hero-power": "영웅 능력: {{value}}",
+				"pick-rate": "픽률",
+				"sections": "영웅 섹션",
+				"tier-tooltip": "현재 필터로 지정된 티어 {{value}}"
+			},
+			"bg-heroes": {
+				"empty": "검색 결과가 없습니다.",
+				"games": "게임",
+				"intro-cta": "Firestone을 무료로 받으세요",
+				"intro-hide": "이 메시지 숨기기",
+				"intro-text": "이 수치는 Firestone 앱으로 추적된 게임에서 나온 것입니다. 플레이하는 동안 정보를 직접 확인하려면 설치하세요.",
+				"intro-title": "Firestone 플레이어의 Hearthstone 통계",
+				"note": "금색 막대 네 개는 1~4위로 마친 경기를 나타냅니다. 영웅을 선택하면 선술집 단계 상승 시점과 어둠의 선물 통계를 볼 수 있습니다.",
+				"placements-header": "최종 순위",
+				"tier-note-A": "강력한 선택",
+				"tier-note-B": "탄탄한 선택",
+				"tier-note-C": "상황적인 선택",
+				"tier-note-D": "약한 선택",
+				"tier-note-E": "가능할 때 피하세요",
+				"tier-note-S": "이번 패치 최고의 영웅",
+				"tier-note-top": "이번 패치 최고의 영웅",
+				"title": "전장 영웅"
+			},
+			"constructed-cards": {
+				"title": "일반전 카드"
 			}
 		}
 	},
@@ -3059,5 +3767,12 @@
 			"restartText": "Firestone이 하스스톤이 시작할 때만 읽는 설정을 되돌려 놓았습니다. 게임 기록을 계속하려면 하스스톤을 완전히 종료한 뒤 다시 여세요.",
 			"restartTitle": "하스스톤 다시 시작"
 		}
+	},
+	"session": {
+		"unknown-rating-change": "이 게임의 등급 변화는 알 수 없습니다"
+	},
+	"turn-timer": {
+		"total-label": "총",
+		"turn-label": "턴"
 	}
 }

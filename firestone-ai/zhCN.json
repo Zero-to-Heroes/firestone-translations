@@ -2,380 +2,654 @@
 	"settings": {
 		"general": {
 			"launch": {
-				"show-main-window-on-launch-label": "启动时打开主窗口",
-				"show-main-window-on-launch-tooltip": "关闭此选项时，Firestone 会在系统托盘中启动。点击托盘图标即可打开主窗口。"
+				"startup-launch-action-label": "在 Firestone 启动时",
+				"startup-launch-action-options": {
+					"battle-net": "打开 Battle.net",
+					"hearthstone": "启动炉石传说",
+					"off": "关闭"
+				},
+				"startup-launch-action-tooltip": "选择手动启动 Firestone 时要打开的内容。"
 			},
-			"account": {
-				"hide-premium-lock-buttons-label": "隐藏高级版锁定按钮",
-				"hide-premium-lock-buttons-tooltip": "隐藏高级版功能用完每日免费次数后出现的开通按钮",
-				"intro-other": "把其他登录方式关联到这个 Firestone 账号。",
-				"link-generic-label": "账号",
-				"link-need-sign-in": "请先登录 Firestone，然后再试一次关联。",
-				"link-provider-button": "关联",
-				"link-provider-tooltip": "把 {{provider}} 添加为登录这个 Firestone 账号的另一种方式。",
-				"link-provider-unavailable": "这种登录方式还不可用。",
-				"provider-email": "邮箱",
-				"provider-google": "Google",
-				"provider-wechat": "微信",
-				"unlink-generic-failed": "无法取消关联。请稍后再试。",
-				"unlink-generic-label": "账号",
-				"unlink-provider-button": "取消关联",
-				"unlink-provider-confirmation": "确定吗？",
-				"unlink-provider-tooltip": "移除用 {{provider}} 登录这个 Firestone 账号的方式。"
-			},
-			"menu": {
-				"privacy": "隐私"
-			},
-			"privacy": {
-				"intro": "管理 Firestone 及其广告合作方如何使用这台设备上的数据。你可以随时更改。",
-				"manage-button": "管理",
-				"manage-label": "广告隐私设置",
-				"manage-tooltip": "打开广告隐私设置。显示的选项取决于你所在的地区。",
-				"title": "隐私"
-			},
-			"quests": {
-				"list-size-label": "任务列表大小"
+			"appearance": {
+				"overlay-theme": {
+					"color": {
+						"result-loss": "对局历史失利",
+						"result-win": "对局历史胜利"
+					}
+				}
 			}
 		},
 		"decktracker": {
 			"opponent-deck": {
-				"counters": {
-					"cards-discarded-tooltip": "显示对手在本局对战中弃掉的卡牌数量",
-					"cthun-cost-label": "克苏恩费用",
-					"cthun-cost-tooltip": "显示“克苏恩，帝国之眼”的法力值消耗减免",
-					"hero-attacks-tooltip": "显示对手的英雄在本局对战中攻击的次数"
-				}
-			},
-			"your-deck": {
-				"counters": {
-					"ancestral-automaton-tooltip": "显示你在本局对战中召唤“星元自动机”的次数",
-					"crash-of-thunder-label": "雷电崩鸣",
-					"crash-of-thunder-tooltip": "当“雷电崩鸣”在你的手牌或牌库中时，显示你本回合已施放的自然法术数量",
-					"cthun-cost-label": "克苏恩费用",
-					"cthun-cost-tooltip": "显示“克苏恩，帝国之眼”的法力值消耗减免",
-					"specific-deaths": "显示对手的“{{cardName}}”在本局对战中死亡的次数",
-					"ysondre-label": "伊森德雷",
-					"ysondre-tooltip": "显示本局对战中“伊森德雷”的死亡次数"
-				}
+				"legendary-buckets-collapsed": "折叠",
+				"legendary-buckets-expanded": "展开",
+				"legendary-buckets-label": "竞技场传说卡牌组合",
+				"legendary-buckets-off": "关闭",
+				"legendary-buckets-tooltip": "在竞技场和地下竞技场中，显示推测的对手套牌传说卡牌组合。折叠时仍保留标题，可以在对局中点开。"
 			}
 		},
 		"battlegrounds": {
 			"overlay": {
-				"quest-stats-frame-size-label": "任务组件大小",
-				"quest-stats-size-label": "任务统计大小",
-				"tavern-stats-label": "悬停时显示酒馆数据",
-				"tavern-stats-tooltip": "悬停酒馆升级按钮时，显示该英雄的推荐曲线，以及玩家通常何时升到下一级。"
-			}
-		}
-	},
-	"counters": {
-		"crash-of-thunder": {
-			"player": "你本回合已施放了{{value}}个自然法术。“雷电崩鸣”的法力值消耗为{{cost}}"
+				"leaderboard-as-list-label": "排行榜信息在单独列表中显示",
+				"leaderboard-as-list-tooltip": "将玩家姓名、MMR 和酒馆等级显示在可拖动的独立列表中，而非各英雄头像下方。",
+				"leaderboard-list-size-label": "排行榜列表大小"
+			},
+			"general": {
+				"trinket-stats-bracket-label": "饰品统计分组",
+				"trinket-stats-bracket-tooltip": "选择饰品商店统计所使用的玩家分组。将鼠标悬停在游戏中的统计数值上，可以查看另一组。"
+			},
+			"use-new-tribe-icons-label": "使用新的随从类型图标"
 		}
 	},
 	"app": {
-		"replay-viewer": {
-			"bg": {
-				"anomaly": "畸变",
-				"combat": "战斗",
-				"combat-details": "逐步",
-				"combat-end": "结束",
-				"combat-start": "开始",
-				"combat-summary": "摘要",
-				"combat-vs": "对战{{hero}}",
-				"damage": "{{n}}点伤害",
-				"discover": "发现",
-				"eliminated": "已淘汰",
-				"empty-board": "场上没有随从",
-				"empty-shop": "鲍勃没什么可卖的",
-				"end": "结束",
-				"events": "事件",
-				"game-info": "对局信息",
-				"gold": "铸币",
-				"health-graph": "玩家生命值",
-				"hero-selection": "选择英雄",
-				"mmr": "排名积分",
-				"picked": "已选",
-				"place": {
-					"1": "第一",
-					"2": "第二",
-					"3": "第三",
-					"4": "第四",
-					"5": "第五",
-					"6": "第六",
-					"7": "第七",
-					"8": "第八"
-				},
-				"recruit": "招募",
-				"result": {
-					"lost": "负",
-					"tied": "平",
-					"won": "胜"
-				},
-				"round": "第{{n}}回合",
-				"rounds": "回合",
-				"run": "回合",
-				"tavern-opens": "第{{n}}回合：酒馆开门",
-				"tier": "酒馆等级",
-				"tribes": "本局随从类型",
-				"versus": "对阵",
-				"activates": "{{card}} 触发",
-				"back-to-summary": "返回摘要",
-				"choice": "选择",
-				"chose-from": "从 {{n}} 个选项中选择了 {{card}}",
-				"damage-from": "{{tier}} 级 + {{n}} 个随从",
-				"damage-from-one": "{{tier}} 级 + 1 个随从",
-				"discover-dark-gift": "黑暗赠礼",
-				"discover-greater-trinket": "大型饰品",
-				"discover-lesser-trinket": "小型饰品",
-				"draw-source": "来自 {{source}}",
-				"draws": "获得 {{cards}}",
-				"end-title": "对局结束",
-				"event-discover": "发现",
-				"final-board": "最终场面",
-				"game": "对局",
-				"health": "生命值",
-				"hero": "英雄",
-				"lobby": "大厅",
-				"minutes": "{{n}} 分钟",
-				"mode": "模式",
-				"mode-solo": "酒馆战棋 · 单人",
-				"next": "下一步：",
-				"offer-from": "来自 {{source}} 的 {{title}}",
-				"other-players": "其他玩家",
-				"place-label": "名次",
-				"power-replaces": "{{power}} 将 {{from}} 替换为 {{to}}",
-				"power-summons": "{{power}} 召唤 {{to}}",
-				"quest-progress": "进度：{{n}}/{{total}}",
-				"quest-reward": "奖励",
-				"restart": "从选择英雄重新开始",
-				"round-vs": "第 {{n}} 回合 对 {{hero}}",
-				"rounds-count": "{{n}} 个回合",
-				"sold-effect": "{{card}} 触发",
-				"stat": {
-					"total-stats": "属性合计",
-					"triples": "三连",
-					"won": "胜场回合"
-				},
-				"step-of": "第 {{n}} 步，共 {{total}} 步",
-				"step-through": "逐步查看战斗",
-				"tap-to-close": "点外侧关闭",
-				"uses-card": "使用 {{card}}",
-				"you": "你"
-			},
-			"banner": {
-				"dismiss": "关闭"
-			},
-			"header": {
-				"switch-to-old": "切换到旧版查看器"
-			},
-			"swipe-hint": {
-				"next": "向左滑看下一步",
-				"ok": "知道了",
-				"previous": "向右滑看上一步",
-				"title": "滑动浏览回放"
-			}
-		},
 		"battlegrounds": {
 			"personal-stats": {
 				"hero-details": {
-					"tabs": {
-						"tavern-timings": "酒馆节奏"
+					"brackets": {
+						"all": "所有玩家",
+						"chip-tooltip": "显示或隐藏此行",
+						"empty": "此英雄暂无数据",
+						"period-tooltip": "选择金色曲线统计哪些你的对局。各分段曲线始终使用最新的全局统计。",
+						"top": "前{{value}}%"
+					},
+					"stats": {
+						"everyone": "所有人",
+						"you": "你"
 					}
+				},
+				"average-placement": "平均位次",
+				"highest-rating": "最高评级",
+				"matches": "对战",
+				"placements": "排名",
+				"rating": {
+					"auto-region": "当前显示的是你最近一场对局所在的 {{value}} 区服。可以在上方更换区服。"
+				},
+				"time-played": "游戏时长",
+				"top-4": "前四"
+			},
+			"compositions": {
+				"columns": {
+					"timewarped-cards": "时空扭曲卡牌"
+				},
+				"contributors": {
+					"credentials": "曾多次登顶排行榜"
 				}
 			},
-			"tavern-timings": {
-				"compare-heroes-tooltip": "在 MMR 前 25% 中，获得第 1 或第 2 名的玩家：{{hero}} 对比全部英雄",
-				"compare-mmr": "MMR",
-				"compare-mmr-tooltip": "MMR 前 10% 对比后 50%",
-				"compare-winners": "胜者",
-				"compare-winners-tooltip": "在 MMR 前 25% 中：第 1 或第 2 名对比其他人",
-				"group-bottom-50": "后 50%",
-				"group-others": "第 3–8 名",
-				"group-top-10": "前 10%",
-				"group-winners": "第 1–2 名",
-				"hover": {
-					"curve-step": "第 {{turn}} 回合到 T{{tier}}",
-					"no-placement-past-t4": "4 级之后没有名次：晚到 5 级的人，是活得足够久的人。",
-					"now": "现在",
-					"reach-title": "{{hero}} 何时升到 {{tier}} 级",
-					"tier-on": "{{value}} 级于",
-					"title": "{{hero}} · {{tier}} 级 → {{next}}",
-					"your-curve": "与你曲线相同的玩家（{{curve}}）"
-				},
-				"legend-left": "左：{{group}}",
-				"legend-right": "右：{{group}}",
-				"never": "从未",
-				"no-data": "这些筛选条件下还没有这位英雄的酒馆数据。",
-				"openings-curve-header": "回合升到 T2 · T3 · T4",
-				"played": "场次",
-				"reach-cell-tooltip": "第 {{turn}} 回合升到 {{tier}} 级 · {{games}} 场<br/>平均名次 {{avg}}。<br/>第 {{turn}} 回合仍在局中的前 25% 玩家：{{reference}}。",
-				"reach-column-header": "升到的回合",
-				"reach-legend-better": "名次更好",
-				"reach-legend-never": "从未：对比所有升到该等级的人",
-				"reach-legend-worse": "名次更差",
-				"reach-never": "从未",
-				"reach-never-tooltip": "从未升到 {{tier}} 级 · {{games}} 场<br/>平均名次 {{avg}}，对比所有升到 {{from}} 级的对局 {{reference}}。",
-				"reach-row": "{{from}} 级 → {{to}}",
-				"reach-subtitle": "MMR 前 25% · 与该回合仍在局中的全部前 25% 玩家的名次差",
-				"reach-title": "何时升到每一级",
-				"recommended-best": "最佳",
-				"recommended-curves-title": "推荐曲线",
-				"recommended-delta-header": "对比平均",
-				"recommended-delta-tooltip": "这条曲线的平均名次，与同一批玩家（{{group}}）的全部对局相比。",
-				"recommended-most-played": "打得最多",
-				"takeaway-ahead-text": "第 {{turn}} 回合有 {{a}}% 在 {{tier}} 级或更高，对比 {{b}}%。",
-				"takeaway-ahead-title": "第 {{turn}} 回合领先",
-				"takeaway-behind-title": "第 {{turn}} 回合落后",
-				"takeaway-hold-range-title": "第 {{from}}–{{to}} 回合：他们停留",
-				"takeaway-hold-title": "第 {{turn}} 回合：他们停留",
-				"takeaway-level-range-title": "第 {{from}}–{{to}} 回合：他们更常升级",
-				"takeaway-level-title": "第 {{turn}} 回合：他们更常升级",
-				"takeaway-points": "{{value}} 分",
-				"takeaway-upgrade-text": "第 {{turn}} 回合：处于 {{from}} 级的人有 {{a}}% 升到 {{to}} 级，对比 {{b}}%。",
-				"takeaways-none": "两组之间没有明显差别。",
-				"takeaways-title-heroes": "{{hero}} 的胜者有何不同",
-				"takeaways-title-mmr": "顶尖玩家有何不同",
-				"takeaways-title-winners": "胜者有何不同",
-				"tier-mix-title": "各回合的酒馆等级",
-				"tier-mix-tooltip-end-of-turn": "回合结束时的等级",
-				"tier-mix-tooltip-from-tier": "{{from}} 级 → {{to}}",
-				"tier-mix-tooltip-games": "玩家",
-				"tier-mix-tooltip-title": "第 {{turn}} 回合 · 仍在局中的玩家",
-				"tier-mix-tooltip-upgraded": "本回合升级"
+			"perfect-games": {
+				"all-perfect": "全部完美",
+				"header-board": "最终阵容",
+				"header-composition": "流派",
+				"header-rating": "评分",
+				"header-tribes": "大厅中的随从类型"
+			},
+			"strategies": {
+				"written-by-top-player": "由顶尖玩家撰写"
+			},
+			"tier-list": {
+				"header-your-position": "你的平均排名",
+				"impact-needs-turn": "卡牌的影响取决于打出的回合。请通过回合筛选器选择一个回合查看。",
+				"quests-empty-subtitle": "任务不在当前的酒馆战棋轮换中，或尚无对局匹配这些筛选条件。",
+				"quests-empty-title": "无任务统计"
 			}
+		},
+		"arena": {
+			"card-stats": {
+				"header-picked": "已选取",
+				"header-your-deck": "你的套牌"
+			},
+			"class-tier-list": {
+				"header-placements": "排名"
+			},
+			"deck-details": {
+				"deck-title": "套牌 – {{value}} 张卡牌",
+				"option-header": "选项 {{value}}"
+			},
+			"draft": {
+				"close-tracker-tooltip": "隐藏选牌记牌器。你可以在设置中重新显示。",
+				"draft-title": "选牌",
+				"no-data-tooltip": "数据不足"
+			},
+			"runs": {
+				"in-draft": "选牌中"
+			}
+		},
+		"cards": {
+			"assemble-base-header": "基础随从（共 {{value}} 个）",
+			"assemble-left-part": "左侧部分",
+			"assemble-right-part": "右侧部分",
+			"assemble-seen-tooltip": "出现频率：该随从在基础选项中出现的比例",
+			"assemble-show-all": "显示全部 {{value}} 个随从",
+			"assemble-show-less": "显示更少",
+			"class-filter-placeholder": "职业",
+			"class-header": "职业",
+			"discover-filters": {
+				"all-costs": "所有费用",
+				"all-formats": "所有",
+				"all-rarities": "所有稀有度",
+				"cost": "{{value}} 法力值",
+				"rarity-common": "普通",
+				"rarity-epic": "史诗",
+				"rarity-legendary": "传说",
+				"rarity-rare": "稀有",
+				"standard-only": "仅限标准模式"
+			},
+			"no-card-matches": "没有卡牌匹配这些筛选条件",
+			"search-card-placeholder": "搜索卡牌…"
+		},
+		"collection": {
+			"card-back": {
+				"not-owned": "未拥有",
+				"owned": "已拥有"
+			},
+			"card-versions": {
+				"diamond": "钻石",
+				"golden": "金色",
+				"normal": "普通",
+				"owned": "已拥有 {{value}} 张",
+				"signature": "异画",
+				"title": "版本"
+			},
+			"sets": {
+				"golden": "金色",
+				"owned": "已拥有"
+			}
+		},
+		"decktracker": {
+			"deck-details": {
+				"deck-list-title": "套牌列表"
+			},
+			"deck-summary": {
+				"created-short": "创建于 {{value}}",
+				"few-games-tooltip": "对局不足 {{value}} 场，数据仅供参考。",
+				"games-many": "{{value}} 场对局",
+				"games-one": "1场对局"
+			},
+			"deckbuilder": {
+				"average-cost": "平均费用",
+				"cards-to-go": "还差 {{value}} 张卡牌",
+				"craft-cost-tooltip": "未收藏：制作一张所需的奥术之尘",
+				"deck-complete": "套牌已完成",
+				"drafts-continue": "继续",
+				"drafts-delete": "删除这份草稿",
+				"drafts-title": "你的套牌草稿",
+				"dust-to-craft": "制作所需的奥术之尘",
+				"format-label": "模式",
+				"issue-too-many-cards": "多了 {{value}} 张卡牌",
+				"issue-too-many-copies": "{{value}} 的张数超过上限",
+				"owned-only": "仅显示已拥有的卡牌",
+				"owned-only-tooltip": "仅显示您拥有的卡牌",
+				"rename-tooltip": "重命名套牌"
+			},
+			"decks": {
+				"deck-count-many": "{{value}} 套套牌",
+				"deck-count-one": "1 套套牌"
+			},
+			"ladder-stats": {
+				"cell-tooltip": "{{games}} 场对局",
+				"matrix-title": "各对阵胜率",
+				"turn-order-all": "先手及后手"
+			},
+			"matchup-info": {
+				"opponent-header": "对手",
+				"title": "对阵"
+			},
+			"meta": {
+				"deck": {
+					"added-cards-empty": "此套牌没有加入基础列表以外的卡牌",
+					"cards-count": "- {{value}}",
+					"removed-cards-empty": "此牌组使用了所有核心卡牌"
+				},
+				"details": {
+					"cards": {
+						"times-discovered-header": "发现次数",
+						"times-discovered-header-tooltip": "卡牌被发现的次数。",
+						"toss-hint": "在50%以上的对局中保留，但保留它们会降低胜率"
+					},
+					"overview": {
+						"best-matchups": "优势对阵",
+						"compared-with-archetype": "与其套牌类型相比",
+						"core-only": "仅包含核心卡牌",
+						"curve-tooltip": "{{count}} 张 {{cost}} 费卡牌",
+						"games": "{{value}} 场对局",
+						"keep": "保留",
+						"keep-tooltip": "起手保留这张牌时，胜率比套牌平均值提高的百分点。",
+						"mana-curve": "法力曲线",
+						"most-played-list": "使用最多的列表",
+						"mulligan-advice": "起手换牌建议",
+						"no-matchups": "还没有足够对战不同职业的对局",
+						"no-mulligan": "还没有足够的起手换牌数据",
+						"no-variants": "打开该流派的套牌以查看套牌列表",
+						"share-header": "分享",
+						"toss": "换掉",
+						"toss-tooltip": "有 {{keepRate}}% 的对局选择保留，但保留会降低胜率",
+						"variant-header": "变体",
+						"variant-name": "变体 {{value}}",
+						"variants": "变体",
+						"variants-legend": "对局数、流派占比、胜率，以及相比核心列表新增（绿色）或移除（红色）的卡牌。",
+						"variations-summary": "新增 {{added}} 张卡牌，移除 {{removed}} 张核心卡牌",
+						"vs-core-header": "与核心列表对比",
+						"worst-matchups": "劣势对阵"
+					}
+				},
+				"dust-unit": "奥术之尘",
+				"free-deck": "免费",
+				"games-label": "对局",
+				"low-sample-tooltip": "少于{{value}}场对局：请谨慎看待此胜率",
+				"overview-header": "概览"
+			},
+			"stats": {
+				"games": "对局",
+				"going-first": "先手",
+				"on-the-coin": "后手",
+				"time-played": "游戏时长"
+			}
+		},
+		"global": {
+			"controls": {
+				"multiselect-remove": "移除"
+			},
+			"redesign": {
+				"locked-tooltip": "高级功能：订阅以解锁",
+				"low-sample": "样本量少",
+				"low-sample-tooltip": "此统计的对局数较少，结果仅供参考。",
+				"other": "其他",
+				"placement-bar-tooltip": "排名{{place}}：{{value}}%的对局"
+			}
+		},
+		"replays": {
+			"class-icon-toggle": {
+				"class-icons": "职业图标",
+				"hero-portraits": "英雄头像"
+			},
+			"list": {
+				"day-summary-rating": "在当天{{games}}场对局中的评级变化",
+				"day-summary-record": "在当天{{games}}场对局中的胜负记录"
+			}
+		},
+		"tavern-brawl": {
+			"average-mark-tooltip": "标记表示 Firestone 用户在该乱斗中的平均胜率（{{value}}%）。",
+			"average-winrate": "平均胜率",
+			"buildable": "你可以用收藏中的卡牌组建一套强力套牌",
+			"copy-deck": "复制套牌",
+			"few-games": "少量对局",
+			"games": "对局",
+			"started": "已开始",
+			"top-decks": "热门强力套牌"
 		}
 	},
 	"battlegrounds": {
-		"hero-selection": {
-			"recap": {
-				"adjusted-for-lobby": "会计入随从类型以及畸变等特殊设置",
-				"all-heroes": "虚线：全部英雄",
-				"average-short": "平均",
-				"combat-winrate": "战斗胜率",
-				"game": "场",
-				"game-plan": "运营思路",
-				"games": "场",
-				"last-played": "上次游玩 {{value}}",
-				"more-tips": "应用里还有 {{value}} 条",
-				"no-recent-games": "没有最近的对局",
-				"peak-range": "峰值 T{{from}}–{{to}}",
-				"peak-single": "峰值 T{{value}}",
-				"rating-per-game": "每场评分",
-				"tip-patch": "补丁 {{value}}",
-				"top-4": "前四",
-				"tribes": "随从类型",
-				"turn": "T{{value}}",
-				"win": "胜利",
-				"you": "你"
+		"hero-stats": {
+			"best-timings-title": "最佳时机",
+			"card-avg-place": "位次",
+			"card-pick-rate": "选取率",
+			"card-your-games": "你的对局",
+			"placements-title": "排名",
+			"you-value": "你：{{value}}"
+		},
+		"banned-tribes": {
+			"title-available": "大厅中的随从类型",
+			"title-banned": "禁用随从类型"
+		},
+		"battle": {
+			"waiting-for-boards": "模拟下一场战斗…",
+			"waiting-for-next-board": "一旦知道下一位对手的战场，战斗几率就会显示出来"
+		},
+		"board": {
+			"final-board": "您的最终阵容",
+			"seen-one-turn-ago": "一回合前的战场"
+		},
+		"in-game": {
+			"dark-gifts": {
+				"expired-folded": "有 {{value}} 个黑暗之赐已不再出现",
+				"group-last-chance": "最后机会",
+				"group-later": "稍后到达",
+				"group-open": "当前可选"
+			},
+			"minions-list": {
+				"card-count": "{{value}} 张卡牌",
+				"compositions": {
+					"timewarped-header": "时空扭曲卡牌",
+					"timewarped-header-tooltip": "稀有的时空扭曲卡牌，获得后可显著提升阵容强度"
+				}
+			},
+			"opponents": {
+				"last-fight-tooltip": "对阵{{hero}}的回合{{turn}}：{{damage}} 点伤害",
+				"last-fights-title": "最近的对局",
+				"last-opponent-tag": "最近的对手",
+				"leaderboard-list-title": "大厅",
+				"mmr-unit": "等级积分",
+				"mmr-unknown-tooltip": "MMR未知：该玩家未在公开排行榜上找到",
+				"turn-short": "第{{value}}回合",
+				"win-streak": "{{value}} 连胜"
+			},
+			"trinkets": {
+				"avg-place": "位次",
+				"bracket-all": "所有玩家",
+				"bracket-top-25": "前25%的玩家",
+				"picked": "已选取",
+				"stats-for": "查看{{value}}的统计数据。将鼠标悬停在数字上查看{{other}}。"
 			}
 		},
-		"hero-stats": {
-			"avg-position-details-tooltip-estimated-position": "预计名次",
-			"avg-position-details-tooltip-hero-average": "英雄平均",
-			"avg-position-details-tooltip-lobby-tribes": "本大厅的随从类型",
-			"pick-rate-label": "选择率："
-		}
-	},
-	"twitch": {
-		"config": {
-			"battle-simulator": "战斗模拟器",
-			"battlegrounds": "酒馆战棋",
-			"constructed": "标准构筑",
-			"general": "常规",
-			"horizontal-offset": "水平偏移",
-			"horizontal-offset-help": "左右移动悬停时的场面。按你的采集区域来调整。",
-			"invert-tracker": "对调追踪器位置",
-			"invert-tracker-help": "给观众把追踪器显示在屏幕左侧。他们仍然可以自己移动。",
-			"language": "语言",
-			"language-auto": "自动",
-			"language-help": "使用 Twitch 语言；Twitch 没有提供时，使用浏览器语言。",
-			"magnifier": "放大镜图标在上方",
-			"magnifier-bottom": "底部",
-			"magnifier-help": "固定放大镜图标的位置，避免挡住直播画面。",
-			"magnifier-options-help": "用户：每位观众自己选底部或顶部。默认是底部。底部和顶部会在排行榜上强制使用该位置。",
-			"magnifier-top": "顶部",
-			"magnifier-user": "用户",
-			"minion-list": "随从列表",
-			"opponent-tracker": "对手追踪器",
-			"page-title": "配置页面",
-			"save": "保存",
-			"title": "Firestone 浮窗",
-			"widgets": "组件",
-			"widgets-help": "观众默认能看到这些，但可以在设置里自己更改。"
+		"post-match-stats": {
+			"damage-dealt": "造成的伤害",
+			"damage-legend": "本局伤害：",
+			"damage-taken": "受到的伤害"
+		},
+		"sim": {
+			"add-and-pick-next": "添加并选取下一个",
+			"add-button": "添加",
+			"add-enchantment-placeholder": "添加附魔…",
+			"add-minion-title": "添加随从",
+			"enchantment-search-placeholder": "搜索附魔…",
+			"enchantments-all": "全部",
+			"enchantments-none": "无附魔",
+			"enchantments-set": "扩展包",
+			"enchantments-title": "附加效果",
+			"keywords-title": "关键词",
+			"minion-duplicate": "复制",
+			"minion-edit": "编辑",
+			"minion-move": "移到队友场上",
+			"minion-remove": "移除",
+			"mode-duos": "双人",
+			"mode-solo": "单人",
+			"out-of-date": "数据已过期",
+			"select-a-hero": "选择英雄",
+			"select-a-hero-power": "选择一个英雄技能",
+			"select-a-quest-reward": "选择一个任务奖励",
+			"select-a-trinket": "选择一个饰品",
+			"shared-health": "共享总生命值",
+			"stored-value-1": "数值 1",
+			"stored-value-2": "数值 2",
+			"stored-values-title": "存储数值",
+			"swap-teammate": "交换"
 		}
 	},
 	"website": {
 		"account": {
-			"go-premium": "开通高级版",
-			"manage-subscription": "管理订阅"
+			"logins-title": "登录方式"
 		},
 		"auth": {
-			"callback": {
-				"link-returning-generic": "正在返回 Firestone 应用。你现在可以用这种登录方式进入 Firestone 账号。",
-				"link-success-email": "已添加邮箱登录！",
-				"link-success-google": "已关联 Google！",
-				"link-success-wechat": "已关联微信！"
-			},
-			"continue-with-wechat": "使用微信继续",
-			"email": {
-				"back-to-sign-in": "返回登录",
-				"confirm-password": "确认新密码",
-				"create-account": "创建账号",
-				"display-name": "显示名称",
-				"email": "邮箱",
-				"errors": {
-					"already-linked": "这个 Firestone 账号已经有邮箱登录。",
-					"email-in-use": "已有账号使用这个邮箱。请登录，或重置密码。",
-					"email-not-verified": "请先确认邮箱地址。链接在收件箱里。",
-					"email-pending": "这个邮箱的注册正在等待确认。请查看该收件箱，或明天再试。",
-					"invalid-credentials": "邮箱或密码不正确。",
-					"invalid-email": "请输入有效的邮箱地址。",
-					"invalid-fs-token": "Firestone 会话已过期。请从应用重新登录后再试。",
-					"invalid-password": "密码长度必须在 10 到 200 个字符之间。",
-					"invalid-token": "这个链接无效或已过期。请重新获取后再试。",
-					"password-mismatch": "两次输入的密码不一致。",
-					"too-many-requests": "尝试次数过多。请等几分钟再试。"
-				},
-				"forgot-password": "忘记密码？",
-				"link-email": "添加邮箱登录",
-				"new-password": "新密码",
-				"no-account": "创建账号",
-				"or": "或",
-				"password": "密码",
-				"password-hint": "至少 10 个字符。",
-				"resend-verification": "重新发送确认邮件",
-				"reset-done-body": "正在返回 Firestone 应用…",
-				"reset-done-title": "密码已更新！",
-				"reset-password": "设置新密码",
-				"reset-sent": "如果有账号使用 {{email}}，我们已向其发送重置密码的链接。",
-				"reset-subtitle": "选择一个新密码",
-				"send-reset": "发送重置链接",
-				"sign-in": "使用邮箱登录",
-				"verification-sent": "我们已向 {{email}} 发送确认链接。打开它即可完成。",
-				"verified-body": "正在返回 Firestone 应用…",
-				"verified-title": "邮箱已确认！",
-				"verifying": "正在确认邮箱…"
-			},
-			"errors": {
-				"missing-link-token-generic": "这个链接已过期。请在 Firestone 应用设置里重新打开关联按钮。",
-				"provider-not-configured": "这种登录方式还不可用。请稍后再试。"
-			},
-			"link-subtitle-email": "为 Firestone 账号添加邮箱和密码登录",
-			"link-subtitle-google": "将 Google 关联到 Firestone 账号",
-			"link-subtitle-wechat": "将微信关联到 Firestone 账号",
-			"linking-google": "正在跳转到 Google…",
-			"linking-wechat": "正在跳转到微信…"
+			"pitch": {
+				"premium": "订阅高级版，无限使用 Firestone",
+				"replays": "延长回放在云端的保存时间",
+				"sync": "记录个人统计数据，并在更换设备或重新安装后同步设置",
+				"title": "登录 Firestone"
+			}
 		},
 		"premium": {
-			"apps-note": "在 Firestone 中用这个账号登录，或在设置 > 账号里关联它，即可在应用中获得高级版权益。",
-			"checkout": {
-				"cancel": "已取消结账。没有扣款。",
-				"failed": "无法打开结账。请稍后再试。",
-				"success-done": "已经就绪：高级版已在你的账号上生效。",
-				"success-pending": "感谢支持 Firestone！正在确认付款，高级版会在几分钟内显示在这里。"
+			"allowances": {
+				"ads-free": "已显示",
+				"ads-premium": "无",
+				"everywhere": "所有位置",
+				"feature": "功能",
+				"free": "免费",
+				"lead": "应用内统计保持免费，游戏内界面的统计每天可免费使用一定次数。",
+				"per-day": "{{value}} 次/天",
+				"per-week": "{{value}} 次/周",
+				"premium": "会员",
+				"rows": {
+					"ads": "应用和网站上的广告",
+					"discover": "发现覆盖层",
+					"draft": "选牌覆盖层",
+					"hero-selection": "选择英雄浮窗",
+					"mulligan": "起手换牌指南",
+					"quests": "任务数据",
+					"stats": "统计数据和环境分析",
+					"timewarped": "时空扭曲统计数据",
+					"trinkets": "饰品统计数据"
+				},
+				"stats-free": "所有统计数据",
+				"stats-premium": "所有统计数据，含完整卡牌和套牌流派分析",
+				"unlimited": "无限"
 			},
-			"status-error": "现在无法检查你的订阅。如果已经订阅，不必再次订阅：请稍后再刷新页面。"
+			"sections": {
+				"battlegrounds": {
+					"items": {
+						"post-match-stats": {
+							"screenshots": {
+								"battles": {
+									"alt": "酒馆战棋战斗列表，显示各场战斗的模拟胜负概率及你每回合的胜率",
+									"caption": "查看每场战斗的胜负概率"
+								},
+								"live": {
+									"alt": "酒馆战棋对局实时统计，显示你的场面及每位玩家各回合的生命值",
+									"caption": "对局实时统计"
+								}
+							}
+						},
+						"remote-sim": {
+							"screenshots": {
+								"sim": {
+									"alt": "战斗模拟浮窗，在战斗期间于场面上方显示胜、平、负的概率",
+									"caption": "每场战斗的胜、平、负概率"
+								}
+							}
+						},
+						"trinket-stats": {
+							"screenshots": {
+								"shop": {
+									"alt": "酒馆战棋饰品商店，显示每个饰品的平均排名和选取率",
+									"caption": "每个饰品的平均排名和选取率"
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"ads": {
+			"close": "关闭广告",
+			"label": "广告",
+			"muted": "静音",
+			"remove": "去除广告"
+		},
+		"constructed": {
+			"assemble-class-label": "职业"
+		},
+		"downloads": {
+			"hero": {
+				"platform": "免费 - Windows PC - 通过 Overwolf 安装"
+			},
+			"phone": {
+				"copied": "链接已复制",
+				"copy": "复制下载链接",
+				"note": "Firestone 在 Windows 电脑上与《炉石传说》一同运行。请保存链接，稍后在电脑上打开。"
+			}
+		},
+		"footer": {
+			"links": "网站链接",
+			"tagline": "免费的《炉石传说》助手，提供记牌器、游戏内界面及酒馆战棋和竞技场统计。本应用与暴雪娱乐无关。"
+		},
+		"help": {
+			"contact": "还在遇到问题？在 Discord 上提问",
+			"discord": "在 Discord 上提问",
+			"guides": "指南",
+			"no-results": "未找到与“{{query}}”匹配的结果。",
+			"search": "搜索指南和问题",
+			"subtitle": "查看 Firestone 安装与设置指南，解决常见问题",
+			"title": "帮助",
+			"troubleshooting": "故障排除"
+		},
+		"home": {
+			"features": {
+				"lede": "Firestone 通过游戏内界面显示统计数据，无需切换窗口",
+				"title": "直接在游戏中查看统计数据"
+			},
+			"free": {
+				"premium": "查看高级会员",
+				"text": "应用内统计保持免费，游戏内界面的统计每天可免费使用一定次数。高级版不限次数、移除广告，并支持开发者。",
+				"title": "免费获取"
+			},
+			"glance": {
+				"all-classes": "所有职业",
+				"all-heroes": "所有英雄",
+				"arena": "竞技场职业",
+				"avg-place": "平均排名",
+				"decks": "最佳套牌",
+				"decks-scope": "传说 - 过去 3 天",
+				"format": "模式",
+				"games": "{{value}} 场对局",
+				"heroes": "酒馆战棋英雄",
+				"hsguru": "在 HS Guru 查看完整环境数据",
+				"lede": "数据来自 Firestone 用户记录的对局。",
+				"standard": "标准模式",
+				"title": "当前环境一览",
+				"wild": "狂野模式",
+				"win-rate": "胜率"
+			},
+			"hero": {
+				"best-hero": "最佳酒馆战棋英雄",
+				"browse": "查看当前环境",
+				"champions": "包括 2026 年世界冠军 OTGxhh 在内的多位世界冠军都在使用 Firestone。",
+				"download": "下载 Windows 版",
+				"shot-battlegrounds": "酒馆战棋对局中的 Firestone：随从列表、会话概览、APM 及大厅中的随从类型",
+				"shot-constructed": "对战模式的记牌器显示在战场旁",
+				"subtitle": "在游戏内跟踪套牌和统计数据，使用对战、竞技场及酒馆战棋的进阶功能。在同一个应用中管理收藏与成就，并查看回放。",
+				"title": "免费的《炉石传说》助手"
+			},
+			"page-title": "Firestone – 免费的《炉石传说》助手"
+		},
+		"nav": {
+			"close-menu": "关闭菜单",
+			"menu": "菜单",
+			"modes": "游戏模式"
+		},
+		"pages": {
+			"arena-cards": {
+				"title": "竞技场卡牌"
+			},
+			"arena-classes": {
+				"title": "竞技场职业"
+			},
+			"bg-cards": {
+				"lede": "查看你可以在酒馆中购买的每张卡牌对最终排名的影响",
+				"title": "酒馆战棋卡牌"
+			},
+			"bg-comp": {
+				"addons-subtitle": "阵容成型后可选的补强随从",
+				"advice-coming-soon": "该阵容的文字攻略即将推出。",
+				"back": "所有阵容",
+				"boards-lede": "使用该阵容获胜的场面",
+				"boards-locked-text": "查看每套阵容的示例场面。",
+				"boards-locked-title": "阵容场面示例是高级版功能",
+				"by": "由{{author}} - 更新于{{date}}",
+				"core-subtitle": "充分发挥该阵容实力的核心随从",
+				"cycles-subtitle": "阵容成型后可买入再卖出的随从",
+				"not-found": "当前筛选条件下未显示此阵容。",
+				"premium-lock": "会员",
+				"see-premium": "查看高级会员"
+			},
+			"bg-comps": {
+				"comps-by": "阵容作者",
+				"difficulty-any": "任何难度",
+				"difficulty-label": "难度",
+				"empty": "没有阵容符合这些筛选条件。",
+				"lede": "由顶尖玩家编写并评分的当前版本推荐阵容。",
+				"open": "打开 {{name}}",
+				"title": "酒馆战棋阵容"
+			},
+			"bg-dark-gifts": {
+				"lede": "看看顶尖玩家如何选择黑暗之赐，以及选择后的表现",
+				"title": "黑暗之赐"
+			},
+			"bg-hero": {
+				"avg-placement": "平均位次",
+				"games": "对局",
+				"hero-power": "英雄技能：{{value}}",
+				"pick-rate": "选取率",
+				"sections": "英雄详情",
+				"tier-tooltip": "当前筛选条件下的 {{value}} 级"
+			},
+			"bg-heroes": {
+				"empty": "没有英雄匹配您的搜索。",
+				"games": "对局",
+				"intro-cta": "免费获取 Firestone",
+				"intro-hide": "隐藏此消息",
+				"intro-text": "这些数字来自 Firestone 应用追踪的游戏。安装它以便在您玩时直接访问信息。",
+				"intro-title": "来自 Firestone 玩家的 Hearthstone 统计数据",
+				"note": "四根金色柱对应前四名。打开英雄详情，可查看酒馆升级时机和黑暗之赐统计。",
+				"placements-header": "最终排名",
+				"tier-note-A": "强力选择",
+				"tier-note-B": "稳健选择",
+				"tier-note-C": "视情况选择",
+				"tier-note-D": "较弱选择",
+				"tier-note-E": "尽量避免",
+				"tier-note-S": "当前版本的顶尖英雄",
+				"tier-note-top": "当前版本的顶尖英雄",
+				"title": "酒馆战棋英雄"
+			},
+			"constructed-cards": {
+				"title": "对战模式卡牌"
+			}
 		}
+	},
+	"archetype": {
+		"ayaya-harold-rogue": "Ayaya Harold 潜行者",
+		"bbb-vyranoth-dk": "维拉诺斯鲜血死亡骑士",
+		"bfu-vyranoth-dk": "维拉诺斯 BFU 死亡骑士",
+		"bu-nzoth-dk": "恩佐斯 BU 死亡骑士",
+		"deathrattle-druid": "亡语德鲁伊",
+		"ff-stego-herenn-dk": "斯特戈赫伦 FF 死亡骑士",
+		"harold-blood-dk": "哈罗德鲜血死亡骑士",
+		"loh-cky-druid": "Loh CKY 德鲁伊",
+		"nzoth-dh": "恩佐斯恶魔猎手",
+		"nzoth-paladin": "恩佐斯圣骑士",
+		"unholy-nzoth-dk": "恩佐斯邪恶死亡骑士",
+		"uuu-nzoth-handbuff-dk": "恩佐斯邪恶手牌增益死亡骑士",
+		"yogg-priest": "尤格-萨隆牧师",
+		"yogg-warlock": "尤格-萨隆术士",
+		"yogg-warrior": "尤格-萨隆战士"
+	},
+	"bgs-comp": {
+		"aberration_ooze": "软泥畸变怪",
+		"beast_goldrinn's_blessing": "戈德林祝福野兽",
+		"demon_shop_buff": "商店强化恶魔",
+		"dragon_end_of_turn": "回合结束龙",
+		"elemental_bonus_keyword": "额外关键词元素",
+		"elemental_deathrattle": "亡语元素",
+		"mech_divine_shield": "圣盾机械",
+		"murloc_spell": "法术鱼人",
+		"quilboar_bonus_keyword": "额外关键词野猪人"
+	},
+	"decktracker": {
+		"gift-created-by-unknown": "由其他卡牌创建",
+		"overlay": {
+			"lobby": {
+				"tab-cards": "卡牌",
+				"tab-mulligan": "起手换牌"
+			},
+			"mulligan": {
+				"chip-format": "模式",
+				"chip-opponent": "对手",
+				"chip-period": "时间范围",
+				"chip-rank": "等级",
+				"chip-turn": "回合",
+				"loading": "加载起手换牌数据…"
+			}
+		},
+		"unknown-card-drawn": "第 {{value}} 回合抽到",
+		"unknown-card-kept": "起手保留",
+		"unknown-cards-count": "{{value}} 张未知卡牌",
+		"zones": {
+			"legendary-bucket": "卡牌组合 – {{cardName}}"
+		}
+	},
+	"global": {
+		"hs-terms": {
+			"resilient": "坚韧"
+		},
+		"mechanics": {
+			"bacon_elemental_invocation": "元素祈咒",
+			"bacon_mission": "使命",
+			"bacon_old_god": "神明",
+			"keyword_resilient": "坚韧"
+		}
+	},
+	"session": {
+		"unknown-rating-change": "本局的评级变化未知"
+	},
+	"turn-timer": {
+		"total-label": "总计",
+		"turn-label": "回合"
 	}
 }

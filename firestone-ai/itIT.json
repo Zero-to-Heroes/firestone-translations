@@ -10,7 +10,8 @@
 					"global-row-tooltip": "Tasso di vittorie aggregato per tutte le classi di questo Potere Eroe",
 					"reset-sort-corner": "Ripristina l'ordine predefinito di righe e colonne"
 				},
-				"show-more-tip": "Mostra altro"
+				"show-more-tip": "Mostra altro",
+				"header-placements": "Piazzamenti"
 			},
 			"filters": {
 				"class-stats-matrix": {
@@ -20,12 +21,59 @@
 			},
 			"menu": {
 				"cards": "Carte"
+			},
+			"card-stats": {
+				"header-picked": "Scelta",
+				"header-your-deck": "Il tuo mazzo"
+			},
+			"deck-details": {
+				"deck-title": "Mazzo - {{value}} carte",
+				"option-header": "Opzione {{value}}"
+			},
+			"draft": {
+				"close-tracker-tooltip": "Nascondi il tracciatore draft. Puoi riattivarlo dalle impostazioni.",
+				"draft-title": "Draft",
+				"no-data-tooltip": "Dati insufficienti"
+			},
+			"legendaries": {
+				"avg-wins": "Media vittorie",
+				"avg-wins-tooltip": "Numero medio di vittorie al termine delle run in cui è stata scelta questa carta leggendaria",
+				"comes-with": "Include",
+				"empty-error-text": "Impossibile caricare le statistiche. Riprova tra qualche minuto.",
+				"empty-error-title": "Statistiche delle leggendarie non disponibili",
+				"empty-mode-text": "I pacchetti di carte leggendarie vengono rilevati solo in Arena e Arena Sotterranea. Cambia modalità per vederli.",
+				"empty-mode-title": "Nessun dato per questa modalità",
+				"empty-text": "Prova un periodo di tempo più lungo, una classe diversa o cancella la ricerca.",
+				"empty-title": "Nessun dato per questi filtri",
+				"hide-low-data": "Nascondi dati bassi",
+				"hide-low-data-tooltip": "Nasconde le leggendarie offerte meno di {{value}} volte. Se ordini per le più sottovalutate, nasconde anche quelle offerte meno di {{value}} volte nelle run con molte vittorie.",
+				"legendaries-count": "leggendarie",
+				"legendary-picks": "scelte di carte leggendarie",
+				"low-data": "Pochi dati",
+				"low-data-tooltip": "Offerta meno di {{value}} volte",
+				"offered": "Offerta",
+				"pick-rate": "Tasso di scelta",
+				"pick-rate-high-wins-tooltip": "Tasso di scelta nelle run con almeno {{value}} vittorie ({{offers}} offerte). Verde se le run vincenti scelgono questa leggendaria più spesso rispetto al totale, rosso se la scelgono meno spesso.",
+				"pick-rate-tooltip": "Quanto spesso i giocatori scelgono questa leggendaria quando viene offerta.",
+				"sort": {
+					"avg-wins": "Ordina: Vittorie medie",
+					"name": "Ordina: Nome",
+					"offered": "Ordina: Offerte",
+					"pick-rate": "Ordina: Tasso di scelta",
+					"pick-rate-high-wins": "Ordina: tasso di scelta nelle run con molte vittorie",
+					"pick-rate-high-wins-gap": "Ordina: più sottovalutate"
+				},
+				"tab": "Leggendarie"
+			},
+			"runs": {
+				"in-draft": "Draft in corso"
 			}
 		},
 		"battlegrounds": {
 			"compositions": {
 				"columns": {
-					"cycle-cards": "Carte ciclo"
+					"cycle-cards": "Carte ciclo",
+					"timewarped-cards": "Carte Timewarped"
 				},
 				"tabs": {
 					"details": "Dettagli",
@@ -33,7 +81,10 @@
 					"example-boards-header": "Clicca per vedere i campi di esempio",
 					"example-boards-locked-tooltip": "Passa a Premium per vedere esempi ad alto MMR di come appaiono queste composizioni a fine partita"
 				},
-				"loading-example-boards": "Caricamento dei tavoli di esempio"
+				"loading-example-boards": "Caricamento dei tavoli di esempio",
+				"contributors": {
+					"credentials": "Più volte al primo posto in classifica"
+				}
 			},
 			"hero-power-tips": {
 				"title": "Consigli di Firestone",
@@ -42,14 +93,35 @@
 				"variant-lobby-lacks": "Niente {{tribes}} nel salone"
 			},
 			"strategies": {
-				"outdated": "Scritto per una versione precedente di questo potere eroe"
+				"outdated": "Scritto per una versione precedente di questo potere eroe",
+				"written-by-top-player": "Scritto da un giocatore di alto livello"
 			},
 			"personal-stats": {
 				"hero-details": {
 					"tabs": {
 						"tavern-timings": "Tempi della taverna"
+					},
+					"brackets": {
+						"all": "Tutti i giocatori",
+						"chip-tooltip": "Mostra o nascondi questa riga",
+						"empty": "Non ci sono ancora dati per questo eroe",
+						"period-tooltip": "Seleziona quali tue partite rappresenta la linea dorata. Le linee dei gruppi usano sempre le statistiche globali più recenti.",
+						"top": "Miglior {{value}}%"
+					},
+					"stats": {
+						"everyone": "Tutti",
+						"you": "Tu"
 					}
-				}
+				},
+				"average-placement": "Piazzamento medio",
+				"highest-rating": "Valutazione più alta",
+				"matches": "Partite",
+				"placements": "Piazzamenti",
+				"rating": {
+					"auto-region": "È mostrata la regione {{value}}, quella della tua ultima partita. Puoi sceglierne un’altra nel filtro qui sopra."
+				},
+				"time-played": "Tempo giocato",
+				"top-4": "Migliori 4"
 			},
 			"tavern-timings": {
 				"compare-heroes-tooltip": "Tra il 25% di MMR più alto, i giocatori arrivati 1° o 2°: {{hero}} contro tutti gli eroi",
@@ -62,42 +134,38 @@
 				"group-top-10": "10% più alto",
 				"group-winners": "Arrivati 1°–2°",
 				"hover": {
-					"curve-step": "L{{tier}} al turno {{turn}}",
-					"no-placement-past-t4": "Nessun piazzamento dopo il livello 4: chi arriva tardi al livello 5 è chi è sopravvissuto abbastanza a lungo.",
 					"now": "ora",
 					"reach-title": "Quando {{hero}} raggiunge il livello {{tier}}",
-					"tier-on": "Livello {{value}} al",
-					"title": "{{hero}} · Livello {{tier}} → {{next}}",
-					"your-curve": "Giocatori con la tua curva ({{curve}})"
+					"title": "{{hero}} - Rango {{tier}} → {{next}}"
 				},
 				"legend-left": "Sinistra: {{group}}",
 				"legend-right": "Destra: {{group}}",
 				"never": "mai",
 				"no-data": "Non ci sono ancora statistiche della taverna per questo eroe con questi filtri.",
-				"openings-curve-header": "L2 · L3 · L4 al turno",
+				"openings-curve-header": "Turni di passaggio ai livelli 2, 3 e 4",
 				"played": "Giocate",
-				"reach-cell-tooltip": "Livello {{tier}} al turno {{turn}} · {{games}} partite<br/>Hanno chiuso in media al {{avg}}.<br/>Giocatori del 25% più alto ancora in partita al turno {{turn}}: {{reference}}.",
+				"reach-cell-tooltip": "Rango {{tier}} al turno {{turn}} - {{games}} partite<br/>Hanno chiuso in media al {{avg}}.<br/>Giocatori del 25% più alto ancora in partita al turno {{turn}}: {{reference}}.",
 				"reach-column-header": "Raggiunto al turno",
 				"reach-legend-better": "Piazzamento migliore",
 				"reach-legend-never": "Mai: contro chi ha raggiunto il livello",
 				"reach-legend-worse": "Piazzamento peggiore",
 				"reach-never": "Mai",
-				"reach-never-tooltip": "Livello {{tier}} mai raggiunto · {{games}} partite<br/>Hanno chiuso in media al {{avg}}, contro {{reference}} per tutte le partite che hanno raggiunto il livello {{from}}.",
+				"reach-never-tooltip": "Mai raggiunto il Rango {{tier}} - {{games}} partite<br/>Hanno chiuso in media al {{avg}}, contro {{reference}} per tutte le partite che hanno raggiunto il Rango {{from}}.",
 				"reach-row": "Livello {{from}} → {{to}}",
-				"reach-subtitle": "25% di MMR più alto · Differenza di posto rispetto a tutti i giocatori del 25% più alto ancora in partita in quel turno",
+				"reach-subtitle": "Top 25% MMR - Differenza di piazzamento rispetto a tutti i giocatori del 25% più alto ancora in partita in quel turno",
 				"reach-title": "Quando raggiungere ogni livello",
 				"recommended-best": "Migliore",
 				"recommended-curves-title": "Curve consigliate",
 				"recommended-delta-header": "vs media",
-				"recommended-delta-tooltip": "Posizione media con questa curva, confrontata con tutte le partite degli stessi giocatori ({{group}}).",
+				"recommended-delta-tooltip": "Posizione media con questa curva, confrontata con la media ({{group}}).",
 				"recommended-most-played": "Più giocata",
 				"takeaway-ahead-text": "Il {{a}}% è al livello {{tier}} o superiore al turno {{turn}}, contro il {{b}}%.",
 				"takeaway-ahead-title": "Avanti al turno {{turn}}",
 				"takeaway-behind-title": "Indietro al turno {{turn}}",
-				"takeaway-hold-range-title": "Turni {{from}}–{{to}}: restano",
-				"takeaway-hold-title": "Turno {{turn}}: restano",
-				"takeaway-level-range-title": "Turni {{from}}–{{to}}: salgono di più",
-				"takeaway-level-title": "Turno {{turn}}: salgono di più",
+				"takeaway-hold-range-title": "Turni {{from}}–{{to}}: aspettano",
+				"takeaway-hold-title": "Turno {{turn}}: aspettano",
+				"takeaway-level-range-title": "Turni {{from}}–{{to}}: salgono di livello",
+				"takeaway-level-title": "Turno {{turn}}: salgono di livello",
 				"takeaway-points": "{{value}} pt",
 				"takeaway-upgrade-text": "Turno {{turn}}: il {{a}}% di chi è al livello {{from}} passa al livello {{to}}, contro il {{b}}%.",
 				"takeaways-none": "Nessuna differenza chiara tra i due gruppi.",
@@ -108,23 +176,106 @@
 				"tier-mix-tooltip-end-of-turn": "Livello a fine turno",
 				"tier-mix-tooltip-from-tier": "Livello {{from}} → {{to}}",
 				"tier-mix-tooltip-games": "Giocatori",
-				"tier-mix-tooltip-title": "Turno {{turn}} · giocatori ancora in partita",
-				"tier-mix-tooltip-upgraded": "Saliti in questo turno"
+				"tier-mix-tooltip-title": "Turno {{turn}} - giocatori ancora in partita",
+				"tier-mix-tooltip-upgraded": "Saliti in questo turno",
+				"board-all": "Tutti",
+				"board-all-tooltip": "Tutti i giocatori, qualunque sia il loro campo",
+				"board-avg": "Media",
+				"board-avg-tooltip": "Giocatori il cui campo era tra il 25° e il 75° percentile per questo eroe in quel momento della partita (basato sulle statistiche totali del campo)",
+				"board-label": "Campo",
+				"board-strong": "Forte",
+				"board-strong-tooltip": "Giocatori il cui campo era tra il 25% più forte per questo eroe in quel momento della partita (basato sulle statistiche totali del campo)",
+				"board-weak": "Debole",
+				"board-weak-tooltip": "Giocatori il cui campo era tra il 25% più debole per questo eroe in quel momento della partita (basato sulle statistiche totali del campo)",
+				"compare-label": "Confronta",
+				"level-rate-from-row": "Da",
+				"level-rate-legend": "Tra i giocatori che a inizio turno erano al livello più comune della Locanda",
+				"level-rate-title": "Percentuale di giocatori saliti di livello, per turno",
+				"reach-all-boards": "Tutti i campi"
+			},
+			"dark-gift-picks": {
+				"games-range": "Partite: {{range}}",
+				"gift-tooltip": "{{name}}: scelto nel {{pickRate}}% delle offerte, impatto {{impact}} ({{offers}} offerte)",
+				"no-data": "Non ci sono ancora statistiche sui Doni Oscuri per questi filtri.",
+				"phase-all": "Tutti i turni",
+				"phase-early": "Primi turni",
+				"phase-late": "Ultimi turni",
+				"phase-mid": "Turni intermedi",
+				"popularity-title": "Popolarità e impatto",
+				"popularity-tooltip": "Ogni punto rappresenta un Dono Oscuro offerto almeno 1.000 volte. Più a destra: viene scelto più spesso quando è offerto. Più in alto: chi lo sceglie si piazza meglio degli altri giocatori che hanno fatto una scelta nello stesso turno.",
+				"quadrant-overlooked": "Sottovalutato: scelto di rado, piazzamento migliore",
+				"quadrant-popular-better": "Popolare, piazzamento migliore",
+				"quadrant-popular-no-gain": "Sopravvalutato: popolare, nessun miglioramento nel piazzamento",
+				"quadrant-rare-worse": "Scelto di rado, piazzamento peggiore",
+				"turn-by-turn-title": "Statistiche turno per turno",
+				"turn-by-turn-tooltip": "Tasso di scelta: quanto spesso viene scelto il dono quando è una delle 3 opzioni.<br/>Impatto: piazzamento finale medio di chi lo ha scelto in quel turno, meno quello di tutti i giocatori che hanno fatto una Scoperta Oscura nello stesso turno."
+			},
+			"dark-gift-timings": {
+				"all-heroes-fallback": "Non ci sono ancora abbastanza partite con {{hero}}. Vengono mostrati tutti gli eroi.",
+				"compare-heroes-tooltip": "Top 10% MMR: {{hero}} contro tutti gli eroi",
+				"delta-header": "Rispetto ai superstiti",
+				"delta-tooltip": "Piazzamento medio con questa tempistica, rispetto a tutti i giocatori del gruppo {{group}} ancora in partita al secondo utilizzo.",
+				"grid-cell-tooltip": "{{use}} al turno {{turn}}: {{games}} partite<br/>Hanno finito in media {{avg}}.<br/>Giocatori del gruppo ancora in gioco al turno {{turn}}: {{reference}}.",
+				"grid-column-header": "Turno",
+				"grid-subtitle": "25% con il punteggio MMR più alto. Confronta chi ha usato il dono in un certo turno con tutti i giocatori ancora in partita nello stesso turno.",
+				"grid-title": "Quando usare ciascuna Scoperta Oscura",
+				"histogram-never": "{{value}}% che non ha mai effettuato questo utilizzo",
+				"in-game-histogram-title": "Quando i giocatori effettuano il loro {{use}}",
+				"in-game-timings-source": "1° e 2° utilizzo, {{group}}",
+				"in-game-yours-so-far": "I tuoi turni finora: {{turns}}",
+				"no-data": "Non ci sono ancora statistiche sui Doni Oscuri per questo eroe con questi filtri.",
+				"recommended-subtitle": "Turni del 1° e 2° utilizzo, {{group}}.",
+				"recommended-title": "Tempistiche consigliate",
+				"takeaway-ahead-text": "Entro la fine del turno {{turn}}, il {{a}}% ne ha usato almeno uno, contro il {{b}}%.",
+				"takeaway-ahead-title": "Entro il turno {{turn}}, più giocatori hanno usato un Dono Oscuro",
+				"takeaway-behind-title": "Entro il turno {{turn}}, meno giocatori hanno usato un Dono Oscuro",
+				"takeaway-earlier-range-title": "Turni {{from}}–{{to}}: usano più spesso un Dono Oscuro",
+				"takeaway-earlier-title": "Turno {{turn}}: usano più spesso un Dono Oscuro",
+				"takeaway-later-range-title": "Turni {{from}}–{{to}}: usano meno spesso un Dono Oscuro",
+				"takeaway-later-title": "Turno {{turn}}: usano meno spesso un Dono Oscuro",
+				"takeaway-use-text-1": "Turno {{turn}}, con un solo utilizzo rimasto: lo usa il {{a}}%, contro il {{b}}%.",
+				"takeaway-use-text-2": "Turno {{turn}}, con 2 utilizzi rimasti: ne usa uno il {{a}}%, contro il {{b}}%.",
+				"takeaway-use-text-3": "Turno {{turn}}, con tutti e 3 gli utilizzi rimasti: ne usa uno il {{a}}%, contro il {{b}}%.",
+				"takeaways-title-heroes": "Cosa fanno diversamente i migliori giocatori",
+				"third-use": "Terzo utilizzo: turno mediano {{high}} nel miglior 10%, contro {{low}} nel 50% inferiore.",
+				"use-1": "1° uso",
+				"use-2": "2° uso",
+				"use-3": "3° uso",
+				"uses-left-title": "Utilizzi rimasti di Scoperta Oscura, turno per turno",
+				"uses-left-tooltip-from": "Con {{value}} rimanenti",
+				"uses-left-tooltip-groups": "Usi rimanenti alla fine del turno ({{a}} - {{b}})",
+				"uses-left-tooltip-used": "Usato in questo turno"
+			},
+			"perfect-games": {
+				"all-perfect": "Tutti perfetti",
+				"header-board": "Tavolo finale",
+				"header-composition": "Composizione",
+				"header-rating": "Valutazione",
+				"header-tribes": "Tipi di servitore nella lobby"
+			},
+			"tier-list": {
+				"header-your-position": "La tua media.",
+				"impact-needs-turn": "L'impatto dipende dal turno in cui viene giocata la carta: seleziona un turno nel filtro Turno per vederlo.",
+				"quests-empty-subtitle": "Le missioni non sono nella rotazione attuale di Campi di Battaglia, o nessun gioco corrisponde ancora a questi filtri.",
+				"quests-empty-title": "Nessuna statistica delle missioni"
 			}
 		},
 		"decktracker": {
 			"deck-details": {
-				"export-deck-picture-button": "Copia immagine",
+				"export-deck-picture-button": "Copia immagine del mazzo",
 				"export-deck-picture-copied": "Copiato negli appunti!",
 				"export-deck-picture-copied-tooltip": "Ora puoi incollarla sul tuo social preferito",
-				"export-deck-picture-failed": "Screenshot non riuscito",
+				"export-deck-picture-failed": "Impossibile creare l'immagine",
 				"export-deck-picture-still-working": "Ancora in corso...",
 				"export-deck-picture-tooltip": "Copia la lista del mazzo come immagine negli appunti",
-				"export-deck-picture-working": "Acquisizione screenshot ad alta risoluzione..."
+				"export-deck-picture-working": "Creazione immagine...",
+				"deck-list-title": "Lista del mazzo"
 			},
 			"decks": {
 				"group-name-edit-tooltip": "Modifica il nome del gruppo",
-				"group-name-label": "Nome del gruppo"
+				"group-name-label": "Nome del gruppo",
+				"deck-count-many": "{{value}} mazzi",
+				"deck-count-one": "1 mazzo"
 			},
 			"filters": {
 				"time-filter": {
@@ -137,12 +288,97 @@
 			},
 			"meta": {
 				"load-error": "Controlla la connessione e riprova.",
-				"load-error-title": "Impossibile caricare queste statistiche"
+				"load-error-title": "Impossibile caricare queste statistiche",
+				"deck": {
+					"added-cards-empty": "Questo mazzo non aggiunge carte alla lista principale",
+					"cards-count": "- {{value}}",
+					"removed-cards-empty": "Questo mazzo utilizza tutte le carte principali"
+				},
+				"details": {
+					"cards": {
+						"times-discovered-header": "Volte scoperta",
+						"times-discovered-header-tooltip": "Quante volte la carta è stata scoperta.",
+						"toss-hint": "Mantenute in più del 50% delle partite, anche se tenerle riduce il tasso di vittoria"
+					},
+					"overview": {
+						"best-matchups": "Migliori matchup",
+						"compared-with-archetype": "Confrontato con il suo archetipo",
+						"core-only": "Solo carte della lista di base",
+						"curve-tooltip": "{{count}} carte con costo {{cost}}",
+						"games": "{{value}} partite",
+						"keep": "Mantieni",
+						"keep-tooltip": "Punti percentuali di vittoria guadagnati quando tieni la carta nella mano iniziale, rispetto alla media del mazzo",
+						"mana-curve": "Curva di mana",
+						"most-played-list": "Lista più giocata",
+						"mulligan-advice": "Consiglio Mulligan",
+						"no-matchups": "Non ci sono ancora abbastanza partite contro ogni classe",
+						"no-mulligan": "Non ci sono ancora abbastanza dati Mulligan",
+						"no-variants": "Apri i mazzi dell'archetipo per vedere le liste di mazzo",
+						"share-header": "Condividi",
+						"toss": "Sostituisci",
+						"toss-tooltip": "Mantenuta nel {{keepRate}}% delle partite, anche se tenerla riduce il tasso di vittoria",
+						"variant-header": "Variante",
+						"variant-name": "Variante {{value}}",
+						"variants": "Varianti",
+						"variants-legend": "Partite, quota dell'archetipo, tasso di vittoria e le carte aggiunte (verde) o rimosse (rosso) rispetto alla lista principale.",
+						"variations-summary": "{{added}} carte aggiunte – {{removed}} carte della lista di base rimosse",
+						"vs-core-header": "Rispetto alla lista di base",
+						"worst-matchups": "Peggiori matchup"
+					}
+				},
+				"dust-unit": "polvere",
+				"free-deck": "Gratuita",
+				"games-label": "partite",
+				"low-sample-tooltip": "Meno di {{value}} partite: prendi questa percentuale di vittoria con cautela",
+				"overview-header": "Panoramica"
+			},
+			"deck-summary": {
+				"created-short": "Creato {{value}}",
+				"few-games-tooltip": "Meno di {{value}} partite, quindi i dati non sono completamente affidabili",
+				"games-many": "{{value}} partite",
+				"games-one": "1 partita"
+			},
+			"deckbuilder": {
+				"average-cost": "Costo medio",
+				"cards-to-go": "Mancano {{value}} carte",
+				"craft-cost-tooltip": "Non è nella tua collezione: polvere necessaria per creare una copia",
+				"deck-complete": "Mazzo completo",
+				"drafts-continue": "Iniziamo",
+				"drafts-delete": "Elimina questa bozza",
+				"drafts-title": "Le tue bozze",
+				"dust-to-craft": "Polvere per creare",
+				"format-label": "Formato",
+				"issue-too-many-cards": "{{value}} carte di troppo",
+				"issue-too-many-copies": "Troppe copie di {{value}}",
+				"owned-only": "Solo carte possedute",
+				"owned-only-tooltip": "Mostra solo le carte che possiedi",
+				"rename-tooltip": "Rinomina il mazzo"
+			},
+			"ladder-stats": {
+				"cell-tooltip": "{{games}} partite",
+				"matrix-title": "Tasso di vittoria per matchup",
+				"turn-order-all": "Con e senza Moneta"
+			},
+			"matchup-info": {
+				"opponent-header": "Avversario",
+				"title": "Confronti"
+			},
+			"stats": {
+				"games": "Partite",
+				"going-first": "Primo a giocare",
+				"on-the-coin": "Con la Moneta",
+				"time-played": "Tempo giocato"
 			}
 		},
 		"lottery": {
 			"hide-account-name": "Nascondi il nome dell'account",
-			"hide-account-name-tooltip": "Nascondi il nome dell'account nella finestra della lotteria"
+			"hide-account-name-tooltip": "Nascondi il nome dell'account nella finestra della lotteria",
+			"lottery": {
+				"stats": {
+					"aberrationsPlayed-label": "Aberrazioni giocate",
+					"aberrationsPlayed-tooltip": "Gioca Aberrazioni per ottenere {{pointsGained}} punti per ogni Aberrazione giocata"
+				}
+			}
 		},
 		"premium": {
 			"billing": {
@@ -183,6 +419,14 @@
 				"copy-web-link": "Copia link web",
 				"watch-replay-in-app-button": "Nell'app",
 				"played-on-mobile": "Giocata su mobile"
+			},
+			"class-icon-toggle": {
+				"class-icons": "Icone Classe",
+				"hero-portraits": "Ritratto Eroe"
+			},
+			"list": {
+				"day-summary-rating": "Variazione del rating su {{games}} partite in questo giorno",
+				"day-summary-record": "Vittorie e sconfitte su {{games}} partite in questo giorno"
 			}
 		},
 		"tray": {
@@ -190,7 +434,7 @@
 			"log-out": "Esci ({{username}})",
 			"main-window-requires-premium": "Finestra principale (richiede Premium)",
 			"open-log-folder": "Apri cartella dei log",
-			"premium-required-tooltip": "Firestone — Account Premium richiesto. Accedi dal menu.",
+			"premium-required-tooltip": "Firestone - Account Premium richiesto. Accedi dal menu.",
 			"settings-requires-premium": "Impostazioni (richiede Premium)"
 		},
 		"updates": {
@@ -205,7 +449,28 @@
 		"cards": {
 			"back-to-assemble": "Tutte le carte Assemble",
 			"back-to-discover": "Tutte le carte Scoperta",
-			"stats": "Statistiche"
+			"stats": "Statistiche",
+			"assemble-base-header": "Servitore base - tutti {{value}}",
+			"assemble-left-part": "Parte sinistra",
+			"assemble-right-part": "Parte destra",
+			"assemble-seen-tooltip": "Visto: quante volte il servitore è stato offerto tra le scelte base",
+			"assemble-show-all": "Mostra tutti i {{value}} servitori",
+			"assemble-show-less": "Mostra meno",
+			"class-filter-placeholder": "Classe",
+			"class-header": "Classe",
+			"discover-filters": {
+				"all-costs": "Tutti i costi",
+				"all-formats": "Tutti",
+				"all-rarities": "Tutte le rarità",
+				"cost": "{{value}} mana",
+				"rarity-common": "Comune",
+				"rarity-epic": "Epica",
+				"rarity-legendary": "Leggendaria",
+				"rarity-rare": "Rara",
+				"standard-only": "Solo Standard"
+			},
+			"no-card-matches": "Nessuna carta corrisponde a questi filtri",
+			"search-card-placeholder": "Cerca una carta…"
 		},
 		"feature-spotlights": {
 			"cardTooltipUseCanvasFallback": {
@@ -246,9 +511,9 @@
 				"base": "Base",
 				"before": "Prima",
 				"bottom-taken": "Presa la metà inferiore",
-				"choice-tag": "Scelta · {{kind}}",
+				"choice-tag": "Scelta - {{kind}}",
 				"decided": "Deciso in {{seconds}} s",
-				"deck-change": "Mazzo da {{before}} a {{after}} · {{cost}} mana",
+				"deck-change": "Mazzo da {{before}} a {{after}} - {{cost}} mana",
 				"drawn": "Pescata",
 				"end-of-game": "Fine della partita",
 				"forged": "Forgiata",
@@ -274,7 +539,7 @@
 				"other-option": "Altra opzione",
 				"picked": "Scelta",
 				"picked-option": "Opzione scelta",
-				"progress": "Passo {{position}} di {{count}} · {{elapsed}} / {{total}}",
+				"progress": "Passo {{position}} di {{count}} - {{elapsed}} / {{total}}",
 				"restart": "Ricomincia dal mulligan",
 				"result-label": "Risultato",
 				"result": {
@@ -292,7 +557,7 @@
 				},
 				"top-taken": "Presa la metà superiore",
 				"turn": "Turno {{turn}}",
-				"turn-source": "Turno {{turn}} · {{source}}",
+				"turn-source": "Turno {{turn}} - {{source}}",
 				"watch-key-moments": "Guarda i {{count}} momenti chiave",
 				"you-forged": "Hai forgiato una carta",
 				"you-offered": "Ti è stata offerta",
@@ -367,7 +632,7 @@
 				"lobby": "Lobby",
 				"minutes": "{{n}} min",
 				"mode": "Modalità",
-				"mode-solo": "Campi di Battaglia · Solo",
+				"mode-solo": "Campi di Battaglia - Solo",
 				"next": "Avanti:",
 				"offer-from": "{{title}} da {{source}}",
 				"other-players": "Gli altri giocatori",
@@ -487,7 +752,7 @@
 				"label": "Preparazione del tuo replay",
 				"parsing": "Analisi del replay",
 				"preparing": "Preparazione del replay",
-				"progress": "Preparazione del tuo replay · turno {{turn}} di {{total}}"
+				"progress": "Preparazione della ripetizione – turno {{turn}} di {{total}}"
 			},
 			"minion": {
 				"ability-available": "Disponibile",
@@ -506,7 +771,7 @@
 			},
 			"stage": {
 				"cast": "Cosa viene lanciato",
-				"deck-title": "{{name}} · Mazzo",
+				"deck-title": "{{name}} – Mazzo",
 				"enchantments": "Incantamenti",
 				"keyword": {
 					"colossal": "Colossale",
@@ -529,7 +794,7 @@
 				"hint": "Clicca una riga per saltare a quel punto",
 				"key-moments": "Momenti chiave",
 				"title": "Eventi",
-				"turn-title": "Turno {{turn}} · {{side}}"
+				"turn-title": "Turno {{turn}} - {{side}}"
 			},
 			"story": {
 				"a-card": "una carta",
@@ -602,6 +867,46 @@
 				"previous": "Scorri a destra per il passo precedente",
 				"title": "Scorri per avanzare nel replay"
 			}
+		},
+		"collection": {
+			"card-back": {
+				"not-owned": "Non posseduta",
+				"owned": "Posseduta"
+			},
+			"card-versions": {
+				"diamond": "Diamante",
+				"golden": "Dorata",
+				"normal": "Normale",
+				"owned": "{{value}} possedute",
+				"signature": "Autografata",
+				"title": "Versioni"
+			},
+			"sets": {
+				"golden": "Dorate",
+				"owned": "Possedute"
+			}
+		},
+		"global": {
+			"controls": {
+				"multiselect-remove": "Rimuovi"
+			},
+			"redesign": {
+				"locked-tooltip": "Funzione Premium: sottoscrivi un abbonamento per sbloccarla",
+				"low-sample": "Poche partite",
+				"low-sample-tooltip": "Ci sono poche partite per questa statistica, quindi prendi le informazioni con cautela",
+				"other": "Altro",
+				"placement-bar-tooltip": "Piazzamento {{place}}: {{value}}% delle partite"
+			}
+		},
+		"tavern-brawl": {
+			"average-mark-tooltip": "Il riferimento indica il tasso di vittoria medio degli utenti di Firestone in quella rissa ({{value}}%).",
+			"average-winrate": "Tasso di vittoria medio",
+			"buildable": "Puoi costruire un mazzo top dalla tua collezione",
+			"copy-deck": "Copia mazzo",
+			"few-games": "Poche partite",
+			"games": "Partite",
+			"started": "Iniziato",
+			"top-decks": "Mazzi top"
 		}
 	},
 	"archetype": {
@@ -837,11 +1142,28 @@
 		"void-cthun-dh": "DH C'Thun Vuoto",
 		"yogg-paladin": "Paladino Yogg",
 		"yshaarj-warrior": "Guerriero Y'Shaarj",
-		"zee-cthun-shaman": "Sciamano Zee C'Thun"
+		"zee-cthun-shaman": "Sciamano Zee C'Thun",
+		"ayaya-harold-rogue": "Ladro Ayaya Harold",
+		"bbb-vyranoth-dk": "Cavaliere della Morte Sangue Vyranoth",
+		"bfu-vyranoth-dk": "Cavaliere della Morte BFU Vyranoth",
+		"bu-nzoth-dk": "Cavaliere della Morte BU N’Zoth",
+		"deathrattle-druid": "Druido Rantolo di Morte",
+		"ff-stego-herenn-dk": "Cavaliere della Morte FF Stego Herenn",
+		"harold-blood-dk": "Cavaliere della Morte Sangue Harold",
+		"loh-cky-druid": "Druido Loh CKY",
+		"nzoth-dh": "Cacciatore di Demoni N’Zoth",
+		"nzoth-paladin": "Paladino N’Zoth",
+		"unholy-nzoth-dk": "Cavaliere della Morte Empio N’Zoth",
+		"uuu-nzoth-handbuff-dk": "Cavaliere della Morte Empio N’Zoth (potenziamento della mano)",
+		"yogg-priest": "Sacerdote Yogg",
+		"yogg-warlock": "Stregone Yogg",
+		"yogg-warrior": "Guerriero Yogg"
 	},
 	"battlegrounds": {
 		"battle": {
-			"odds-banner-label": "Probabilità di battaglia"
+			"odds-banner-label": "Probabilità di battaglia",
+			"waiting-for-boards": "Simulazione del prossimo combattimento…",
+			"waiting-for-next-board": "Le probabilità del combattimento appaiono una volta conosciato il campo dell'avversario successivo"
 		},
 		"in-game": {
 			"dark-gifts": {
@@ -911,12 +1233,39 @@
 				"turns-open": "{{min}}–{{max}}",
 				"turns-plus": "{{min}}+",
 				"uses-left": "{{value}} usi rimasti",
-				"wiki-link": "Wiki di Hearthstone — Dono Oscuro",
-				"wiki-source": "Fonte:"
+				"wiki-link": "Wiki di Hearthstone – Dono Oscuro",
+				"wiki-source": "Fonte:",
+				"expired-folded": "{{value}} doni non sono più disponibili",
+				"group-last-chance": "Ultima possibilità",
+				"group-later": "Arriva più tardi",
+				"group-open": "Disponibile ora",
+				"timings": "Tempistiche"
 			},
 			"minions-list": {
 				"hide-all-mechanics-tooltip": "Comprime la scheda Potere per mostrare solo le parole chiave principali",
-				"show-all-mechanics-tooltip": "Espande la scheda Potere per mostrare tutte le parole chiave supportate"
+				"show-all-mechanics-tooltip": "Espande la scheda Potere per mostrare tutte le parole chiave supportate",
+				"card-count": "{{value}} carte",
+				"compositions": {
+					"timewarped-header": "Carte Timewarped",
+					"timewarped-header-tooltip": "Carte Timewarped rare che rafforzano molto la formazione, se riesci a ottenerle"
+				}
+			},
+			"opponents": {
+				"last-fight-tooltip": "Turno {{turn}} contro {{hero}}: {{damage}} danni",
+				"last-fights-title": "Ultimi combattimenti",
+				"last-opponent-tag": "Ultimo avversario",
+				"leaderboard-list-title": "Lobby",
+				"mmr-unit": "MMR",
+				"mmr-unknown-tooltip": "MMR sconosciuto: questo giocatore non è stato trovato sulla classifica pubblica",
+				"turn-short": "L{{value}}",
+				"win-streak": "{{value}}-serie di vittorie"
+			},
+			"trinkets": {
+				"avg-place": "Posizione",
+				"bracket-all": "Tutti i giocatori",
+				"bracket-top-25": "Top 25% dei giocatori",
+				"picked": "Scelto",
+				"stats-for": "Statistiche per {{value}}. Passa il mouse su un numero per vedere {{other}}."
 			}
 		},
 		"sim": {
@@ -941,7 +1290,33 @@
 			"undead-army-health": "Salute Armata Non Morta",
 			"undead-army-health-tooltip": "La salute aggiuntiva che ottengono i tuoi Non Morti",
 			"cards-discarded-this-game": "Carte scartate in questa partita",
-			"cards-discarded-this-game-tooltip": "Quante carte hai scartato in questa partita"
+			"cards-discarded-this-game-tooltip": "Quante carte hai scartato in questa partita",
+			"add-and-pick-next": "Aggiungi e scegli il prossimo",
+			"add-button": "Aggiungi",
+			"add-enchantment-placeholder": "Aggiungi un potenziamento…",
+			"add-minion-title": "Aggiungi un servitore",
+			"enchantment-search-placeholder": "Cerca un potenziamento…",
+			"enchantments-all": "Tutti",
+			"enchantments-none": "Nessun potenziamento",
+			"enchantments-set": "Set:",
+			"enchantments-title": "Incantamenti",
+			"keywords-title": "Parole chiave",
+			"minion-duplicate": "Duplica",
+			"minion-edit": "Modifica",
+			"minion-move": "Sposta sul campo del compagno di squadra",
+			"minion-remove": "Rimuovi",
+			"mode-duos": "Duo",
+			"mode-solo": "Solo",
+			"out-of-date": "Non aggiornato",
+			"select-a-hero": "Seleziona un eroe",
+			"select-a-hero-power": "Seleziona il potere di un eroe",
+			"select-a-quest-reward": "Seleziona una ricompensa missione",
+			"select-a-trinket": "Seleziona un amuleto",
+			"shared-health": "Salute totale condivisa",
+			"stored-value-1": "Valore 1",
+			"stored-value-2": "Valore 2",
+			"stored-values-title": "Valori memorizzati",
+			"swap-teammate": "Scambia"
 		},
 		"hero-selection": {
 			"recap": {
@@ -970,7 +1345,26 @@
 			"avg-position-details-tooltip-estimated-position": "Posizione stimata",
 			"avg-position-details-tooltip-hero-average": "Media dell'eroe",
 			"avg-position-details-tooltip-lobby-tribes": "Tribù in questa lobby",
-			"pick-rate-label": "Tasso di scelta:"
+			"pick-rate-label": "Tasso di scelta:",
+			"best-timings-title": "Migliori tempistiche",
+			"card-avg-place": "Posizione",
+			"card-pick-rate": "Tasso di scelta",
+			"card-your-games": "Le tue partite",
+			"placements-title": "Piazzamenti",
+			"you-value": "Tu: {{value}}"
+		},
+		"banned-tribes": {
+			"title-available": "Tipi di servitore nella lobby",
+			"title-banned": "Tribù bandite"
+		},
+		"board": {
+			"final-board": "Il tuo tavolo finale",
+			"seen-one-turn-ago": "Campo come visto 1 turno fa"
+		},
+		"post-match-stats": {
+			"damage-dealt": "inflitti",
+			"damage-legend": "Danno in questa partita:",
+			"damage-taken": "subito"
 		}
 	},
 	"bgs-comp": {
@@ -1042,12 +1436,18 @@
 		"murloc_end_of_turn": "Murloc di fine turno",
 		"quilboar_gem_spam": "Verrospino raffica di gemme",
 		"undead_apm": "Non Morti APM",
-		"undead_eternal_knight": "Non Morti Cavaliere Eterno"
+		"undead_eternal_knight": "Non Morti Cavaliere Eterno",
+		"aberration_ooze": "Aberrazioni con melme",
+		"beast_goldrinn's_blessing": "Bestie con la Benedizione di Goldrinn",
+		"demon_shop_buff": "Demoni che potenziano la Locanda",
+		"dragon_end_of_turn": "Draghi con effetti di fine turno",
+		"elemental_bonus_keyword": "Elementali con parole chiave bonus",
+		"elemental_deathrattle": "Elementali con Rantolo di Morte",
+		"mech_divine_shield": "Robot con Scudo Divino",
+		"murloc_spell": "Murloc con Magie",
+		"quilboar_bonus_keyword": "Verrospini con parole chiave bonus"
 	},
 	"counters": {
-		"ancestral-automaton": {
-			"player": "Hai evocato {{value}} Automi Ancestrali in questa partita"
-		},
 		"animal-companion-aura": {
 			"opponent": "Le carte Compagno Animale evocano Bestie che costano ({{value}})",
 			"player": "Le carte Compagno Animale evocano Bestie che costano ({{value}})"
@@ -1265,7 +1665,17 @@
 					"both": "Entrambe",
 					"community": "Comunità",
 					"personal": "Tue"
-				}
+				},
+				"chip-format": "Formato",
+				"chip-opponent": "Avversario",
+				"chip-period": "Periodo",
+				"chip-rank": "Rango",
+				"chip-turn": "Turno",
+				"loading": "Caricamento dati mulligan…"
+			},
+			"lobby": {
+				"tab-cards": "Carte",
+				"tab-mulligan": "Deck mulligan overview"
 			}
 		},
 		"prepared-tooltip": "Questa carta è stata Preparata per {{value}} mana",
@@ -1274,7 +1684,8 @@
 			"on-board-secret": "Questo segreto è in gioco"
 		},
 		"zones": {
-			"void": "Il Vuoto"
+			"void": "Il Vuoto",
+			"legendary-bucket": "Pacchetto – {{cardName}}"
 		},
 		"created-by-label": "Creato da",
 		"drawn-by-label": "Pescata da",
@@ -1287,7 +1698,11 @@
 		"card-tooltip-assemble-pick-rate": "Tasso di scelta",
 		"card-tooltip-assemble-sort-by": "Ordina per",
 		"gift-reborn-from": "Rinascita da <br/> {{value}}",
-		"assembled-card": "Assemblata: {{value}}"
+		"assembled-card": "Assemblata: {{value}}",
+		"gift-created-by-unknown": "Creata da un’altra carta",
+		"unknown-card-drawn": "Pescata al turno {{value}}",
+		"unknown-card-kept": "Mantenuta al mulligan",
+		"unknown-cards-count": "{{value}} carte sconosciute"
 	},
 	"ftue": {
 		"experience": {
@@ -1334,28 +1749,37 @@
 			},
 			"title": "Cosa fa Firestone"
 		},
-		"setup-intro": "Questa breve configurazione ti permette di adattare l'app alle tue preferenze prima di iniziare.",
+		"setup-intro": "Completa questa breve configurazione per personalizzare l’app prima di iniziare.",
 		"subtitle-2": "Ha due componenti principali: overlay in partita con informazioni in tempo reale per aiutarti a prendere le decisioni migliori, e un'app desktop con le statistiche di tutte le tue partite, la tua collezione di carte e altro."
 	},
 	"global": {
 		"mechanics": {
 			"interactable_object": "Attiva",
-			"cards_discarded_this_game": "Scarto"
+			"cards_discarded_this_game": "Scarto",
+			"bacon_elemental_invocation": "Invocazione Elementale",
+			"bacon_mission": "Incarico",
+			"bacon_old_god": "Divinità",
+			"keyword_resilient": "Resilienza"
 		},
 		"set": {
 			"azeroths_most_wanted": "I Più Ricercati di Azeroth",
 			"restoration_of_azeroth": "Restaurazione di Azeroth"
+		},
+		"hs-terms": {
+			"resilient": "Resilienza"
 		}
 	},
 	"settings": {
 		"battlegrounds": {
 			"general": {
 				"show-timewarped-stats-label": "Mostra le statistiche Timewarped",
-				"show-timewarped-stats-tooltip": "Mostra il piazzamento medio delle carte Timewarped che ti vengono offerte."
+				"show-timewarped-stats-tooltip": "Mostra il piazzamento medio delle carte Timewarped che ti vengono offerte.",
+				"trinket-stats-bracket-label": "Gruppo per le statistiche degli amuleti",
+				"trinket-stats-bracket-tooltip": "Scegli da quale gruppo di giocatori provengono le statistiche del negozio di amuleti. Passa il puntatore su un valore in partita per vedere le statistiche dell’altro gruppo."
 			},
 			"overlay": {
 				"always-show-tavern-tier-label": "Mostra sempre il livello taverna",
-				"always-show-tavern-tier-tooltip": "Mostra il livello taverna attuale di ogni giocatore accanto al ritratto nella classifica di Campi di Battaglia.",
+				"always-show-tavern-tier-tooltip": "Informazioni della classifica in un elenco separato",
 				"counter-fodder-refresh-label": "Rinnovi Carne da Cannone",
 				"counter-fodder-refresh-tooltip": "Mostra quanti rinnovi Carne da Cannone ti restano",
 				"counter-mrrglton-played-label": "Mrrglton giocati",
@@ -1379,8 +1803,12 @@
 				"quest-stats-frame-size-label": "Dimensione del widget missioni",
 				"quest-stats-size-label": "Dimensione delle statistiche missioni",
 				"tavern-stats-label": "Statistiche taverna al passaggio",
-				"tavern-stats-tooltip": "Quando passi sul pulsante di miglioramento della taverna, mostra le curve consigliate per il tuo eroe e quando i giocatori raggiungono di solito il livello successivo."
-			}
+				"tavern-stats-tooltip": "Quando passi sul pulsante di miglioramento della taverna, mostra le curve consigliate per il tuo eroe e quando i giocatori raggiungono di solito il livello successivo.",
+				"leaderboard-as-list-label": "Mostra il livello attuale della Locanda di ogni giocatore accanto al ritratto nella classifica dei Campi di Battaglia, e il livello e il tipo di servitore principale nell’elenco della lobby.",
+				"leaderboard-as-list-tooltip": "Mostra nomi, MMR e livelli della Locanda in un elenco separato che puoi spostare sullo schermo, anziché sotto il ritratto di ciascun eroe.",
+				"leaderboard-list-size-label": "Dimensione della lista della classifica"
+			},
+			"use-new-tribe-icons-label": "Usa le nuove icone dei tipi di servitore"
 		},
 		"decktracker": {
 			"global": {
@@ -1416,8 +1844,7 @@
 			},
 			"opponent-deck": {
 				"counters": {
-					"ancestral-automaton-label": "Automa Ancestrale",
-					"ancestral-automaton-tooltip": "Mostra quante volte il tuo avversario ha evocato un Automa Ancestrale",
+					"ancestral-automaton-label": "{{cardName}}",
 					"bashana-label": "Bashana",
 					"bashana-tooltip": "Mostra quanto mana resta da lanciare dagli Alberi Animati di Bashana",
 					"flesh-giant-tooltip": "Mostra quante volte la Salute dell'eroe del tuo avversario è cambiata durante i suoi turni quando gioca come {{classes}}",
@@ -1434,7 +1861,12 @@
 					"nzoth-dreams-end-tooltip": "Se attivo, mostra quanti servitori con Rantolo di Morte ha evocato il tuo avversario e il costo attuale di N'Zoth, Fine del Sogno, dopo che ne ha evocato almeno uno"
 				},
 				"extra-info-label": "Indicatore di informazioni extra",
-				"extra-info-tooltip": "Mostra un indicatore sulle carte nella mano dell'avversario quando sono note informazioni aggiuntive, come una riduzione del costo"
+				"extra-info-tooltip": "Mostra un indicatore sulle carte nella mano dell'avversario quando sono note informazioni aggiuntive, come una riduzione del costo",
+				"legendary-buckets-collapsed": "Chiuso",
+				"legendary-buckets-expanded": "Aperto",
+				"legendary-buckets-label": "Pacchetti di carte leggendarie dell’Arena",
+				"legendary-buckets-off": "Disattivato",
+				"legendary-buckets-tooltip": "In Arena e in Arena Sotterranea, mostra il pacchetto di carte leggendarie stimato nel mazzo avversario. Quando è chiuso, il titolo resta visibile per poterlo riaprire durante la partita."
 			},
 			"your-deck": {
 				"counters": {
@@ -1511,7 +1943,6 @@
 					"nzoth-dreams-end-tooltip": "Quando hai N'Zoth, Fine del Sogno in mano o nel mazzo, mostra quanti servitori con Ultimo respiro hai evocato e il suo costo attuale",
 					"yshaarj-titan-bane-label": "Y'Shaarj, Flagello dei Titani",
 					"yshaarj-titan-bane-tooltip": "Quando hai Y'Shaarj, Flagello dei Titani in mano o nel mazzo, mostra quanto mana ti manca da spendere in servitori",
-					"ancestral-automaton-tooltip": "Mostra quante volte hai evocato un Automatron Ancestrale",
 					"crash-of-thunder-label": "Rombo di Tuono",
 					"crash-of-thunder-tooltip": "Quando hai Rombo di Tuono in mano o nel mazzo, mostra quanti incantesimi di Natura hai lanciato in questo turno",
 					"cthun-cost-label": "Costo di C'Thun",
@@ -1530,10 +1961,10 @@
 		},
 		"general": {
 			"account": {
-				"intro": "Collega un account Battle.net al tuo accesso Overwolf Firestone esistente così puoi entrare con Battle.net e conservare la stessa cronologia di gioco.",
-				"intro-battlenet": "Hai effettuato l'accesso con Battle.net. Collega un account Overwolf esistente per portare quella cronologia delle partite in questo accesso.",
-				"intro-battlenet-linked": "Questo accesso Battle.net è collegato al tuo account Overwolf Firestone. Scollegalo per usare ogni accesso separatamente.",
-				"intro-battlenet-linked-overwolf": "Questo accesso Battle.net è collegato a un account Overwolf così puoi vedere quella cronologia delle partite. Scollega Overwolf per usare ogni accesso separatamente.",
+				"intro": "Collega un account Battle.net al tuo account Firestone Overwolf esistente in modo da poter accedere con Battle.net e mantenere la stessa cronologia di gioco.",
+				"intro-battlenet": "Hai effettuato l'accesso con Battle.net. Collega un account Overwolf esistente per portare quella cronologia delle partite in questo account.",
+				"intro-battlenet-linked": "Questo account Battle.net è collegato al tuo account Overwolf Firestone. Scollega per usare ogni accesso separatamente.",
+				"intro-battlenet-linked-overwolf": "Questo account Battle.net è collegato a un account Overwolf. Scollega Overwolf per usare ogni account separatamente.",
 				"intro-signed-out": "Accedi per sincronizzare la cronologia delle partite. Potrai collegare altri metodi di accesso in seguito.",
 				"link-battlenet-button": "Collega",
 				"link-battlenet-label": "Battle.net",
@@ -1549,10 +1980,10 @@
 				"not-signed-in": "Non hai effettuato l'accesso.",
 				"perks-history-detail": "Le partite non legate a un account vengono eliminate dopo circa un anno.",
 				"perks-history-title": "Cronologia delle partite per sempre",
-				"perks-intro": "L'accesso è gratuito. Serve solo a far funzionare meglio Firestone per te.",
+				"perks-intro": "Con un account gratuito, ottieni:",
 				"perks-lottery-detail": "Possibilità di vincere un abbonamento Premium di 2 mesi alla fine di ogni due settimane.",
 				"perks-lottery-title": "Partecipa all'estrazione della lotteria",
-				"perks-replays-detail": "Senza account, i file dei replay vengono rimossi dopo 60 giorni, e dopo un anno se hai effettuato l'accesso (restano per sempre per gli utenti premium).",
+				"perks-replays-detail": "Senza un account, le ripetizioni vengono eliminate dopo 60 giorni. Quando accedi, vengono conservate un anno. Per gli utenti Premium restano disponibili a tempo indefinito.",
 				"perks-replays-title": "Tieni i replay più a lungo",
 				"perks-sync-detail": "Recupera tutta la cronologia delle partite e le statistiche quando reinstalli o cambi computer.",
 				"perks-sync-title": "Conserva i tuoi dati",
@@ -1593,7 +2024,8 @@
 				"unlink-generic-label": "Account",
 				"unlink-provider-button": "Scollega",
 				"unlink-provider-confirmation": "Sei sicuro?",
-				"unlink-provider-tooltip": "Rimuovi {{provider}} come modo per accedere a questo account Firestone."
+				"unlink-provider-tooltip": "Rimuovi {{provider}} come modo per accedere a questo account Firestone.",
+				"link-provider-failed": "Impossibile avviare il collegamento. Riprova più tardi."
 			},
 			"addons": {
 				"empty": "Nessun componente aggiuntivo trovato. Apri la cartella e inserisci un pacchetto di componente aggiuntivo.",
@@ -1625,7 +2057,41 @@
 						"common-2": "Colore di evidenziazione",
 						"secondary-text": "Colore del testo secondario",
 						"text": "Colore del testo",
-						"title": "Colore del titolo"
+						"title": "Colore del titolo",
+						"class-deathknight": "Cavaliere della Morte",
+						"class-demonhunter": "Cacciatore di Demoni",
+						"class-druid": "Druido",
+						"class-hunter": "Cacciatore",
+						"class-mage": "Mago",
+						"class-neutral": "Generiche",
+						"class-paladin": "Paladino",
+						"class-priest": "Sacerdote",
+						"class-rogue": "Ladro",
+						"class-shaman": "Sciamano",
+						"class-warlock": "Stregone",
+						"class-warrior": "Guerriero",
+						"loss": "Perdita",
+						"rarity-common": "Rarità Comune",
+						"rarity-epic": "Rarità Epica",
+						"rarity-free": "Rarità Gratuita",
+						"rarity-legendary": "Rarità Leggendaria",
+						"rarity-rare": "Rarità Rara",
+						"result-loss": "Sconfitta nella cronologia delle partite",
+						"result-win": "Vittoria nella cronologia delle partite",
+						"scale-high": "Scala delle statistiche (migliore)",
+						"scale-low": "Scala delle statistiche (peggiore)",
+						"stat-attack": "Attacco",
+						"stat-cost": "Costo",
+						"stat-health": "Salute",
+						"tie": "Pareggio",
+						"tier-a": "Rango A",
+						"tier-b": "Rango B",
+						"tier-c": "Rango C",
+						"tier-d": "Rango D",
+						"tier-e": "Rango E",
+						"tier-s": "Rango S",
+						"win": "Vittoria",
+						"window-background": "Sfondo finestra"
 					},
 					"custom": "Personalizzato",
 					"customize-button": "Crea un tema personalizzato",
@@ -1639,7 +2105,8 @@
 					"firestone-dark": "Firestone Scuro",
 					"group": {
 						"battlegrounds": "Colori Campi di Battaglia",
-						"general": "Colori"
+						"general": "Colori",
+						"results": "Colori dei risultati"
 					},
 					"import-button": "Importa da file",
 					"import-error": "Questo non sembra un tema overlay Firestone valido.",
@@ -1649,7 +2116,15 @@
 					"save-button": "Salva come nuovo tema",
 					"saved-themes": "I tuoi temi salvati",
 					"selector-label": "Tema",
-					"title": "Tema overlay"
+					"title": "Tema",
+					"app-selector-label": "Tema dell'app",
+					"battlegrounds-selector-label": "Overlay dei Campi di Battaglia",
+					"brown": "Marrone",
+					"constructed-selector-label": "Overlay di Hearthstone, Arena e Mercenari",
+					"follow-app": "Stesso tema dell'app",
+					"magenta": "Magenta",
+					"plum": "Prugna",
+					"results-hint": "Colori usati per vittorie, pareggi, sconfitte e per indicare i valori delle statistiche dal peggiore al migliore."
 				}
 			},
 			"launch": {
@@ -1672,13 +2147,19 @@
 				"disable-overlay-shared-texture-label": "Disattiva overlay in gioco veloce",
 				"disable-overlay-shared-texture-tooltip": "Di default, l'overlay in gioco viene inviato al gioco direttamente dalla scheda grafica, usando molta meno CPU. Attiva questa opzione se l'overlay non compare, si vede male o blocca i clic nel gioco. Ha effetto al prossimo avvio di Hearthstone.",
 				"show-main-window-on-launch-label": "Apri la finestra principale all'avvio",
-				"show-main-window-on-launch-tooltip": "Se disattivato, Firestone si avvia nel vassoio di sistema. Apri la finestra principale dall'icona nel vassoio."
+				"show-main-window-on-launch-tooltip": "Se disattivato, Firestone si avvia nel vassoio di sistema. Apri la finestra principale dall'icona nel vassoio.",
+				"startup-launch-action-label": "Al lancio di Firestone",
+				"startup-launch-action-options": {
+					"battle-net": "Apri Battle.net",
+					"hearthstone": "Avvia Hearthstone",
+					"off": "Disattivato"
+				},
+				"startup-launch-action-tooltip": "Scegli cosa apre Firestone quando lo avvii manualmente."
 			},
 			"menu": {
 				"account": "Account",
 				"addons": "Componenti aggiuntivi",
-				"hotkeys": "Scorciatoie",
-				"privacy": "Privacy"
+				"hotkeys": "Scorciatoie"
 			},
 			"mods": {
 				"auto-update-all": "Tutti",
@@ -1765,10 +2246,12 @@
 				"list-size-label": "Dimensione dell'elenco missioni"
 			},
 			"data": {
-				"refresh-signed-out": "Devi accedere per scaricare di nuovo tutta la cronologia delle partite dal server."
+				"refresh-signed-out": "Devi accedere per scaricare di nuovo tutta la cronologia delle partite dal server.",
+				"keep-local-games-label": "Tieni le partite locali",
+				"keep-local-games-tooltip": "Durante l’aggiornamento, conserva le partite già nell’app ma non più presenti sul server, ad esempio perché sono state eliminate automaticamente. Disattiva l’opzione per mantenere solo le partite del server ed eliminare quelle locali."
 			},
 			"privacy": {
-				"intro": "Scegli come Firestone e i suoi partner pubblicitari usano i dati su questo dispositivo. Puoi cambiarlo in qualsiasi momento.",
+				"intro": "Gestisci come Firestone e i suoi partner pubblicitari utilizzano i dati su questo dispositivo.",
 				"manage-button": "Gestisci",
 				"manage-label": "Privacy degli annunci",
 				"manage-tooltip": "Apre le impostazioni sulla privacy degli annunci. Le opzioni dipendono dalla tua zona.",
@@ -1833,7 +2316,7 @@
 				"fallback-link": "clicca qui per aprire Firestone",
 				"fallback-prefix": "Se non succede nulla, ",
 				"fallback-suffix": ".",
-				"hint": "Il browser potrebbe chiedere di aprire l'app Firestone — scegli Consenti o Apri.",
+				"hint": "Il tuo browser potrebbe chiedere di aprire l'app Firestone - scegli Consenti o Apri.",
 				"link-returning": "Ti stiamo riportando all'app Firestone. Ora puoi accedere con Battle.net.",
 				"link-returning-overwolf": "Ti stiamo riportando all'app Firestone. La cronologia delle partite Overwolf è ora disponibile su questo accesso Battle.net.",
 				"link-success": "Battle.net collegato!",
@@ -1920,7 +2403,13 @@
 			"link-subtitle-wechat": "Collega WeChat al tuo account Firestone",
 			"linking-google": "Reindirizzamento a Google…",
 			"linking-wechat": "Reindirizzamento a WeChat…",
-			"privacy-suffix": "."
+			"privacy-suffix": ".",
+			"pitch": {
+				"premium": "Abbonati a Premium per usare Firestone senza limiti",
+				"replays": "Mantieni le tue ripetizioni online più a lungo",
+				"sync": "Traccia le tue statistiche e sincronizza le impostazioni tra dispositivi e reinstallazioni",
+				"title": "Accedi a Firestone"
+			}
 		},
 		"docs": {
 			"back-label": "Tutte le guide",
@@ -1931,7 +2420,8 @@
 				"twitch-battlegrounds-window": "Impostazione per catturare la finestra Campi di Battaglia in streaming",
 				"twitch-connected": "Impostazioni Twitch di Firestone dopo aver collegato un account",
 				"twitch-main-window": "Impostazione per catturare la finestra principale di Firestone in streaming",
-				"twitch-settings": "Impostazioni Twitch di Firestone da disconnesso"
+				"twitch-settings": "Impostazioni Twitch di Firestone da disconnesso",
+				"premium-code-checkout": "Pagina di pagamento di Tebex con il campo «Coupon/Gift Card»"
 			},
 			"nav-label": "Guide",
 			"page-subtitle": "Guide per configurare Firestone, lo streaming, i mod e le API pubbliche.",
@@ -1974,7 +2464,7 @@
 					"title": "Risorse per sviluppatori"
 				},
 				"lottery": {
-					"blurb": "Guadagna punti mentre giochi per avere la possibilità di vincere Premium.",
+					"blurb": "Guadagna punti mentre giochi per avere la possibilità di vincere un abbonamento Premium.",
 					"intro": "<p>La Lotteria Firestone ti dà la possibilità di vincere un abbonamento di 2 mesi a Firestone Premium.</p><p>Puoi partecipare alla Lotteria Firestone tenendo la finestra della Lotteria aperta e visibile mentre giochi (funziona anche se stai monitorando gli obiettivi).</p><p>Ogni stagione (attualmente due settimane) puoi guadagnare punti compiendo certe azioni in partita, visibili nella finestra della Lotteria. Ogni azione ti dà punti, che si accumulano per tutta la stagione dopo ogni partita. A fine stagione, due vincitori vengono estratti a caso tra tutti i partecipanti, con pesi in base ai punti accumulati. Più punti hai, più alte sono le probabilità di vincere.</p>",
 					"subtitle": "Vinci un abbonamento di 2 mesi a Firestone Premium.",
 					"title": "Lotteria Firestone"
@@ -2016,7 +2506,7 @@
 					"title": "Mod"
 				},
 				"setup": {
-					"blurb": "Regola le impostazioni di Firestone così overlay e widget corrispondono al tuo modo di giocare.",
+					"blurb": "Regola le impostazioni di Firestone in modo che tutto sia configurato esattamente come vuoi tu.",
 					"intro": "<p>Le impostazioni sono (penso) piuttosto facili da navigare: le funzioni sono raggruppate per menu e puoi usare la casella di ricerca in alto per trovare quello che ti serve.</p>",
 					"sections": {
 						"general": {
@@ -2032,7 +2522,7 @@
 					"title": "Configurare Firestone"
 				},
 				"twitch": {
-					"blurb": "Collega Firestone a Twitch e cattura gli overlay in streaming.",
+					"blurb": "Collega Firestone a Twitch per offrire ai tuoi spettatori funzioni simili a quelle dell’app in gioco.",
 					"sections": {
 						"capturing-main-and-battlegrounds": {
 							"intro": "<p><em>Se ti interessa solo lo streaming del gameplay, puoi probabilmente ignorare questa sezione.</em></p><p>Firestone ha due finestre principali che ti permettono di mostrare le statistiche agli spettatori: una specifica per Campi di Battaglia con le statistiche della partita attuale, e una con tutte le statistiche delle partite passate. Di default, la finestra principale di Firestone e quella di Campi di Battaglia non sono overlay. Questo significa che puoi spostarle fuori dall'area di gioco, ma d'altra parte non vengono catturate in streaming.</p><p>Per catturarle hai due opzioni:</p><ul><li>spostarle su un secondo schermo e catturare l'intero schermo</li><li>attivare le due opzioni \"overlay\" mostrate sotto. Questo legherà le finestre allo schermo di gioco (quindi non potrai più trascinarle fuori) e permetterà a OBS di catturarle automaticamente (cambiare queste opzioni potrebbe far chiudere e riaprire Firestone una volta):</li></ul>",
@@ -2059,13 +2549,20 @@
 					},
 					"subtitle": "Mostra la lista del mazzo e gli overlay delle carte agli spettatori su Twitch.",
 					"title": "Configurare l'estensione Twitch"
+				},
+				"premium-code": {
+					"blurb": "Riscatta un codice Premium con il piano mensile di Tebex.",
+					"intro": "<p>Per riscattare un codice Premium di Firestone:</p><ul><li>Apri la pagina Premium:<ul><li>Nell’app, fai clic su «Premium» (il cuore dorato) in basso a sinistra nella finestra principale o sul pulsante in alto per passare a Premium.</li><li>Sul sito, fai clic su «Premium» in alto.</li></ul></li><li>Seleziona il piano Premium di un mese su Tebex.</li><li>Nella pagina di Tebex, inserisci il codice ricevuto nel campo «Coupon/Gift Card».</li></ul>",
+					"multiple-uses": "<p>Alcuni codici hanno più utilizzi - questo significa che puoi riutilizzarli per più mesi consecutivi.</p>",
+					"subtitle": "Per riscattare un codice premium Firestone, apri Premium, scegli il piano di un mese su Tebex e inserisci il codice in Coupon/Gift Card.",
+					"title": "Come riscattare un Codice Premium"
 				}
 			},
 			"permalink-aria": "Link a questa sezione",
 			"toc-title": "In questa pagina"
 		},
 		"downloads": {
-			"document-title": "Scarica Firestone — www.firestoneapp.com",
+			"document-title": "Scarica Firestone - www.firestoneapp.com",
 			"editions-label": "Edizioni disponibili",
 			"features": {
 				"battlegrounds": {
@@ -2076,39 +2573,39 @@
 				},
 				"collection": {
 					"alt": "Panoramica della collezione con i progressi di completamento di ogni set di Hearthstone",
-					"blurb": "Sfoglia l'intera collezione, vedi a colpo d'occhio il completamento dei set e monitora pacchetti, pity timer e copie extra.",
+					"blurb": "Sfoglia la tua collezione, verifica il completamento di ogni set e tieni traccia delle buste e delle ricompense garantite.",
 					"caption": "Panoramica della collezione per set",
 					"title": "Monitoraggio della collezione"
 				},
 				"deck-tracker": {
 					"alt": "Campo di Hearthstone con gli overlay del monitoraggio del mazzo Firestone su entrambi i lati",
-					"blurb": "Vedi cosa resta nel mazzo, in mano, in campo e nel cimitero — più le carte dell'avversario, l'aiutante dei segreti e i contatori — mentre giochi.",
+					"blurb": "Durante la partita, controlla cosa rimane nel mazzo, nella mano, sul campo e nel cimitero. Puoi anche vedere le carte avversarie, i suggerimenti sui Segreti e i contatori.",
 					"caption": "Monitoraggio del mazzo e overlay in partita",
 					"title": "Monitoraggio del mazzo"
 				},
-				"lead": "Il compagno è gratis. Quasi tutte le funzioni si possono provare senza abbonamento e il premium toglie ogni limite.",
+				"lead": "Firestone è completamente utilizzabile gratuitamente. Ottieni tutte le funzionalità e le statistiche, anche se alcuni overlay includono un limite giornaliero o settimanale senza un abbonamento Premium.",
 				"mods": {
 					"alt": "Impostazioni Mod di Firestone con l'elenco dei mod della community e interruttori on/off",
-					"blurb": "Abilita i mod della community dalle Impostazioni — auto-squelch, completamento automatico del mazzo, ritocchi alla collezione e altro — con un interruttore ciascuno.",
+					"blurb": "Abilita i mod della community dalle Impostazioni - auto-squelch, completamento automatico del mazzo, ritocchi alla collezione e altro - con un interruttore ciascuno.",
 					"caption": "Gestore mod integrato",
 					"title": "Mod"
 				},
 				"overlays": {
 					"alt": "Overlay Scopri con le statistiche di impatto pesca su ogni carta offerta",
-					"blurb": "Guide Scopri e mulligan con un limite giornaliero gratuito, così hai i numeri quando conta.",
+					"blurb": "Guide per Rinvenimento e mulligan con un limite gratuito giornaliero.",
 					"caption": "Overlay Scopri con statistiche di impatto pesca",
 					"title": "Overlay in partita"
 				},
 				"related-cards": {
 					"alt": "Monitoraggio del mazzo che mostra le carte correlate passando il mouse su una carta della lista",
-					"blurb": "Passa il mouse su una carta nel tracker per vedere le carte che genera o a cui è correlata, proprio accanto alla lista.",
+					"blurb": "Passa il mouse su una carta nel tuo tracker per vedere le carte che genera o a cui è correlata.",
 					"caption": "Carte correlate al passaggio del mouse",
 					"title": "Carte correlate"
 				},
 				"title": "Cosa ottieni gratis"
 			},
 			"hero": {
-				"subtitle": "Monitoraggio del mazzo, overlay, collezione e strumenti per Campi di Battaglia, nel gioco.",
+				"subtitle": "Usa tracker del mazzo, overlay, collezione e strumenti per i Campi di Battaglia direttamente in gioco.",
 				"title": "Traccia ogni partita di Hearthstone, gratis",
 				"badge": "La versione più stabile",
 				"cta": "Scarica Firestone",
@@ -2116,7 +2613,8 @@
 				"step-2-text": "Apri il gioco come al solito.",
 				"step-2-title": "Avvia Hearthstone",
 				"step-3-text": "Firestone inizia a tracciare da solo.",
-				"step-3-title": "Gioca"
+				"step-3-title": "Gioca",
+				"platform": "Gratuito - PC Windows - Installazione tramite Overwolf"
 			},
 			"lightbox": {
 				"close": "Chiudi l'immagine a dimensione intera",
@@ -2131,17 +2629,17 @@
 			},
 			"premium": {
 				"cta": "Vedi Premium",
-				"lead": "Premium sblocca overlay Scopri e Mulligan illimitati, analisi complete del meta e extra per Campi di Battaglia.",
+				"lead": "Premium sblocca l’uso illimitato degli overlay di Rinvenimento e mulligan, analisi complete del meta e statistiche dei Campi di Battaglia direttamente in gioco.",
 				"title": "Vuoi overlay illimitati e statistiche più approfondite?"
 			},
 			"standalone": {
 				"badge": "Beta chiusa",
-				"blurb": "Firestone senza Overwolf. Ancora in beta chiusa.",
+				"blurb": "Prova Firestone come app autonoma. È ancora in beta chiusa.",
 				"cta": "Scarica Standalone",
 				"discord-cta": "Chiedici su Discord",
 				"discord-lead": "Vuoi l'accesso anticipato?",
 				"title": "Standalone",
-				"skip": "Vuoi saltare Overwolf?"
+				"skip": "Non vuoi installare Overwolf?"
 			},
 			"social-proof": {
 				"carousel": {
@@ -2185,7 +2683,7 @@
 						"portrait-alt": "Ritratto di Slyders"
 					}
 				},
-				"lead": "Campioni del mondo, vincitori del Masters Tour e giocatori in cima alla classifica giocano con Firestone — incluso il campione del mondo 2026, OTGxhh.",
+				"lead": "Campioni del mondo, vincitori del Masters Tour e giocatori in cima alla classifica giocano con Firestone - incluso il Campione del Mondo 2026, OTGxhh.",
 				"title": "Usato dai campioni",
 				"titles": {
 					"bg-eu-number-one": "Più volte n. 1 Campi di Battaglia UE",
@@ -2194,6 +2692,11 @@
 					"winter-champion": "Campione invernale {{year}}",
 					"world-champion": "Campione del mondo {{year}}"
 				}
+			},
+			"phone": {
+				"copied": "Link copiato",
+				"copy": "Copia il link di download",
+				"note": "Firestone funziona sul tuo PC Windows mentre giochi a Hearthstone. Conserva il link per aprirlo sul PC."
 			}
 		},
 		"faq": {
@@ -2331,7 +2834,7 @@
 		"monitoring": {
 			"simulator": {
 				"chart-label": "Precisione",
-				"document-title": "Precisione del simulatore CdB — Firestone",
+				"document-title": "Precisione del simulatore BG - Firestone",
 				"empty-range": "Nessun dato nell'intervallo di date selezionato.",
 				"from": "Da",
 				"legend-good": "Una precisione > 0,5 è buona",
@@ -2339,7 +2842,6 @@
 				"legend-very-good": "Una precisione > 0,8 è molto buona",
 				"load-error": "Impossibile caricare i dati di precisione del simulatore.",
 				"loading": "Caricamento dei dati di precisione…",
-				"page-lead": "Monitora quanto spesso il simulatore di combattimento di Campi di Battaglia coincide con i risultati reali nel tempo.",
 				"page-title": "Precisione del simulatore CdB",
 				"resolution-daily": "Valori giornalieri.",
 				"resolution-monthly": "Totali mensili (l'intervallo selezionato è più lungo di 180 giorni).",
@@ -2349,6 +2851,41 @@
 				"tooltip-failures": "Errori: {{failures}}",
 				"tooltip-games": "Partite: {{games}}",
 				"tooltip-version": "Versione: {{version}}"
+			},
+			"games-played": {
+				"all-total": "Totale",
+				"display-compare": "Confronta",
+				"display-label": "Visualizzazione",
+				"display-stacked": "In pila",
+				"display-total": "Totale",
+				"document-title": "Partite giocate - Firestone",
+				"empty-range": "Nessun dato nell'intervallo di date selezionato.",
+				"from": "Da",
+				"kpi-change": "Variazione rispetto a 7 giorni prima",
+				"kpi-last-day": "{{unit}}, ultimo giorno",
+				"kpi-peak": "Giorno di picco",
+				"kpi-total": "Totale del periodo",
+				"load-error": "Impossibile caricare i dati delle partite giocate.",
+				"loading": "Caricamento dati delle partite…",
+				"metric-games": "Partite",
+				"metric-label": "Asse Y",
+				"metric-players": "Giocatori",
+				"metric-time": "Tempo giocato",
+				"modes-label": "Modalità di gioco",
+				"page-lead": "Quante partite Firestone ha tracciato ogni giorno, per modalità di gioco.",
+				"page-title": "Partite giocate",
+				"regions-label": "Regioni",
+				"resolution-daily": "Valori giornalieri.",
+				"resolution-monthly": "Totali mensili (l'intervallo selezionato è più lungo di 180 giorni).",
+				"resolution-players-average": "Per ogni intervallo viene mostrato il numero medio di giocatori al giorno.",
+				"resolution-weekly": "Totali settimanali (l'intervallo selezionato è più lungo di 45 giorni).",
+				"split-label": "Suddiviso per",
+				"split-mode": "Modalità di gioco",
+				"split-region": "Regione",
+				"to": "A",
+				"unit-games": "Partite",
+				"unit-players": "Giocatori",
+				"unit-time": "Ore di gioco"
 			}
 		},
 		"nav": {
@@ -2356,7 +2893,10 @@
 			"downloads": "Download",
 			"home": "Home Firestone",
 			"language": "Lingua",
-			"premium": "Premium"
+			"premium": "Premium",
+			"close-menu": "Chiudi il menu",
+			"menu": "Menu",
+			"modes": "Modalità di gioco"
 		},
 		"premium": {
 			"carousel": {
@@ -2370,18 +2910,17 @@
 				"download": "Scarica Firestone",
 				"get": "Ottieni Firestone"
 			},
-			"document-title": "Firestone Premium — www.firestoneapp.com",
+			"document-title": "Firestone Premium – www.firestoneapp.com",
 			"free-tier": {
 				"arena": "Arena: {{discovers}} usi Scopri al giorno; {{mulligan}} usi mulligan al giorno; {{draft}} uso overlay draft a settimana",
 				"battlegrounds": "Campi di Battaglia: {{heroSelection}} usi overlay selezione eroe al giorno; {{quests}} usi missioni al giorno; {{trinkets}} usi amuleti al giorno; {{timewarped}} usi Timewarped al giorno",
 				"constructed": "Classificata: {{discovers}} usi overlay Scopri al giorno; {{mulligan}} usi guida mulligan al giorno",
-				"lead": "Firestone resta usabile gratis. Molti overlay hanno un limite giornaliero o settimanale; Premium sblocca l'uso illimitato di quelle guide.",
-				"title": "Gratis vs Premium",
-				"unlimited": "Premium rimuove questi limiti per gli overlay sopra, così hai sempre i numeri quando conta."
+				"lead": "Firestone è pienamente utilizzabile gratis. Tutte le statistiche sono disponibili. Alcuni overlay hanno un limite giornaliero o settimanale senza abbonamento Premium:",
+				"title": "Gratis vs Premium"
 			},
 			"hero": {
-				"note": "Abbonati qui con il tuo account Firestone, o dalla schermata Premium nell'app.",
-				"subtitle": "Sblocca l'esperienza completa del compagno: statistiche più approfondite in ogni schermata, overlay in partita illimitati, niente pubblicità e più modi per migliorare più in fretta.",
+				"note": "Iscriviti qui o dalla schermata Premium all'interno dell'app.",
+				"subtitle": "Ottieni l'uso illimitato delle funzionalità Premium, rimuovi gli annunci e supporta lo sviluppatore.",
 				"title": "Firestone Premium"
 			},
 			"lightbox": {
@@ -2439,7 +2978,7 @@
 							"screenshots": {
 								"comp-details": {
 									"alt": "Campi di esempio nei dettagli della composizione",
-									"caption": "Campi di esempio per la composizione Pirati APM"
+									"caption": "Esempi di campi per la formazione dei Verrospini incentrata sui Vilverri"
 								}
 							},
 							"text": "Campi di esempio nei dettagli della composizione"
@@ -2447,11 +2986,11 @@
 						"fight-by-fight": {
 							"screenshots": {
 								"chart": {
-									"alt": "Grafico delle prospettive di tasso di vittorie combattimento per combattimento di Campi di Battaglia",
-									"caption": "Grafico delle prospettive di tasso di vittorie combattimento per combattimento"
+									"alt": "Grafico delle probabilità di vittoria per ciascun scontro nei Campi di Battaglia",
+									"caption": "Grafico delle probabilità di vittoria per scontro"
 								}
 							},
-							"text": "Grafico delle prospettive di tasso di vittorie combattimento per combattimento"
+							"text": "Grafico delle probabilità di vittoria per scontro"
 						},
 						"hero-page-extras": {
 							"screenshots": {
@@ -2469,7 +3008,7 @@
 									"caption": "Overlay selezione eroe con ranghi e statistiche"
 								}
 							},
-							"text": "Overlay selezione eroe con ranghi e statistiche dove conta di più durante la scelta iniziale"
+							"text": "Overlay selezione eroe con ranghi e statistiche"
 						},
 						"lobby-history": {
 							"screenshots": {
@@ -2501,26 +3040,40 @@
 						"post-match-stats": {
 							"screenshots": {
 								"stats": {
-									"alt": "Statistiche post-partita di Campi di Battaglia con dati ricchi in partita e post-partita",
-									"caption": "Statistiche ricche in partita e post-partita"
+									"alt": "Statistiche post-partita di Campi di Battaglia con il tuo campo finale e i totali della partita",
+									"caption": "Statistiche post-partita"
+								},
+								"battles": {
+									"alt": "Elenco delle battaglie di Campi di Battaglia con le probabilità simulate di ogni scontro e il tuo tasso di vittoria per turno",
+									"caption": "Vedi ogni scontro con le probabilità di vittoria/sconfitta"
+								},
+								"live": {
+									"alt": "Statistiche live di Campi di Battaglia durante una partita, con il tuo campo e la salute di ogni giocatore per turno",
+									"caption": "Statistiche live durante la partita"
 								}
 							},
 							"text": "Statistiche ricche in partita e post-partita"
 						},
 						"quest-rewards": {
-							"screenshots": {
-								"stats": {
-									"alt": "Statistiche missioni e ricompense di Campi di Battaglia nell'overlay",
-									"caption": "Statistiche di completamento missioni e ricompense"
-								}
-							},
-							"text": "Contesto di completamento missioni e piazzamento ricompense per il tuo eroe e MMR"
+							"text": "Completamento missione e piazzamento ricompense"
 						},
 						"remote-sim": {
-							"text": "Simulazione di battaglia remota opzionale quando quella locale pesa sul PC"
+							"text": "Simulazione di battaglia remota opzionale quando quella locale pesa sul PC",
+							"screenshots": {
+								"sim": {
+									"alt": "Overlay di simulazione di battaglia che mostra le probabilità di vittoria, pareggio e sconfitta sopra il campo durante il combattimento",
+									"caption": "Probabilità di vittoria, pareggio e sconfitta per ogni scontro"
+								}
+							}
 						},
 						"trinket-stats": {
-							"text": "Statistiche amuleti sull'overlay"
+							"text": "Statistiche amuleti sull'overlay",
+							"screenshots": {
+								"shop": {
+									"alt": "Negozio Amuleti di Campi di Battaglia con il piazzamento medio e il tasso di scelta mostrati sopra ogni amuleto",
+									"caption": "Piazzamento medio e tasso di scelta per ogni amuleto"
+								}
+							}
 						}
 					},
 					"title": "Campi di Battaglia"
@@ -2637,20 +3190,45 @@
 			},
 			"summary": {
 				"ad-free": "Rimuovi la pubblicità in-app",
-				"battlegrounds": "Overlay selezione eroe di Campi di Battaglia, statistiche missioni e ricompense, consigli, evidenziazione automatica, approfondimenti lobby e analisi post-partita",
-				"meta-analytics": "Analisi complete di mazzi e archetipi meta, scomposizioni a livello di carta e pagine mazzo più ricche nell'app",
+				"battlegrounds": "Overlay per la selezione degli eroi dei Campi di Battaglia, statistiche su missioni e ricompense, consigli, evidenziazione automatica, informazioni sulla lobby e statistiche di fine partita",
+				"meta-analytics": "Analisi complete di mazzi e archetipi del meta, statistiche per singola carta e più informazioni in ogni pagina.",
 				"support": "Sostieni lo sviluppo continuo di Firestone",
 				"title": "Cosa ottieni",
-				"unlimited-overlays": "Uso illimitato degli overlay Scopri e Mulligan in Hearthstone tradizionale e degli overlay di scelta e statistiche di Campi di Battaglia (gli utenti gratuiti hanno limiti giornalieri o settimanali)"
+				"unlimited-overlays": "Uso illimitato degli overlay di Rinvenimento e mulligan in Hearthstone tradizionale"
 			},
-			"apps-note": "In Firestone, accedi con questo account o collegalo da Impostazioni > Account per avere i vantaggi premium nell'app.",
+			"apps-note": "In Firestone, accedi con questo account o collegalo da Impostazioni > Account.",
 			"checkout": {
 				"cancel": "Pagamento annullato. Non ti è stato addebitato nulla.",
 				"failed": "Non siamo riusciti ad aprire il pagamento. Riprova tra un momento.",
 				"success-done": "Fatto: il premium è attivo sul tuo account.",
 				"success-pending": "Grazie per sostenere Firestone! Il pagamento è in conferma, il premium comparirà qui entro pochi minuti."
 			},
-			"status-error": "Non siamo riusciti a controllare l'abbonamento ora. Se sei già abbonato, non serve abbonarti di nuovo: aggiorna la pagina tra un momento."
+			"status-error": "Non siamo riusciti a controllare il tuo abbonamento in questo momento. Attendere un attimo e aggiorna la pagina.",
+			"allowances": {
+				"ads-free": "Mostrato",
+				"ads-premium": "Nessuna",
+				"everywhere": "Ovunque",
+				"feature": "Funzionalità",
+				"free": "Gratuita",
+				"lead": "Le statistiche nell’app restano gratuite. Nell’overlay hai un numero gratuito di utilizzi al giorno.",
+				"per-day": "{{value}} al giorno",
+				"per-week": "{{value}} a settimana",
+				"premium": "Premium",
+				"rows": {
+					"ads": "Annunci nell'app e sul sito",
+					"discover": "Overlay di Rinvenimento",
+					"draft": "Overlay del draft",
+					"hero-selection": "Overlay selezione eroe",
+					"mulligan": "Guida Mulligan",
+					"quests": "Statistiche delle Missioni",
+					"stats": "Statistiche e analisi meta",
+					"timewarped": "Statistiche Timewarped",
+					"trinkets": "Statistiche degli Amuleti"
+				},
+				"stats-free": "Tutte le statistiche",
+				"stats-premium": "Tutte le statistiche, con suddivisioni complete di carte e archetipi",
+				"unlimited": "Illimitato"
+			}
 		},
 		"redirect": {
 			"in-game-replay": "Reindirizzamento a Firestone...",
@@ -2710,7 +3288,7 @@
 				"title": "Firestone senza Overwolf"
 			},
 			"thanks": {
-				"body": "Ti auguriamo il meglio e saremo felici di rivederti. Se hai lasciato un contatto, ti risponderemo il prima possibile.",
+				"body": "Se hai lasciato un recapito, ti risponderemo il prima possibile.",
 				"title": "Grazie per avercelo detto"
 			}
 		},
@@ -2738,7 +3316,8 @@
 			"discover-offered": "Offerta",
 			"discover-offered-count-hint": "Volte in cui questa carta è stata offerta",
 			"discover-picked": "Scelta",
-			"discover-search": "Cerca una carta"
+			"discover-search": "Cerca una carta",
+			"assemble-class-label": "Classe"
 		},
 		"account": {
 			"account-id-copied": "ID account copiato",
@@ -2746,7 +3325,9 @@
 			"sign-in": "Accedi",
 			"sign-out": "Esci",
 			"go-premium": "Passa a Premium",
-			"manage-subscription": "Gestisci abbonamento"
+			"manage-subscription": "Gestisci abbonamento",
+			"logins-title": "Modalità per accedere",
+			"main-login": "Accesso principale"
 		},
 		"contribute": {
 			"admin": {
@@ -2808,7 +3389,7 @@
 				"soon": "presto",
 				"subtitle": "Collaboratori e cronologia",
 				"tab-activity": "Attività",
-				"tab-contributors": "Collaboratori · {{value}}",
+				"tab-contributors": "Collaboratori - {{value}}",
 				"title": "Amministrazione",
 				"updated": "{{name}} è stato aggiornato.",
 				"user-id": "ID account",
@@ -2857,7 +3438,7 @@
 				"delete": "Elimina",
 				"deleted": "Consiglio eliminato.",
 				"details": "Dettagli",
-				"details-hint": "facoltativo · solo nell'app",
+				"details-hint": "facoltativo - solo nell'app",
 				"details-placeholder": "Quando deviare e cosa cercare nel negozio",
 				"discard": "Scarta",
 				"edit": "Modifica",
@@ -2901,7 +3482,7 @@
 				"search-placeholder": "Potere, eroe o testo della carta",
 				"status-count": "{{value}} consigli",
 				"status-draft-kept": "La bozza resta su questo dispositivo",
-				"status-draft-saved": "Bozza salvata in locale · {{time}}",
+				"status-draft-saved": "Bozza salvata in locale - {{time}}",
 				"status-editing": "Stai modificando il consiglio pubblicato",
 				"status-new": "Nuova bozza",
 				"status-none": "Nessun consiglio",
@@ -2934,6 +3515,133 @@
 				"body": "I contributi sono aperti agli account approvati. Per diventare collaboratore, invia il tuo ID account (dal menu account) al team di Firestone.",
 				"home": "Torna a Firestone",
 				"title": "Questa sezione non è disponibile per il tuo account"
+			}
+		},
+		"ads": {
+			"close": "Chiudi l'annuncio",
+			"label": "Annuncio",
+			"muted": "Audio disattivato",
+			"remove": "Rimuovi pubblicità"
+		},
+		"footer": {
+			"links": "Link del sito",
+			"tagline": "Compagno gratuito di Hearthstone: monitoraggio del mazzo, overlay, statistiche di Campi di Battaglia e Arena. Non affiliato a Blizzard Entertainment."
+		},
+		"help": {
+			"contact": "Ancora bloccato? Chiedi su Discord",
+			"discord": "Chiedi su Discord",
+			"guides": "Guide",
+			"no-results": "Nessun risultato corrisponde a \"{{query}}\".",
+			"search": "Cerca nelle guide e nelle domande",
+			"subtitle": "Vedi le guide per configurare Firestone e trovare aiuto per i problemi più frequenti che potresti riscontrare",
+			"title": "Aiuto",
+			"troubleshooting": "Risoluzione problemi"
+		},
+		"home": {
+			"features": {
+				"lede": "Firestone mostra le statistiche nell’overlay, così non devi uscire dal gioco con Alt+Tab.",
+				"title": "Vedi le statistiche direttamente nel gioco"
+			},
+			"free": {
+				"premium": "Vedi Premium",
+				"text": "Le statistiche nell’app restano gratuite. Nell’overlay hai un numero gratuito di utilizzi al giorno. Premium rimuove i limiti e la pubblicità e sostiene lo sviluppatore.",
+				"title": "Ottienilo gratuitamente"
+			},
+			"glance": {
+				"all-classes": "Tutte le classi",
+				"all-heroes": "Tutti gli eroi",
+				"arena": "Classi dell'Arena",
+				"avg-place": "piazzamento medio",
+				"decks": "Mazzi migliori",
+				"decks-scope": "Leggenda – ultimi 3 giorni",
+				"format": "Formato",
+				"games": "{{value}} partite",
+				"heroes": "Eroi dei Campi di Battaglia",
+				"hsguru": "Meta completa su HS Guru",
+				"lede": "Dalle partite registrate dai giocatori di Firestone.",
+				"standard": "Standard",
+				"title": "Meta attuale a colpo d'occhio",
+				"wild": "Wild",
+				"win-rate": "tasso di vittoria"
+			},
+			"hero": {
+				"best-hero": "Miglior eroe dei Campi di Battaglia",
+				"browse": "Controlla il meta",
+				"champions": "Utilizzato dai Campioni del Mondo, incluso OTGxhh, Campione del Mondo 2026.",
+				"download": "Download per Windows",
+				"shot-battlegrounds": "Firestone in una partita dei Campi di Battaglia: elenco dei servitori, riepilogo della sessione, APM e tipi di servitore nella lobby",
+				"shot-constructed": "Il tracker del mazzo per la modalità Costruita accanto al campo",
+				"subtitle": "Segui il tuo mazzo e le statistiche in gioco, con funzioni avanzate per la modalità Costruita, l’Arena e i Campi di Battaglia. Gestisci la collezione e le imprese e guarda le tue ripetizioni, tutto in un’unica app.",
+				"title": "Il compagno gratuito di Hearthstone"
+			},
+			"page-title": "Firestone - il compagno gratuito di Hearthstone"
+		},
+		"pages": {
+			"arena-cards": {
+				"title": "Carte dell'Arena"
+			},
+			"arena-classes": {
+				"title": "Classi dell'Arena"
+			},
+			"bg-cards": {
+				"lede": "Vedi l'impatto sul piazzamento finale da ogni carta che puoi comprare nella taverna",
+				"title": "Carte dei Campi di Battaglia"
+			},
+			"bg-comp": {
+				"addons-subtitle": "Utili quando la formazione è pronta",
+				"advice-coming-soon": "Arriveranno consigli scritti su come giocare questa composizione.",
+				"back": "Tutte le composizioni",
+				"boards-lede": "Campi vincenti con questa formazione",
+				"boards-locked-text": "Vedi esempi di campi per ogni composizione.",
+				"boards-locked-title": "Gli esempi di campi fanno parte di Premium",
+				"by": "Da {{author}} - aggiornato {{date}}",
+				"core-subtitle": "Molto importanti per sfruttare al meglio questa formazione",
+				"cycles-subtitle": "Comprali e rivendili quando la formazione è pronta",
+				"not-found": "Questa composizione non è nella lista per questi filtri.",
+				"premium-lock": "Premium",
+				"see-premium": "Vedi Premium"
+			},
+			"bg-comps": {
+				"comps-by": "Formazioni di",
+				"difficulty-any": "Qualsiasi difficoltà",
+				"difficulty-label": "Difficoltà",
+				"empty": "Nessuna composizione corrisponde a questi filtri.",
+				"lede": "Le composizioni da giocare in questo patch, scritte e valutate dai migliori giocatori.",
+				"open": "Apri {{name}}",
+				"title": "Formazioni dei Campi di Battaglia"
+			},
+			"bg-dark-gifts": {
+				"lede": "Scopri quali Doni Oscuri scelgono i migliori giocatori e quali risultati ottengono",
+				"title": "Doni Oscuri"
+			},
+			"bg-hero": {
+				"avg-placement": "Piazzamento medio",
+				"games": "Partite",
+				"hero-power": "Potere Eroe: {{value}}",
+				"pick-rate": "Tasso di scelta",
+				"sections": "Sezioni dell’eroe",
+				"tier-tooltip": "Rango {{value}} con i filtri attuali"
+			},
+			"bg-heroes": {
+				"empty": "Nessun eroe corrisponde alla tua ricerca.",
+				"games": "partite",
+				"intro-cta": "Ottieni Firestone gratuitamente",
+				"intro-hide": "Nascondi questo messaggio",
+				"intro-text": "Questi numeri provengono da partite tracciate dall'app Firestone. Installala per accedere alle informazioni direttamente mentre giochi.",
+				"intro-title": "Statistiche Hearthstone dai giocatori Firestone",
+				"note": "Le quattro barre dorate indicano i piazzamenti nei primi quattro posti. Apri la scheda di un eroe per vedere quando sale di livello nella Locanda e le sue statistiche sui Doni Oscuri.",
+				"placements-header": "Piazzamenti finali",
+				"tier-note-A": "Scelte forti",
+				"tier-note-B": "Scelte solide",
+				"tier-note-C": "Scelte situazionali",
+				"tier-note-D": "Scelte deboli",
+				"tier-note-E": "Evita quando puoi",
+				"tier-note-S": "I migliori eroi di questa patch",
+				"tier-note-top": "I migliori eroi di questa patch",
+				"title": "Eroi dei Campi di Battaglia"
+			},
+			"constructed-cards": {
+				"title": "Carte della modalità Costruita"
 			}
 		}
 	},
@@ -3062,5 +3770,12 @@
 			"restartText": "Firestone ha ripristinato un'impostazione che Hearthstone legge solo all'avvio. Chiudi completamente Hearthstone e riaprilo perché le partite continuino a essere registrate.",
 			"restartTitle": "Riavvia Hearthstone"
 		}
+	},
+	"session": {
+		"unknown-rating-change": "La variazione di valutazione per questa partita non è disponibile"
+	},
+	"turn-timer": {
+		"total-label": "Totale",
+		"turn-label": "Turno"
 	}
 }

@@ -3,7 +3,9 @@
 		"arena": {
 			"card-stats": {
 				"header-current-options": "Текущие варианты",
-				"low-data-text": "Мало данных. Эта карта встречалась только в {{value}} играх, поэтому статистика может быть неточной."
+				"low-data-text": "Мало данных. Эта карта встречалась только в {{value}} играх, поэтому статистика может быть неточной.",
+				"header-picked": "Выбрано",
+				"header-your-deck": "Ваша колода"
 			},
 			"class-tier-list": {
 				"header-tip": "Как играть",
@@ -14,7 +16,8 @@
 					"global-row-tooltip": "Сводная доля побед по всем классам для этой силы героя",
 					"reset-sort-corner": "Вернуть исходный порядок строк и столбцов"
 				},
-				"show-more-tip": "Показать ещё"
+				"show-more-tip": "Показать ещё",
+				"header-placements": "Места"
 			},
 			"filters": {
 				"card-type": {
@@ -27,13 +30,56 @@
 			},
 			"menu": {
 				"cards": "Карты"
+			},
+			"deck-details": {
+				"deck-title": "Колода — {{value}} карт",
+				"option-header": "Вариант {{value}}"
+			},
+			"draft": {
+				"close-tracker-tooltip": "Скрыть трекер драфта. Его можно снова включить в настройках.",
+				"draft-title": "Драфт",
+				"no-data-tooltip": "Недостаточно данных"
+			},
+			"legendaries": {
+				"avg-wins": "Среднее количество побед",
+				"avg-wins-tooltip": "Среднее итоговое число побед в заходах, где выбрали эту легендарную карту",
+				"comes-with": "Включает",
+				"empty-error-text": "Не удалось загрузить. Попробуйте снова через несколько минут.",
+				"empty-error-title": "Статистика легендарных карт недоступна",
+				"empty-mode-text": "Наборы легендарных карт учитываются только на Арене и Подпольной Арене. Смените режим, чтобы их посмотреть.",
+				"empty-mode-title": "Нет данных для этого режима",
+				"empty-text": "Выберите более длительный период или другой класс либо очистите поле поиска.",
+				"empty-title": "Нет данных для этих фильтров",
+				"hide-low-data": "Скрыть ненадежные данные",
+				"hide-low-data-tooltip": "Скрывает легендарные карты, предложенные менее {{value}} раз. При сортировке по недооценённости также скрывает карты, предложенные менее {{value}} раз в заходах с большим числом побед.",
+				"legendaries-count": "легендарные",
+				"legendary-picks": "выбранные легендарные карты",
+				"low-data": "Мало данных",
+				"low-data-tooltip": "Предложено менее {{value}} раз",
+				"offered": "Предложено",
+				"pick-rate": "Частота выбора",
+				"pick-rate-high-wins-tooltip": "Частота выбора в заходах как минимум с {{value}} победами ({{offers}} предложений). Зелёный цвет означает, что карту выбирают чаще, чем в целом, красный — что реже.",
+				"pick-rate-tooltip": "Как часто игроки берут эту легендарную карту, когда она предлагается.",
+				"sort": {
+					"avg-wins": "Сортировка: Среднее количество побед",
+					"name": "Сортировка: Имя",
+					"offered": "Сортировка: число предложений",
+					"pick-rate": "Сортировка: Частота выбора",
+					"pick-rate-high-wins": "Сортировка: частота выбора в заходах с большим числом побед",
+					"pick-rate-high-wins-gap": "Сортировка: самые недооценённые"
+				},
+				"tab": "Легендарные"
+			},
+			"runs": {
+				"in-draft": "Драфт идёт"
 			}
 		},
 		"battlegrounds": {
 			"compositions": {
 				"columns": {
 					"cycle-cards": "Карты цикла",
-					"recommended-cards": "Рекомендуемые карты"
+					"recommended-cards": "Рекомендуемые карты",
+					"timewarped-cards": "Искажённые временем карты"
 				},
 				"tabs": {
 					"details": "Подробности",
@@ -41,7 +87,10 @@
 					"example-boards-header": "Нажмите, чтобы посмотреть примеры столов",
 					"example-boards-locked-tooltip": "Оформите премиум, чтобы видеть примеры столов с высоким MMR — как эти композиции выглядят в конце игры"
 				},
-				"loading-example-boards": "Загрузка примеров столов"
+				"loading-example-boards": "Загрузка примеров столов",
+				"contributors": {
+					"credentials": "Неоднократно занимал первое место в рейтинге"
+				}
 			},
 			"filters": {
 				"card-type": {
@@ -53,7 +102,11 @@
 				"impact-hidden-tooltip": "Выберите конкретный ход в списке выше, чтобы увидеть влияние разыгрывания этой карты на этом ходу",
 				"major-timewarped-tier": "Большое искажение времени",
 				"minor-timewarped-tier": "Малое искажение времени",
-				"tavern-tier": "{{value}} таверна"
+				"tavern-tier": "{{value}} таверна",
+				"header-your-position": "Ваше среднее место",
+				"impact-needs-turn": "Влияние зависит от хода, в котором играется карта: выберите ход в фильтре Ход, чтобы увидеть это.",
+				"quests-empty-subtitle": "Задания сейчас недоступны на Полях сражений или пока нет партий, соответствующих этим фильтрам.",
+				"quests-empty-title": "Нет статистики заданий"
 			},
 			"hero-power-tips": {
 				"title": "Подсказки Firestone",
@@ -62,14 +115,35 @@
 				"variant-lobby-lacks": "нет {{tribes}} в лобби"
 			},
 			"strategies": {
-				"outdated": "Написано для старой версии этой силы героя"
+				"outdated": "Написано для старой версии этой силы героя",
+				"written-by-top-player": "Автор — игрок высокого ранга"
 			},
 			"personal-stats": {
 				"hero-details": {
 					"tabs": {
 						"tavern-timings": "Темп таверны"
+					},
+					"brackets": {
+						"all": "Все игроки",
+						"chip-tooltip": "Показать или скрыть эту строку",
+						"empty": "Пока нет данных об этом герое",
+						"period-tooltip": "Выберите, какие ваши партии учитывает золотая линия. Линии групп всегда используют актуальную общую статистику.",
+						"top": "Топ {{value}}%"
+					},
+					"stats": {
+						"everyone": "Все",
+						"you": "Вы"
 					}
-				}
+				},
+				"average-placement": "Средняя позиция",
+				"highest-rating": "Наивысший рейтинг",
+				"matches": "Матчи",
+				"placements": "Места",
+				"rating": {
+					"auto-region": "Показано {{value}}, регион вашей последней игры. Выберите другой регион в фильтре выше."
+				},
+				"time-played": "Наигранное время",
+				"top-4": "Топ-4"
 			},
 			"tavern-timings": {
 				"compare-heroes-tooltip": "Среди верхних 25% MMR, игроки на 1–2 месте: {{hero}} против всех героев",
@@ -82,42 +156,38 @@
 				"group-top-10": "Верхние 10%",
 				"group-winners": "Места 1–2",
 				"hover": {
-					"curve-step": "У{{tier}} на ходе {{turn}}",
-					"no-placement-past-t4": "Нет места после 4 уровня: кто поздно доходит до 5 уровня, тот просто продержался достаточно долго.",
 					"now": "сейчас",
 					"reach-title": "Когда {{hero}} достигает уровня {{tier}}",
-					"tier-on": "Уровень {{value}} на",
-					"title": "{{hero}} · Уровень {{tier}} → {{next}}",
-					"your-curve": "Игроки с вашей кривой ({{curve}})"
+					"title": "{{hero}} - Тир {{tier}} → {{next}}"
 				},
 				"legend-left": "Слева: {{group}}",
 				"legend-right": "Справа: {{group}}",
 				"never": "никогда",
 				"no-data": "Пока нет статистики таверны для этого героя с этими фильтрами.",
-				"openings-curve-header": "У2 · У3 · У4 на ходе",
+				"openings-curve-header": "Ходы получения 2-го, 3-го и 4-го уровней",
 				"played": "Сыграно",
-				"reach-cell-tooltip": "Уровень {{tier}} на ходе {{turn}} · {{games}} игр<br/>В среднем они финишировали на месте {{avg}}.<br/>Игроки из верхних 25%, ещё в игре на ходе {{turn}}: {{reference}}.",
+				"reach-cell-tooltip": "Уровень {{tier}} на ходу {{turn}} — {{games}} партий<br/>Среднее итоговое место: {{avg}}.<br/>Игроки из верхних 25%, остававшиеся в игре на ходу {{turn}}: {{reference}}.",
 				"reach-column-header": "Достигнут на ходе",
 				"reach-legend-better": "Место лучше",
 				"reach-legend-never": "Никогда: против всех, кто достиг уровня",
 				"reach-legend-worse": "Место хуже",
 				"reach-never": "Никогда",
-				"reach-never-tooltip": "Уровень {{tier}} так и не достигнут · {{games}} игр<br/>В среднем они финишировали на месте {{avg}}, против {{reference}} для всех игр, дошедших до уровня {{from}}.",
+				"reach-never-tooltip": "Не достигли уровня {{tier}} — {{games}} партий<br/>Среднее итоговое место: {{avg}} против {{reference}} в партиях с достижением уровня {{from}}.",
 				"reach-row": "Уровень {{from}} → {{to}}",
-				"reach-subtitle": "Верхние 25% MMR · Разница места против всех игроков из верхних 25%, ещё в игре на этом ходе",
+				"reach-subtitle": "Верхние 25% MMR - Разница места против всех игроков из верхних 25%, ещё в игре на этом ходе",
 				"reach-title": "Когда выходить на каждый уровень",
 				"recommended-best": "Лучшая",
 				"recommended-curves-title": "Рекомендуемые кривые",
 				"recommended-delta-header": "к средн.",
-				"recommended-delta-tooltip": "Среднее место с этой кривой по сравнению со всеми играми тех же игроков ({{group}}).",
+				"recommended-delta-tooltip": "Среднее место с этой кривой по сравнению со средним ({{group}}).",
 				"recommended-most-played": "Чаще всего",
 				"takeaway-ahead-text": "{{a}}% на уровне {{tier}} или выше на ходе {{turn}}, против {{b}}%.",
 				"takeaway-ahead-title": "Впереди на ходе {{turn}}",
 				"takeaway-behind-title": "Позади на ходе {{turn}}",
-				"takeaway-hold-range-title": "Ходы {{from}}–{{to}}: они остаются",
-				"takeaway-hold-title": "Ход {{turn}}: они остаются",
-				"takeaway-level-range-title": "Ходы {{from}}–{{to}}: они чаще повышают уровень",
-				"takeaway-level-title": "Ход {{turn}}: они чаще повышают уровень",
+				"takeaway-hold-range-title": "Ходы {{from}}–{{to}}: они ждут",
+				"takeaway-hold-title": "Ход {{turn}}: они ждут",
+				"takeaway-level-range-title": "Ходы {{from}}–{{to}}: повышают уровень таверны",
+				"takeaway-level-title": "Ход {{turn}}: повышают уровень таверны",
 				"takeaway-points": "{{value}} очк.",
 				"takeaway-upgrade-text": "Ход {{turn}}: {{a}}% тех, кто на уровне {{from}}, переходят на уровень {{to}}, против {{b}}%.",
 				"takeaways-none": "Явной разницы между группами нет.",
@@ -128,8 +198,82 @@
 				"tier-mix-tooltip-end-of-turn": "Уровень в конце хода",
 				"tier-mix-tooltip-from-tier": "Уровень {{from}} → {{to}}",
 				"tier-mix-tooltip-games": "Игроки",
-				"tier-mix-tooltip-title": "Ход {{turn}} · игроки ещё в игре",
-				"tier-mix-tooltip-upgraded": "Повысили уровень на этом ходе"
+				"tier-mix-tooltip-title": "Ход {{turn}} - игроки всё ещё в игре",
+				"tier-mix-tooltip-upgraded": "Повысили уровень на этом ходе",
+				"board-all": "Все",
+				"board-all-tooltip": "Все игроки независимо от их стола",
+				"board-avg": "Среднее",
+				"board-avg-tooltip": "Игроки, чей стол в тот момент находился между 25-м и 75-м процентилями для этого героя. Учитывается сумма характеристик существ.",
+				"board-label": "Стол",
+				"board-strong": "Сильный",
+				"board-strong-tooltip": "Игроки, чей стол в тот момент входил в 25% сильнейших для этого героя. Учитывается сумма характеристик существ.",
+				"board-weak": "Слабый",
+				"board-weak-tooltip": "Игроки, чей стол в тот момент входил в 25% слабейших для этого героя. Учитывается сумма характеристик существ.",
+				"compare-label": "Сравнить",
+				"level-rate-from-row": "С",
+				"level-rate-legend": "Среди игроков на самом распространённом уровне таверны в начале хода",
+				"level-rate-title": "Доля игроков, повысивших уровень таверны, по ходам",
+				"reach-all-boards": "Все столы"
+			},
+			"dark-gift-picks": {
+				"games-range": "Игры: {{range}}",
+				"gift-tooltip": "{{name}}: выбрали в {{pickRate}}% случаев, когда дар предлагался. Влияние: {{impact}} ({{offers}} предложений)",
+				"no-data": "Для этих фильтров пока нет статистики тёмных даров.",
+				"phase-all": "Все ходы",
+				"phase-early": "Начало",
+				"phase-late": "Конец",
+				"phase-mid": "Середина",
+				"popularity-title": "Популярность и влияние",
+				"popularity-tooltip": "Каждая точка — дар, предложенный не менее 1000 раз. Чем правее точка, тем чаще дар выбирают. Чем выше точка, тем лучше итоговое место выбравших его игроков по сравнению с другими, кто сделал выбор на том же ходу.",
+				"quadrant-overlooked": "Недооценён: выбирают редко, итоговое место лучше",
+				"quadrant-popular-better": "Популярен, итоговое место лучше",
+				"quadrant-popular-no-gain": "Переоценён: популярен, но итоговое место не лучше",
+				"quadrant-rare-worse": "Выбирают редко, итоговое место хуже",
+				"turn-by-turn-title": "Статистика по ходам",
+				"turn-by-turn-tooltip": "Частота выбора: как часто дар выбирают, когда он появляется среди трёх вариантов.<br/>Влияние: среднее итоговое место игроков, выбравших этот дар на данном ходу, минус среднее место всех, кто сделал выбор с помощью Тёмного открытия на том же ходу."
+			},
+			"dark-gift-timings": {
+				"all-heroes-fallback": "Для героя {{hero}} пока мало партий. Показаны данные по всем героям.",
+				"compare-heroes-tooltip": "10% игроков с наибольшим MMR: {{hero}} и все герои",
+				"delta-header": "По сравнению с оставшимися в игре",
+				"delta-tooltip": "Среднее место при использовании в этот момент по сравнению со всеми игроками группы {{group}}, которые оставались в игре ко второму использованию.",
+				"grid-cell-tooltip": "{{use}} на ходу {{turn}}: {{games}} партий<br/>Среднее итоговое место: {{avg}}.<br/>Игроки группы, остававшиеся в игре на ходу {{turn}}: {{reference}}.",
+				"grid-column-header": "Ход",
+				"grid-subtitle": "25% игроков с наибольшим MMR. Сравниваются игроки, использовавшие дар на данном ходу, и все игроки, остававшиеся в игре на этом ходу.",
+				"grid-title": "Когда использовать каждое Тёмное открытие",
+				"histogram-never": "{{value}}% игроков не дошли до этого использования",
+				"in-game-histogram-title": "На каком ходу игроки делают {{use}}",
+				"in-game-timings-source": "Первое и второе использование, {{group}}",
+				"in-game-yours-so-far": "Ваши ходы использования: {{turns}}",
+				"no-data": "Для этого героя пока нет статистики тёмных даров с выбранными фильтрами.",
+				"recommended-subtitle": "Ходы первого и второго использования, {{group}}.",
+				"recommended-title": "Рекомендуемые ходы",
+				"takeaway-ahead-text": "К концу хода {{turn}} хотя бы один дар использовали {{a}}% игроков против {{b}}%.",
+				"takeaway-ahead-title": "К ходу {{turn}} больше игроков использовали хотя бы один тёмный дар",
+				"takeaway-behind-title": "К ходу {{turn}} меньше игроков использовали хотя бы один тёмный дар",
+				"takeaway-earlier-range-title": "Ходы {{from}}–{{to}}: чаще используют тёмный дар",
+				"takeaway-earlier-title": "Ход {{turn}}: чаще используют тёмный дар",
+				"takeaway-later-range-title": "Ходы {{from}}–{{to}}: реже используют тёмный дар",
+				"takeaway-later-title": "Ход {{turn}}: реже используют тёмный дар",
+				"takeaway-use-text-1": "Ход {{turn}}, осталась одна возможность: ею пользуются {{a}}% игроков против {{b}}%.",
+				"takeaway-use-text-2": "Ход {{turn}}, осталось 2 возможности: одной из них пользуются {{a}}% игроков против {{b}}%.",
+				"takeaway-use-text-3": "Ход {{turn}}, остались все 3 возможности: одной из них пользуются {{a}}% игроков против {{b}}%.",
+				"takeaways-title-heroes": "Что иначе делают лучшие игроки",
+				"third-use": "Третье использование: медианный ход {{high}} у лучших 10% против {{low}} у нижних 50%.",
+				"use-1": "1-е использование",
+				"use-2": "2-е использование",
+				"use-3": "3-е использование",
+				"uses-left-title": "Оставшиеся использования Тёмного открытия по ходам",
+				"uses-left-tooltip-from": "С {{value}} оставшимися",
+				"uses-left-tooltip-groups": "Оставшиеся использования в конце хода ({{a}} - {{b}})",
+				"uses-left-tooltip-used": "Использовано на этом ходу"
+			},
+			"perfect-games": {
+				"all-perfect": "Все идеальные",
+				"header-board": "Финальное поле",
+				"header-composition": "Композиция",
+				"header-rating": "Рейтинг",
+				"header-tribes": "Типы существ в лобби"
 			}
 		},
 		"collection": {
@@ -147,21 +291,40 @@
 					"pack-contents": "Лучшие комплекты",
 					"stats": "Статистика"
 				}
+			},
+			"card-back": {
+				"not-owned": "Нет в коллекции",
+				"owned": "В коллекции"
+			},
+			"card-versions": {
+				"diamond": "Алмаз",
+				"golden": "Золотой",
+				"normal": "Обычный",
+				"owned": "В коллекции: {{value}}",
+				"signature": "Особая",
+				"title": "Версии"
+			},
+			"sets": {
+				"golden": "Золотой",
+				"owned": "В коллекции"
 			}
 		},
 		"decktracker": {
 			"deck-details": {
-				"export-deck-picture-button": "Копировать изображение",
+				"export-deck-picture-button": "Скопировать изображение колоды",
 				"export-deck-picture-copied": "Скопировано в буфер обмена!",
 				"export-deck-picture-copied-tooltip": "Теперь можно вставить картинку в любимую соцсеть",
-				"export-deck-picture-failed": "Не удалось сделать снимок",
+				"export-deck-picture-failed": "Не удалось создать изображение",
 				"export-deck-picture-still-working": "Ещё обрабатывается...",
 				"export-deck-picture-tooltip": "Скопировать список колоды как изображение в буфер обмена",
-				"export-deck-picture-working": "Делаем снимок в высоком разрешении..."
+				"export-deck-picture-working": "Создание изображения...",
+				"deck-list-title": "Список колоды"
 			},
 			"decks": {
 				"group-name-edit-tooltip": "Изменить название группы",
-				"group-name-label": "Название группы"
+				"group-name-label": "Название группы",
+				"deck-count-many": "Колоды: {{value}}",
+				"deck-count-one": "1 колода"
 			},
 			"filters": {
 				"format-filter": {
@@ -177,7 +340,86 @@
 			},
 			"meta": {
 				"load-error": "Проверьте соединение и повторите попытку.",
-				"load-error-title": "Не удалось загрузить статистику"
+				"load-error-title": "Не удалось загрузить статистику",
+				"deck": {
+					"added-cards-empty": "В этой колоде нет карт сверх базового списка",
+					"cards-count": "- {{value}}",
+					"removed-cards-empty": "Эта колода использует все основные карты"
+				},
+				"details": {
+					"cards": {
+						"times-discovered-header": "Число раскопок",
+						"times-discovered-header-tooltip": "Сколько раз эту карту находили с помощью раскопки.",
+						"toss-hint": "Оставляют более чем в 50% партий, хотя это снижает процент побед"
+					},
+					"overview": {
+						"best-matchups": "Удачные противостояния",
+						"compared-with-archetype": "Сравнение с архетипом",
+						"core-only": "Только базовые карты",
+						"curve-tooltip": "{{count}} карт стоимостью {{cost}}",
+						"games": "Игр: {{value}}",
+						"keep": "Сохранить",
+						"keep-tooltip": "На сколько процентных пунктов растёт процент побед относительно среднего по колоде, если оставить эту карту в стартовой руке",
+						"mana-curve": "Кривая маны",
+						"most-played-list": "Самый популярный список",
+						"mulligan-advice": "Советы для стартовой руки",
+						"no-matchups": "Ещё недостаточно игр против каждого класса",
+						"no-mulligan": "Ещё недостаточно данных по муллигану",
+						"no-variants": "Откройте колоды архетипа, чтобы увидеть их списки карт",
+						"share-header": "Поделиться",
+						"toss": "Заменить",
+						"toss-tooltip": "Оставляют в {{keepRate}}% партий, хотя это снижает процент побед",
+						"variant-header": "Вариант",
+						"variant-name": "Вариант {{value}}",
+						"variants": "Варианты",
+						"variants-legend": "Партии, доля архетипа, процент побед и карты, добавленные (зелёный) или убранные (красный) по сравнению с базовым списком.",
+						"variations-summary": "{{added}} карт добавлено - {{removed}} основных карт удалено",
+						"vs-core-header": "Сравнение с базовым списком",
+						"worst-matchups": "Неудачные противостояния"
+					}
+				},
+				"dust-unit": "пыли",
+				"free-deck": "Бесплатная",
+				"games-label": "игр",
+				"low-sample-tooltip": "Меньше {{value}} игр: относитесь к этому проценту выигрыша с осторожностью",
+				"overview-header": "Обзор"
+			},
+			"deck-summary": {
+				"created-short": "Создано {{value}}",
+				"few-games-tooltip": "Меньше {{value}} игр, поэтому данные не являются полностью надежными",
+				"games-many": "Игр: {{value}}",
+				"games-one": "1 игра"
+			},
+			"deckbuilder": {
+				"average-cost": "Средняя стоимость",
+				"cards-to-go": "{{value}} карт осталось",
+				"craft-cost-tooltip": "Нет в коллекции: сколько пыли нужно для создания одной копии",
+				"deck-complete": "Колода собрана",
+				"drafts-continue": "Начнём",
+				"drafts-delete": "Удалить этот черновик",
+				"drafts-title": "Ваши черновики",
+				"dust-to-craft": "Пыль для создания",
+				"format-label": "Формат",
+				"issue-too-many-cards": "Лишние карты: {{value}}",
+				"issue-too-many-copies": "Слишком много копий {{value}}",
+				"owned-only": "Только из коллекции",
+				"owned-only-tooltip": "Показываются только карты, которыми вы владеете",
+				"rename-tooltip": "Переименовать колоду"
+			},
+			"ladder-stats": {
+				"cell-tooltip": "{{games}} игр",
+				"matrix-title": "Процент побед по противникам",
+				"turn-order-all": "С Монеткой и без"
+			},
+			"matchup-info": {
+				"opponent-header": "Противник",
+				"title": "Матчапы"
+			},
+			"stats": {
+				"games": "Игры",
+				"going-first": "Без монетки",
+				"on-the-coin": "С Монеткой",
+				"time-played": "Наигранное время"
 			}
 		},
 		"duels": {
@@ -187,7 +429,13 @@
 		},
 		"lottery": {
 			"hide-account-name": "Скрыть имя аккаунта",
-			"hide-account-name-tooltip": "Скрыть имя аккаунта в окне лотереи"
+			"hide-account-name-tooltip": "Скрыть имя аккаунта в окне лотереи",
+			"lottery": {
+				"stats": {
+					"aberrationsPlayed-label": "Разыграно аберраций",
+					"aberrationsPlayed-tooltip": "Разыгрывайте аберрации, чтобы получать {{pointsGained}} очков за каждую из них"
+				}
+			}
 		},
 		"premium": {
 			"billing": {
@@ -246,20 +494,36 @@
 				"watch-replay-in-game-button": "В игре",
 				"watch-replay-in-game-button-tooltip": "Смотреть повтор в игре (Hearthstone должен быть запущен, мод Replay Viewer установлен)",
 				"played-on-mobile": "Сыграно на мобильном"
+			},
+			"class-icon-toggle": {
+				"class-icons": "Иконки классов",
+				"hero-portraits": "Портреты героев"
+			},
+			"list": {
+				"day-summary-rating": "Изменение рейтинга за {{games}} игр за этот день",
+				"day-summary-record": "Победы и поражения за {{games}} игр за этот день"
 			}
 		},
 		"tavern-brawl": {
 			"category": {
 				"overview": "Обзор",
 				"personal-decks": "Личные колоды"
-			}
+			},
+			"average-mark-tooltip": "Отметка показывает средний процент побед пользователей Firestone в этой потасовке ({{value}}%).",
+			"average-winrate": "Средний процент побед",
+			"buildable": "У вас есть карты, чтобы собрать одну из лучших колод",
+			"copy-deck": "Копировать колоду",
+			"few-games": "Мало игр",
+			"games": "Игры",
+			"started": "Начато",
+			"top-decks": "Лучшие колоды"
 		},
 		"tray": {
 			"log-in": "Войти",
 			"log-out": "Выйти ({{username}})",
 			"main-window-requires-premium": "Главное окно (нужен Премиум)",
 			"open-log-folder": "Открыть папку логов",
-			"premium-required-tooltip": "Firestone — требуется аккаунт Премиум. Войди через меню.",
+			"premium-required-tooltip": "Firestone — требуется аккаунт Премиум. Войдите через меню.",
 			"settings-requires-premium": "Настройки (нужен Премиум)"
 		},
 		"updates": {
@@ -274,7 +538,28 @@
 		"cards": {
 			"back-to-assemble": "Все карты сборки",
 			"back-to-discover": "Все карты раскопки",
-			"stats": "Статистика"
+			"stats": "Статистика",
+			"assemble-base-header": "Базовые существа — все {{value}}",
+			"assemble-left-part": "Левая часть",
+			"assemble-right-part": "Правая часть",
+			"assemble-seen-tooltip": "Частота появления существа среди базовых вариантов",
+			"assemble-show-all": "Показать все {{value}} существ",
+			"assemble-show-less": "Показать меньше",
+			"class-filter-placeholder": "Класс",
+			"class-header": "Класс",
+			"discover-filters": {
+				"all-costs": "Все стоимости",
+				"all-formats": "Все",
+				"all-rarities": "Все редкости",
+				"cost": "{{value}} маны",
+				"rarity-common": "Обычная",
+				"rarity-epic": "Эпическая",
+				"rarity-legendary": "Легендарная",
+				"rarity-rare": "Редкая",
+				"standard-only": "Только стандарт"
+			},
+			"no-card-matches": "Нет совпадений карт по этим фильтрам",
+			"search-card-placeholder": "Поиск карты…"
 		},
 		"feature-spotlights": {
 			"cardTooltipUseCanvasFallback": {
@@ -315,9 +600,9 @@
 				"base": "База",
 				"before": "До",
 				"bottom-taken": "Взята нижняя половина",
-				"choice-tag": "Выбор · {{kind}}",
+				"choice-tag": "Выбор - {{kind}}",
 				"decided": "Решение за {{seconds}} с",
-				"deck-change": "Колода {{before}} → {{after}} · {{cost}} маны",
+				"deck-change": "Колода {{before}} → {{after}} - {{cost}} маны",
 				"drawn": "Взято",
 				"end-of-game": "Конец игры",
 				"forged": "Выковано",
@@ -343,7 +628,7 @@
 				"other-option": "Другой вариант",
 				"picked": "Выбрано",
 				"picked-option": "Выбранный вариант",
-				"progress": "Шаг {{position}} из {{count}} · {{elapsed}} / {{total}}",
+				"progress": "Шаг {{position}} из {{count}} - {{elapsed}} / {{total}}",
 				"restart": "Заново с муллигана",
 				"result-label": "Результат",
 				"result": {
@@ -361,7 +646,7 @@
 				},
 				"top-taken": "Взята верхняя половина",
 				"turn": "Ход {{turn}}",
-				"turn-source": "Ход {{turn}} · {{source}}",
+				"turn-source": "Ход {{turn}} - {{source}}",
 				"watch-key-moments": "Смотреть ключевые моменты ({{count}})",
 				"you-forged": "Вы выковали карту",
 				"you-offered": "Вам предложили",
@@ -436,7 +721,7 @@
 				"lobby": "Лобби",
 				"minutes": "{{n}} мин",
 				"mode": "Режим",
-				"mode-solo": "Поля сражений · соло",
+				"mode-solo": "Поля сражений - Соло",
 				"next": "Дальше:",
 				"offer-from": "{{title}} от {{source}}",
 				"other-players": "Остальные игроки",
@@ -556,7 +841,7 @@
 				"label": "Готовим повтор",
 				"parsing": "Читаем повтор",
 				"preparing": "Подготовка повтора",
-				"progress": "Готовим повтор · ход {{turn}} из {{total}}"
+				"progress": "Подготовка вашего повтора - ход {{turn}} из {{total}}"
 			},
 			"minion": {
 				"ability-available": "Доступно",
@@ -575,7 +860,7 @@
 			},
 			"stage": {
 				"cast": "Что разыгрывается",
-				"deck-title": "{{name}} · Колода",
+				"deck-title": "{{name}} - Колода",
 				"enchantments": "Чары",
 				"keyword": {
 					"colossal": "Гигант",
@@ -598,7 +883,7 @@
 				"hint": "Нажмите на строку, чтобы перейти к ней",
 				"key-moments": "Ключевые моменты",
 				"title": "События",
-				"turn-title": "Ход {{turn}} · {{side}}"
+				"turn-title": "Ход {{turn}} - {{side}}"
 			},
 			"story": {
 				"a-card": "карта",
@@ -670,6 +955,18 @@
 				"ok": "Понятно",
 				"previous": "Смахните вправо, чтобы вернуться",
 				"title": "Смахивайте, чтобы листать повтор"
+			}
+		},
+		"global": {
+			"controls": {
+				"multiselect-remove": "Удалить"
+			},
+			"redesign": {
+				"locked-tooltip": "Премиум функция: подпишитесь, чтобы разблокировать её",
+				"low-sample": "Мало партий",
+				"low-sample-tooltip": "Статистика основана на небольшом числе партий, поэтому её стоит воспринимать как ориентир.",
+				"other": "Другое",
+				"placement-bar-tooltip": "Место {{place}}: {{value}}% игр"
 			}
 		}
 	},
@@ -983,11 +1280,28 @@
 		"void-cthun-dh": "Бездна К'Тун Охотник на демонов",
 		"yogg-paladin": "Йогг-Сарон Паладин",
 		"yshaarj-warrior": "И'Шарадж Воин",
-		"zee-cthun-shaman": "Zee К'Тун Шаман"
+		"zee-cthun-shaman": "Zee К'Тун Шаман",
+		"ayaya-harold-rogue": "Разбойник Аяя Гарольд",
+		"bbb-vyranoth-dk": "Рыцарь смерти «Кровь» с Виранот",
+		"bfu-vyranoth-dk": "Рыцарь смерти BFU с Виранот",
+		"bu-nzoth-dk": "Рыцарь смерти BU с Н’Зотом",
+		"deathrattle-druid": "Друид на предсмертных хрипах",
+		"ff-stego-herenn-dk": "Рыцарь смерти FF Стего Херен",
+		"harold-blood-dk": "Рыцарь смерти «Кровь» с Гарольдом",
+		"loh-cky-druid": "Друид Loh CKY",
+		"nzoth-dh": "Охотник на демонов с Н’Зотом",
+		"nzoth-paladin": "Паладин с Н’Зотом",
+		"unholy-nzoth-dk": "Рыцарь смерти «Нечестивость» с Н’Зотом",
+		"uuu-nzoth-handbuff-dk": "Рыцарь смерти «Нечестивость» с Н’Зотом и усилением карт в руке",
+		"yogg-priest": "Жрец с Йоггом",
+		"yogg-warlock": "Чернокнижник с Йоггом",
+		"yogg-warrior": "Воин с Йоггом"
 	},
 	"battlegrounds": {
 		"battle": {
-			"odds-banner-label": "Шансы в бою"
+			"odds-banner-label": "Шансы в бою",
+			"waiting-for-boards": "Симуляция следующего боя…",
+			"waiting-for-next-board": "Шансы на исход боя появятся, когда станет известен стол следующего противника"
 		},
 		"in-game": {
 			"action-count": {
@@ -1070,17 +1384,25 @@
 				"turns-open": "{{min}}–{{max}}",
 				"turns-plus": "{{min}}+",
 				"uses-left": "осталось использований: {{value}}",
-				"wiki-link": "Hearthstone Wiki — Тёмный дар",
-				"wiki-source": "Источник:"
+				"wiki-link": "Вики Hearthstone — Тёмный дар",
+				"wiki-source": "Источник:",
+				"expired-folded": "{{value}} даров больше не предлагается",
+				"group-last-chance": "Последний шанс",
+				"group-later": "Появится позже",
+				"group-open": "Доступно сейчас",
+				"timings": "Моменты использования"
 			},
 			"minions-list": {
 				"compositions": {
 					"recommended-cards-header": "Рекомендуемые карты",
-					"recommended-cards-header-tooltip": "Карты, которые очень рекомендуется иметь в композиции, даже если она жизнеспособна и без них"
+					"recommended-cards-header-tooltip": "Карты, которые очень рекомендуется иметь в композиции, даже если она жизнеспособна и без них",
+					"timewarped-header": "Искажённые временем карты",
+					"timewarped-header-tooltip": "Редкие Искажённые временем карты, которые сильно улучшают состав, если вам удастся их получить"
 				},
 				"hide-all-mechanics-tooltip": "Сворачивает вкладку «Сила», оставляя только основные ключевые слова",
 				"show-all-mechanics-tooltip": "Разворачивает вкладку «Сила», показывая все поддерживаемые ключевые слова",
-				"tier-category-tooltip": "Показать все карты {{value}} таверны. Правый клик подсветит все карты {{value}} таверны в таверне."
+				"tier-category-tooltip": "Показать все карты {{value}} таверны. Правый клик подсветит все карты {{value}} таверны в таверне.",
+				"card-count": "{{value}} карт"
 			},
 			"timewarped": {
 				"data-points-header": "Точки данных",
@@ -1092,6 +1414,23 @@
 				"placement-header": "Место",
 				"placement-header-tooltip": "Среднее итоговое место игроков из топ {{value}}%, которые выбрали эту карту",
 				"tier-header": "Тир"
+			},
+			"opponents": {
+				"last-fight-tooltip": "Ход {{turn}} против {{hero}}: {{damage}} урона",
+				"last-fights-title": "Последние бои",
+				"last-opponent-tag": "Последний противник",
+				"leaderboard-list-title": "Лобби",
+				"mmr-unit": "MMR",
+				"mmr-unknown-tooltip": "MMR неизвестен: этот игрок не найден в публичном рейтинге",
+				"turn-short": "У{{value}}",
+				"win-streak": "Серия из {{value}} побед"
+			},
+			"trinkets": {
+				"avg-place": "Место",
+				"bracket-all": "Все игроки",
+				"bracket-top-25": "Топ 25% игроков",
+				"picked": "Выбран",
+				"stats-for": "Статистика для {{value}}. Наведите на число, чтобы увидеть {{other}}."
 			}
 		},
 		"sim": {
@@ -1132,7 +1471,33 @@
 			"whelp-health-buff": "Усиление здоровья дракончиков",
 			"whelp-health-buff-tooltip": "Дополнительное здоровье ваших дракончиков",
 			"cards-discarded-this-game": "Карты, сброшенные в этой игре",
-			"cards-discarded-this-game-tooltip": "Сколько карт ты сбросил в этой игре"
+			"cards-discarded-this-game-tooltip": "Сколько карт ты сбросил в этой игре",
+			"add-and-pick-next": "Добавить и выбрать следующее",
+			"add-button": "Добавить",
+			"add-enchantment-placeholder": "Добавить чары...",
+			"add-minion-title": "Добавить существо",
+			"enchantment-search-placeholder": "Найти чары...",
+			"enchantments-all": "Все",
+			"enchantments-none": "Нет чар",
+			"enchantments-set": "Набор:",
+			"enchantments-title": "Чары",
+			"keywords-title": "Ключевые слова",
+			"minion-duplicate": "Создать копию",
+			"minion-edit": "Изменить",
+			"minion-move": "Переместить на стол напарника",
+			"minion-remove": "Удалить",
+			"mode-duos": "Дуо",
+			"mode-solo": "Соло",
+			"out-of-date": "Устарело",
+			"select-a-hero": "Выбрать героя",
+			"select-a-hero-power": "Выберите силу героя",
+			"select-a-quest-reward": "Выберите награду за задание",
+			"select-a-trinket": "Выберите аксессуар",
+			"shared-health": "Общий запас здоровья",
+			"stored-value-1": "Значение 1",
+			"stored-value-2": "Значение 2",
+			"stored-values-title": "Сохраненные значения",
+			"swap-teammate": "Поменять"
 		},
 		"hero-selection": {
 			"recap": {
@@ -1161,7 +1526,26 @@
 			"avg-position-details-tooltip-estimated-position": "Ожидаемое место",
 			"avg-position-details-tooltip-hero-average": "Среднее героя",
 			"avg-position-details-tooltip-lobby-tribes": "Типы существ в этом лобби",
-			"pick-rate-label": "Частота выбора:"
+			"pick-rate-label": "Частота выбора:",
+			"best-timings-title": "Лучшие моменты использования",
+			"card-avg-place": "Место",
+			"card-pick-rate": "Частота выбора",
+			"card-your-games": "Ваши игры",
+			"placements-title": "Места",
+			"you-value": "Вы: {{value}}"
+		},
+		"banned-tribes": {
+			"title-available": "Типы существ в лобби",
+			"title-banned": "Не представленные типы существ"
+		},
+		"board": {
+			"final-board": "Финальный стол",
+			"seen-one-turn-ago": "Стол ход назад"
+		},
+		"post-match-stats": {
+			"damage-dealt": "нанесенный",
+			"damage-legend": "Урон в этой игре:",
+			"damage-taken": "полученный"
 		}
 	},
 	"bgs-comp": {
@@ -1252,12 +1636,18 @@
 		"murloc_end_of_turn": "Мурлок конца хода",
 		"quilboar_gem_spam": "Свинобраз на самоцветах",
 		"undead_apm": "APM Нежить",
-		"undead_eternal_knight": "Вечный рыцарь Нежить"
+		"undead_eternal_knight": "Вечный рыцарь Нежить",
+		"aberration_ooze": "Аберрации со слизнями",
+		"beast_goldrinn's_blessing": "Звери с благословением Голдринна",
+		"demon_shop_buff": "Демоны, усиливающие таверну",
+		"dragon_end_of_turn": "Драконы с эффектами в конце хода",
+		"elemental_bonus_keyword": "Элементали с бонусным ключевым словом",
+		"elemental_deathrattle": "Элементали с предсмертными хрипами",
+		"mech_divine_shield": "Механизмы с божественным щитом",
+		"murloc_spell": "Мурлоки с заклинаниями",
+		"quilboar_bonus_keyword": "Свинобразы с дополнительными ключевыми словами"
 	},
 	"counters": {
-		"ancestral-automaton": {
-			"player": "Вы призвали {{value}} Древних автоматонов в этой игре"
-		},
 		"animal-companion-aura": {
 			"opponent": "Карты «Спутник» призывают зверей стоимостью ({{value}})",
 			"player": "Карты «Спутник» призывают зверей стоимостью ({{value}})"
@@ -1356,7 +1746,7 @@
 		},
 		"grouped": {
 			"opponent": "Противник",
-			"player": "Игрок",
+			"player": "Вы",
 			"title": "Счётчики"
 		},
 		"herald": {
@@ -1555,7 +1945,17 @@
 					"both": "Оба",
 					"community": "Сообщество",
 					"personal": "Ваши"
-				}
+				},
+				"chip-format": "Формат",
+				"chip-opponent": "Противник",
+				"chip-period": "Период",
+				"chip-rank": "Ранг",
+				"chip-turn": "Ход",
+				"loading": "Загрузка данных муллигана…"
+			},
+			"lobby": {
+				"tab-cards": "Карты",
+				"tab-mulligan": "Муллиган"
 			}
 		},
 		"prepared-tooltip": "Эта карта подготовлена на {{value}} маны",
@@ -1566,7 +1966,8 @@
 		"unknown-mechanics-card": "Неизвестная карта {{mechanics}}",
 		"zones": {
 			"current-effects": "Текущие эффекты",
-			"void": "Бездна"
+			"void": "Бездна",
+			"legendary-bucket": "Набор — {{cardName}}"
 		},
 		"created-by-label": "Источник",
 		"drawn-by-label": "Взято от",
@@ -1579,7 +1980,11 @@
 		"card-tooltip-assemble-pick-rate": "Частота выбора",
 		"card-tooltip-assemble-sort-by": "Сортировка",
 		"gift-reborn-from": "Перерождение из <br/> {{value}}",
-		"assembled-card": "Собрано: {{value}}"
+		"assembled-card": "Собрано: {{value}}",
+		"gift-created-by-unknown": "Создано другой картой",
+		"unknown-card-drawn": "Взята на ходу {{value}}",
+		"unknown-card-kept": "Оставлена в стартовой руке",
+		"unknown-cards-count": "{{value}} неизвестных карт"
 	},
 	"ftue": {
 		"experience": {
@@ -1626,19 +2031,26 @@
 			},
 			"title": "Что делает Firestone"
 		},
-		"setup-intro": "Эта короткая настройка позволит подогнать приложение под вас до начала игры.",
+		"setup-intro": "Настройте приложение за несколько шагов, прежде чем начать.",
 		"subtitle-2": "У него две основные части: игровые оверлеи с живой информацией для лучших решений и приложение на рабочем столе со статистикой всех игр, коллекцией карт и не только."
 	},
 	"global": {
 		"mechanics": {
 			"interactable_object": "Активация",
-			"cards_discarded_this_game": "Сброс"
+			"cards_discarded_this_game": "Сброс",
+			"bacon_elemental_invocation": "Воззвание к стихиям",
+			"bacon_mission": "Цель",
+			"bacon_old_god": "Божество",
+			"keyword_resilient": "Стойкость"
 		},
 		"set": {
 			"azeroths_most_wanted": "Главные разыскиваемые Азерота",
 			"day_of_rebirth": "День перерождения",
 			"echoes_of_the_infinite": "Эхо Бесконечности",
 			"restoration_of_azeroth": "Исцеление Азерота"
+		},
+		"hs-terms": {
+			"resilient": "Стойкость"
 		}
 	},
 	"settings": {
@@ -1651,7 +2063,9 @@
 		"battlegrounds": {
 			"general": {
 				"show-timewarped-stats-label": "Показывать статистику искажённых временем",
-				"show-timewarped-stats-tooltip": "Показывать среднее место для предлагаемых искажённых временем карт."
+				"show-timewarped-stats-tooltip": "Показывать среднее место для предлагаемых искажённых временем карт.",
+				"trinket-stats-bracket-label": "Группа для статистики аксессуаров",
+				"trinket-stats-bracket-tooltip": "Выберите, игроки какой группы учитываются в статистике магазина аксессуаров. Наведите курсор на значение во время игры, чтобы увидеть статистику другой группы."
 			},
 			"overlay": {
 				"actions-counter": {
@@ -1660,7 +2074,7 @@
 					"title": "Счётчик APM"
 				},
 				"always-show-tavern-tier-label": "Всегда показывать уровень таверны",
-				"always-show-tavern-tier-tooltip": "Показывать текущий уровень таверны каждого игрока рядом с портретом в таблице лидеров Полей сражений.",
+				"always-show-tavern-tier-tooltip": "Показывает текущий уровень таверны рядом с портретом каждого игрока в таблице лидеров Полей сражений, а также уровень и основной тип существ в списке лобби.",
 				"counter-deep-blue": "Глубокий блюз",
 				"counter-deep-blue-tooltip": "Показывать текущее усиление ваших карт «Глубокий блюз»",
 				"counter-fodder-refresh-label": "Обновления пушечного мяса",
@@ -1702,8 +2116,12 @@
 				"quest-stats-frame-size-label": "Размер виджета заданий",
 				"quest-stats-size-label": "Размер статистики заданий",
 				"tavern-stats-label": "Статистика таверны при наведении",
-				"tavern-stats-tooltip": "При наведении на кнопку улучшения таверны показывает рекомендуемые кривые вашего героя и момент, когда игроки обычно выходят на следующий уровень."
-			}
+				"tavern-stats-tooltip": "При наведении на кнопку улучшения таверны показывает рекомендуемые кривые вашего героя и момент, когда игроки обычно выходят на следующий уровень.",
+				"leaderboard-as-list-label": "Информация из таблицы лидеров в отдельном списке",
+				"leaderboard-as-list-tooltip": "Показывает имена игроков, MMR и уровни таверны в отдельном списке, который можно переместить в любое место экрана, вместо отображения под портретами героев.",
+				"leaderboard-list-size-label": "Размер списка лидеров"
+			},
+			"use-new-tribe-icons-label": "Использовать новые значки типов существ"
 		},
 		"decktracker": {
 			"global": {
@@ -1746,8 +2164,7 @@
 			},
 			"opponent-deck": {
 				"counters": {
-					"ancestral-automaton-label": "Древний автоматон",
-					"ancestral-automaton-tooltip": "Показывать, сколько раз противник призвал Древнего автоматона",
+					"ancestral-automaton-label": "{{cardName}}",
 					"bashana-label": "Башана",
 					"bashana-tooltip": "Показывать, сколько маны ещё осталось разыграть из древней Башаны",
 					"flesh-giant-tooltip": "Показывать, сколько раз здоровье героя противника менялось во время его ходов, если он играет за {{classes}}",
@@ -1771,7 +2188,12 @@
 				"sequence-info-tooltip": "Для карт, которые создают несколько разных карт в руке противника, показывать индикатор, чтобы различать их",
 				"width-title": "Ширина",
 				"extra-info-label": "Метка дополнительных сведений",
-				"extra-info-tooltip": "Показывает метку на картах в руке противника, когда известны дополнительные сведения, например снижение стоимости"
+				"extra-info-tooltip": "Показывает метку на картах в руке противника, когда известны дополнительные сведения, например снижение стоимости",
+				"legendary-buckets-collapsed": "Свернуто",
+				"legendary-buckets-expanded": "Развернуто",
+				"legendary-buckets-label": "Наборы легендарных карт Арены",
+				"legendary-buckets-off": "Выкл.",
+				"legendary-buckets-tooltip": "На Арене и Подпольной Арене показывает предполагаемый набор легендарных карт в колоде соперника. Заголовок виден даже в свёрнутом виде, поэтому список можно открыть во время партии."
 			},
 			"your-deck": {
 				"counters": {
@@ -1872,7 +2294,6 @@
 					"nzoth-dreams-end-tooltip": "Когда Н'Зот, Конец Сна в руке или в колоде, показывает, сколько существ с предсмертным хрипом вы призвали, и его текущую стоимость",
 					"yshaarj-titan-bane-label": "И'Шарадж, Погибель титанов",
 					"yshaarj-titan-bane-tooltip": "Когда И'Шарадж, Погибель титанов в руке или в колоде, показывает, сколько маны ещё нужно потратить на существ",
-					"ancestral-automaton-tooltip": "Показывать, сколько раз вы призвали «Механизм предков»",
 					"crash-of-thunder-label": "Удар грома",
 					"crash-of-thunder-tooltip": "Если «Удар грома» в руке или в колоде, показывать, сколько заклинаний природы вы разыграли на этом ходу",
 					"cthun-cost-label": "Стоимость К'Туна",
@@ -1891,10 +2312,10 @@
 		},
 		"general": {
 			"account": {
-				"intro": "Привяжите аккаунт Battle.net к текущему входу Overwolf Firestone, чтобы входить через Battle.net и сохранять ту же историю игр.",
-				"intro-battlenet": "Вы вошли через Battle.net. Привяжите существующий аккаунт Overwolf, чтобы перенести историю матчей в этот вход.",
-				"intro-battlenet-linked": "Этот вход Battle.net привязан к аккаунту Overwolf Firestone. Отвяжите, чтобы использовать каждый вход отдельно.",
-				"intro-battlenet-linked-overwolf": "Этот вход Battle.net привязан к аккаунту Overwolf, чтобы видеть ту историю матчей. Отвяжите Overwolf, чтобы использовать каждый вход отдельно.",
+				"intro": "Привяжите аккаунт Battle.net к вашему существующему аккаунту Firestone Overwolf, чтобы войти через Battle.net и сохранить ту же историю игр.",
+				"intro-battlenet": "Вы вошли через Battle.net. Привяжите существующий аккаунт Overwolf, чтобы перенести историю матчей в этот аккаунт.",
+				"intro-battlenet-linked": "Этот вход Battle.net привязан к вашему аккаунту Firestone Overwolf. Отвяжите, чтобы использовать каждый вход отдельно.",
+				"intro-battlenet-linked-overwolf": "Этот аккаунт Battle.net связан с аккаунтом Overwolf. Отвяжите Overwolf, чтобы использовать аккаунты по отдельности.",
 				"intro-signed-out": "Войдите, чтобы синхронизировать историю игр. Другие способы входа можно привязать позже.",
 				"link-battlenet-button": "Привязать",
 				"link-battlenet-label": "Battle.net",
@@ -1910,10 +2331,10 @@
 				"not-signed-in": "Вы не вошли в аккаунт.",
 				"perks-history-detail": "Игры, не привязанные к аккаунту, удаляются примерно через год.",
 				"perks-history-title": "История матчей навсегда",
-				"perks-intro": "Вход бесплатный. Он просто делает Firestone удобнее для вас.",
+				"perks-intro": "С бесплатным аккаунтом вы получаете:",
 				"perks-lottery-detail": "Шанс выиграть подписку Premium на 2 месяца в конце каждых двух недель.",
 				"perks-lottery-title": "Участвовать в лотерее",
-				"perks-replays-detail": "Без учётной записи файлы повторов удаляются через 60 дней, а через год — если вы вошли (у пользователей Premium они хранятся всегда).",
+				"perks-replays-detail": "Без аккаунта повторы удаляются через 60 дней, а при входе в аккаунт — через год. Повторы подписчиков Премиум хранятся бессрочно.",
 				"perks-replays-title": "Храните повторы дольше",
 				"perks-sync-detail": "Получите полную историю матчей и статистику после переустановки или смены компьютера.",
 				"perks-sync-title": "Сохраните данные",
@@ -1954,7 +2375,8 @@
 				"unlink-generic-label": "Учётная запись",
 				"unlink-provider-button": "Отвязать",
 				"unlink-provider-confirmation": "Вы уверены?",
-				"unlink-provider-tooltip": "Уберите {{provider}} как способ входа в эту учётную запись Firestone."
+				"unlink-provider-tooltip": "Уберите {{provider}} как способ входа в эту учётную запись Firestone.",
+				"link-provider-failed": "Не удалось начать привязку. Попробуйте позже."
 			},
 			"addons": {
 				"empty": "Дополнения не найдены. Откройте папку и положите туда пакет дополнения.",
@@ -1986,7 +2408,41 @@
 						"common-2": "Цвет подсветки",
 						"secondary-text": "Цвет вторичного текста",
 						"text": "Цвет текста",
-						"title": "Цвет заголовка"
+						"title": "Цвет заголовка",
+						"class-deathknight": "Рыцарь смерти",
+						"class-demonhunter": "Охотник на демонов",
+						"class-druid": "Друид",
+						"class-hunter": "Охотник",
+						"class-mage": "Маг",
+						"class-neutral": "Общие",
+						"class-paladin": "Паладин",
+						"class-priest": "Жрец",
+						"class-rogue": "Разбойник",
+						"class-shaman": "Шаман",
+						"class-warlock": "Чернокнижник",
+						"class-warrior": "Воин",
+						"loss": "Поражение",
+						"rarity-common": "Обычная редкость",
+						"rarity-epic": "Эпическая редкость",
+						"rarity-free": "Бесплатная редкость",
+						"rarity-legendary": "Легендарная редкость",
+						"rarity-rare": "Редкая редкость",
+						"result-loss": "Поражение в истории партий",
+						"result-win": "Победа в истории партий",
+						"scale-high": "Масштаб статистики (лучший)",
+						"scale-low": "Масштаб статистики (худший)",
+						"stat-attack": "Атака",
+						"stat-cost": "Цена",
+						"stat-health": "Здоровье",
+						"tie": "Ничья",
+						"tier-a": "Уровень A",
+						"tier-b": "Уровень B",
+						"tier-c": "Уровень C",
+						"tier-d": "Уровень D",
+						"tier-e": "Уровень E",
+						"tier-s": "Уровень S",
+						"win": "Победа",
+						"window-background": "Фон окна"
 					},
 					"custom": "Своя",
 					"customize-button": "Создать свою тему",
@@ -2000,7 +2456,8 @@
 					"firestone-dark": "Firestone Dark",
 					"group": {
 						"battlegrounds": "Цвета Полей сражений",
-						"general": "Цвета"
+						"general": "Цвета",
+						"results": "Цвета результатов"
 					},
 					"import-button": "Импорт из файла",
 					"import-error": "Это не похоже на корректную тему оверлея Firestone.",
@@ -2010,12 +2467,22 @@
 					"save-button": "Сохранить как новую тему",
 					"saved-themes": "Ваши сохранённые темы",
 					"selector-label": "Тема",
-					"title": "Тема оверлея"
+					"title": "Тема",
+					"app-selector-label": "Тема приложения",
+					"battlegrounds-selector-label": "Оверлеи Полей сражений",
+					"brown": "Коричневый",
+					"constructed-selector-label": "Оверлеи Hearthstone, Арены и Наёмников",
+					"follow-app": "То же, что и тема приложения",
+					"magenta": "Пурпурный",
+					"plum": "Сливовый",
+					"results-hint": "Цвета побед, ничьих и поражений, а также значений статистики от худших к лучшим."
 				}
 			},
 			"data": {
 				"import-settings-button-confirmed-label": "Настройки импортированы",
-				"refresh-signed-out": "Чтобы заново скачать полную историю игр с сервера, войдите в учётную запись."
+				"refresh-signed-out": "Чтобы заново скачать полную историю игр с сервера, войдите в учётную запись.",
+				"keep-local-games-label": "Оставлять локальные игры",
+				"keep-local-games-tooltip": "При обновлении сохраняйте игры, которые уже находятся в приложении, но больше не на сервере, например, потому что они были автоматически удалены. Отключите эту опцию, чтобы сохранять только игры, поступающие с сервера, и удалять свои локальные игры."
 			},
 			"discord": {
 				"in-game-details": {
@@ -2047,14 +2514,20 @@
 				"disable-overlay-shared-texture-label": "Отключить быстрый игровой оверлей",
 				"disable-overlay-shared-texture-tooltip": "По умолчанию игровой оверлей передаётся в игру напрямую через видеокарту, что сильно снижает нагрузку на процессор. Включи это, если оверлей не появляется, выглядит неправильно или блокирует клики в игре. Вступит в силу при следующем запуске Hearthstone.",
 				"show-main-window-on-launch-label": "Открывать главное окно при запуске",
-				"show-main-window-on-launch-tooltip": "Если выключено, Firestone запускается в системном трее. Откройте главное окно по значку в трее."
+				"show-main-window-on-launch-tooltip": "Если выключено, Firestone запускается в системном трее. Откройте главное окно по значку в трее.",
+				"startup-launch-action-label": "При запуске Firestone",
+				"startup-launch-action-options": {
+					"battle-net": "Открыть Battle.net",
+					"hearthstone": "Запустите Hearthstone",
+					"off": "Выкл."
+				},
+				"startup-launch-action-tooltip": "Выберите, что открывает Firestone при ручном запуске."
 			},
 			"menu": {
 				"account": "Аккаунт",
 				"addons": "Дополнения",
 				"streamer": "Стример",
-				"hotkeys": "Горячие клавиши",
-				"privacy": "Конфиденциальность"
+				"hotkeys": "Горячие клавиши"
 			},
 			"mods": {
 				"auto-update-all": "Все",
@@ -2159,7 +2632,7 @@
 				"list-size-label": "Размер списка заданий"
 			},
 			"privacy": {
-				"intro": "Выберите, как Firestone и рекламные партнёры используют данные на этом устройстве. Это можно изменить в любой момент.",
+				"intro": "Управляйте тем, как Firestone и его рекламные партнёры используют данные на этом устройстве.",
 				"manage-button": "Управлять",
 				"manage-label": "Конфиденциальность рекламы",
 				"manage-tooltip": "Открывает настройки конфиденциальности рекламы. Набор параметров зависит от вашего региона.",
@@ -2224,7 +2697,7 @@
 				"fallback-link": "нажмите здесь, чтобы открыть Firestone",
 				"fallback-prefix": "Если ничего не происходит, ",
 				"fallback-suffix": ".",
-				"hint": "Браузер может попросить открыть приложение Firestone — выберите «Разрешить» или «Открыть».",
+				"hint": "Ваш браузер может запросить открытие приложения Firestone — выберите «Разрешить» или «Открыть».",
 				"link-returning": "Возвращаем вас в приложение Firestone. Теперь можно войти через Battle.net.",
 				"link-returning-overwolf": "Возвращаем вас в приложение Firestone. История матчей Overwolf теперь доступна в этом входе Battle.net.",
 				"link-success": "Battle.net привязан!",
@@ -2311,7 +2784,13 @@
 			"link-subtitle-wechat": "Привязать WeChat к учётной записи Firestone",
 			"linking-google": "Переход в Google…",
 			"linking-wechat": "Переход в WeChat…",
-			"privacy-suffix": "."
+			"privacy-suffix": ".",
+			"pitch": {
+				"premium": "Оформите Премиум и пользуйтесь Firestone без ограничений",
+				"replays": "Сохраняйте свои повторы онлайн дольше",
+				"sync": "Следите за статистикой и сохраняйте настройки на разных устройствах и после переустановки",
+				"title": "Войти в Firestone"
+			}
 		},
 		"docs": {
 			"back-label": "Все документы",
@@ -2322,7 +2801,8 @@
 				"twitch-battlegrounds-window": "Настройка захвата окна Полей сражений на стриме",
 				"twitch-connected": "Настройки Twitch в Firestone после подключения аккаунта",
 				"twitch-main-window": "Настройка захвата главного окна Firestone на стриме",
-				"twitch-settings": "Настройки Twitch в Firestone без входа"
+				"twitch-settings": "Настройки Twitch в Firestone без входа",
+				"premium-code-checkout": "Страница оплаты Tebex с полем «Coupon/Gift Card»"
 			},
 			"nav-label": "Документы",
 			"page-subtitle": "Гайды по настройке Firestone, стримингу, модам и публичным API.",
@@ -2365,7 +2845,7 @@
 					"title": "Ресурсы для разработчиков"
 				},
 				"lottery": {
-					"blurb": "Зарабатывайте очки во время игры и получите шанс выиграть Премиум.",
+					"blurb": "Играйте, зарабатывайте очки и получите шанс выиграть подписку Премиум.",
 					"intro": "<p>Лотерея Firestone даёт шанс выиграть 2-месячную подписку Firestone Premium.</p><p>Участвовать можно, держа окно лотереи открытым и видимым во время игры (это также работает, если вы отслеживаете достижения).</p><p>Каждый сезон (сейчас две недели) вы зарабатываете очки за определённые действия в игре — они видны в окне лотереи. Каждое действие даёт очки, которые копятся в течение сезона после каждой игры. В конце сезона двое победителей выбираются случайно среди всех участников с учётом накопленных очков. Чем больше очков, тем выше шанс победить.</p>",
 					"subtitle": "Выиграйте 2-месячную подписку Firestone Premium.",
 					"title": "Лотерея Firestone"
@@ -2407,7 +2887,7 @@
 					"title": "Моды"
 				},
 				"setup": {
-					"blurb": "Настройте Firestone так, чтобы оверлеи и виджеты соответствовали вашему стилю игры.",
+					"blurb": "Настройте параметры Firestone так, чтобы все было настроено именно так, как вы хотите.",
 					"intro": "<p>По настройкам (как мне кажется) довольно легко ориентироваться: функции сгруппированы по меню, а вверху есть поиск.</p>",
 					"sections": {
 						"general": {
@@ -2423,7 +2903,7 @@
 					"title": "Настройка Firestone"
 				},
 				"twitch": {
-					"blurb": "Подключите Firestone к Twitch и захватывайте оверлеи на стриме.",
+					"blurb": "Подключите Firestone к Twitch, чтобы дать зрителям доступ к функциям, похожим на те, что доступны в игре.",
 					"sections": {
 						"capturing-main-and-battlegrounds": {
 							"intro": "<p><em>Если вам нужно только стримить геймплей, этот раздел можно пропустить.</em></p><p>У Firestone есть два главных окна для показа статистики зрителям — одно для Полей сражений со статистикой текущей игры и одно со всей статистикой прошлых игр. По умолчанию главное окно Firestone и окно Полей сражений не являются оверлеями. Их можно вынести за пределы игровой области, но тогда они не попадут на стрим.</p><p>Чтобы захватить их, есть два варианта:</p><ul><li>перенести на второй экран и захватывать весь экран</li><li>включить две опции «оверлей» ниже. Окна привяжутся к игровому экрану (вынести их уже нельзя), и OBS сможет захватывать их автоматически (изменение этих опций может один раз закрыть и снова открыть Firestone):</li></ul>",
@@ -2450,13 +2930,20 @@
 					},
 					"subtitle": "Показывайте список колоды и оверлеи карт зрителям на Twitch.",
 					"title": "Настройка расширения Twitch"
+				},
+				"premium-code": {
+					"blurb": "Активируйте код Премиум для месячной подписки на Tebex.",
+					"intro": "<p>Чтобы активировать код Премиум для Firestone:</p><ul><li>Откройте страницу Премиум:<ul><li>В приложении нажмите «Премиум» (значок золотого сердца) в левом нижнем углу главного окна или кнопку перехода на Премиум вверху.</li><li>На сайте нажмите «Премиум» вверху страницы.</li></ul></li><li>Выберите месячную подписку Премиум на Tebex.</li><li>На странице Tebex введите полученный код в поле «Coupon/Gift Card».</li></ul>",
+					"multiple-uses": "<p>Некоторые коды можно использовать повторно несколько месяцев подряд.</p>",
+					"subtitle": "Чтобы активировать код Премиум для Firestone, откройте страницу Премиум, выберите месячную подписку на Tebex и введите код в поле «Coupon/Gift Card».",
+					"title": "Как активировать Премиум-код"
 				}
 			},
 			"permalink-aria": "Ссылка на этот раздел",
 			"toc-title": "На этой странице"
 		},
 		"downloads": {
-			"document-title": "Скачать Firestone — www.firestoneapp.com",
+			"document-title": "Скачать Firestone - www.firestoneapp.com",
 			"editions-label": "Доступные издания",
 			"features": {
 				"battlegrounds": {
@@ -2467,39 +2954,39 @@
 				},
 				"collection": {
 					"alt": "Обзор коллекции с прогрессом завершения каждого набора Hearthstone",
-					"blurb": "Просматривайте всю коллекцию, сразу видьте завершение наборов и отслеживайте комплекты, pity timer и лишние копии.",
+					"blurb": "Просматривайте коллекцию и подробный прогресс по наборам, следите за комплектами и числом комплектов до гарантированной награды.",
 					"caption": "Обзор коллекции по наборам",
 					"title": "Трекер коллекции"
 				},
 				"deck-tracker": {
 					"alt": "Стол Hearthstone с оверлеями трекера колоды Firestone с обеих сторон",
-					"blurb": "Видьте, что осталось в колоде, руке, на столе и на кладбище — плюс карты противника, помощник секретов и счётчики — во время игры.",
+					"blurb": "Во время игры проверяйте, что осталось в колоде, руке, на столе и на кладбище. Также доступны карты соперника, подсказки по секретам и счётчики.",
 					"caption": "Игровой трекер колоды и оверлеи",
 					"title": "Трекер колоды"
 				},
-				"lead": "Приложение работает бесплатно. Почти все функции доступны без подписки, а премиум снимает все ограничения.",
+				"lead": "Firestone полностью доступно бесплатно. Вы получаете все функции и статистику, хотя некоторые оверлеи включают ежедневный или еженедельный лимит без подписки Premium.",
 				"mods": {
 					"alt": "Настройки модов Firestone со списком модов сообщества и переключателями",
-					"blurb": "Включайте моды сообщества в Настройках — автозаглушение, автодополнение колоды, правки коллекции и другое — одним переключателем каждый.",
+					"blurb": "Включайте моды сообщества в Настройках — автозаглушение, автодополнение колоды, правки коллекции и многое другое — одним переключателем каждый.",
 					"caption": "Встроенный менеджер модов",
 					"title": "Моды"
 				},
 				"overlays": {
 					"alt": "Оверлей открытия со статистикой влияния взятия на каждой предложенной карте",
-					"blurb": "Гайды открытия и муллигана с ежедневным бесплатным лимитом, чтобы цифры были под рукой в важный момент.",
+					"blurb": "Подсказки для раскопок и стартовой руки с бесплатным дневным лимитом.",
 					"caption": "Оверлей открытия со статистикой влияния взятия",
 					"title": "Игровые оверлеи"
 				},
 				"related-cards": {
 					"alt": "Трекер колоды со связанными картами при наведении на карту в списке",
-					"blurb": "Наведите на карту в трекере, чтобы увидеть карты, которые она создаёт или с которыми связана, прямо рядом со списком.",
+					"blurb": "Наведите курсор на карту в вашем трекере, чтобы увидеть карты, которые она генерирует или с которыми связана.",
 					"caption": "Связанные карты при наведении",
 					"title": "Связанные карты"
 				},
 				"title": "Что вы получаете бесплатно"
 			},
 			"hero": {
-				"subtitle": "Трекер колод, оверлеи, коллекция и инструменты Полей сражений — прямо в игре.",
+				"subtitle": "Дек-трекер, оверлеи и инструменты коллекции и Полей сражений прямо в игре.",
 				"title": "Следите за каждой игрой в Hearthstone — бесплатно",
 				"badge": "Самая стабильная версия",
 				"cta": "Скачать Firestone",
@@ -2507,7 +2994,8 @@
 				"step-2-text": "Откройте игру как обычно.",
 				"step-2-title": "Запустите Hearthstone",
 				"step-3-text": "Firestone начнёт отслеживать игры сам.",
-				"step-3-title": "Играйте"
+				"step-3-title": "Играйте",
+				"platform": "Бесплатно - Windows PC - Устанавливается через Overwolf"
 			},
 			"lightbox": {
 				"close": "Закрыть изображение в полном размере",
@@ -2522,17 +3010,17 @@
 			},
 			"premium": {
 				"cta": "Смотреть Премиум",
-				"lead": "Премиум открывает безлимитные оверлеи открытия и муллигана, полную аналитику меты и дополнительные возможности Полей сражений.",
+				"lead": "Премиум открывает неограниченные оверлеи Раскопки и Муллигана, полную аналитику меты и статистику Полей сражений в игре.",
 				"title": "Хотите безлимитные оверлеи и более глубокую статистику?"
 			},
 			"standalone": {
 				"badge": "Закрытая бета",
-				"blurb": "Firestone без Overwolf. Пока в закрытой бете.",
+				"blurb": "Попробуйте отдельную версию Firestone. Пока она доступна в закрытой бете.",
 				"cta": "Скачать Standalone",
 				"discord-cta": "Спросите нас в Discord",
 				"discord-lead": "Хотите ранний доступ?",
 				"title": "Standalone",
-				"skip": "Хотите обойтись без Overwolf?"
+				"skip": "Не хотите устанавливать Overwolf?"
 			},
 			"social-proof": {
 				"carousel": {
@@ -2576,7 +3064,7 @@
 						"portrait-alt": "Портрет Slyders"
 					}
 				},
-				"lead": "Чемпионы мира, победители Masters Tour и игроки с вершин рейтинга играют с Firestone — в том числе чемпион мира 2026, OTGxhh.",
+				"lead": "Чемпионы мира, победители Masters Tour и игроки с вершин рейтинга играют с Firestone — включая чемпиона мира 2026, OTGxhh.",
 				"title": "Им пользуются чемпионы",
 				"titles": {
 					"bg-eu-number-one": "Неоднократный №1 Полей сражений ЕС",
@@ -2585,6 +3073,11 @@
 					"winter-champion": "Зимний чемпион {{year}}",
 					"world-champion": "Чемпион мира {{year}}"
 				}
+			},
+			"phone": {
+				"copied": "Ссылка скопирована",
+				"copy": "Скопировать ссылку для загрузки",
+				"note": "Firestone работает на ПК с Windows одновременно с Hearthstone. Сохраните ссылку, чтобы открыть её на компьютере."
 			}
 		},
 		"faq": {
@@ -2722,7 +3215,7 @@
 		"monitoring": {
 			"simulator": {
 				"chart-label": "Точность",
-				"document-title": "Точность симулятора ПС — Firestone",
+				"document-title": "Точность симулятора Полей сражений — Firestone",
 				"empty-range": "В выбранном диапазоне дат нет данных.",
 				"from": "С",
 				"legend-good": "Точность > 0.5 — хорошо",
@@ -2730,7 +3223,6 @@
 				"legend-very-good": "Точность > 0.8 — очень хорошо",
 				"load-error": "Не удалось загрузить данные точности симулятора.",
 				"loading": "Загрузка данных точности…",
-				"page-lead": "Показывает, как часто симулятор боёв Полей сражений совпадает с реальными исходами со временем.",
 				"page-title": "Точность симулятора ПС",
 				"resolution-daily": "Показаны дневные значения.",
 				"resolution-monthly": "Показаны месячные итоги (выбранный диапазон длиннее 180 дней).",
@@ -2740,6 +3232,41 @@
 				"tooltip-failures": "Ошибки: {{failures}}",
 				"tooltip-games": "Игры: {{games}}",
 				"tooltip-version": "Версия: {{version}}"
+			},
+			"games-played": {
+				"all-total": "Всего",
+				"display-compare": "Сравнить",
+				"display-label": "Показать",
+				"display-stacked": "С накоплением",
+				"display-total": "Всего",
+				"document-title": "Сыгранные партии — Firestone",
+				"empty-range": "В выбранном диапазоне дат нет данных.",
+				"from": "С",
+				"kpi-change": "Изменение по сравнению с 7 днями ранее",
+				"kpi-last-day": "{{unit}}, последний день",
+				"kpi-peak": "Пиковый день",
+				"kpi-total": "Общее за период",
+				"load-error": "Не удалось загрузить данные о сыгранных играх.",
+				"loading": "Загрузка данных игр…",
+				"metric-games": "Игры",
+				"metric-label": "Ось Y",
+				"metric-players": "Игроки",
+				"metric-time": "Наигранное время",
+				"modes-label": "Режимы игры",
+				"page-lead": "Число партий, записанных Firestone за каждый день, с разбивкой по режимам.",
+				"page-title": "Сыграно партий",
+				"regions-label": "Регионы",
+				"resolution-daily": "Показаны дневные значения.",
+				"resolution-monthly": "Показаны месячные итоги (выбранный диапазон длиннее 180 дней).",
+				"resolution-players-average": "Для каждого интервала показано среднее число игроков за день.",
+				"resolution-weekly": "Показаны недельные итоги (выбранный диапазон длиннее 45 дней).",
+				"split-label": "Разбивка по",
+				"split-mode": "Режим игры",
+				"split-region": "Регион",
+				"to": "По",
+				"unit-games": "Игры",
+				"unit-players": "Игроки",
+				"unit-time": "Часы игры"
 			}
 		},
 		"nav": {
@@ -2747,7 +3274,10 @@
 			"downloads": "Загрузки",
 			"home": "Главная Firestone",
 			"language": "Язык",
-			"premium": "Премиум"
+			"premium": "Премиум",
+			"close-menu": "Закрыть меню",
+			"menu": "Меню",
+			"modes": "Режимы игры"
 		},
 		"premium": {
 			"carousel": {
@@ -2761,18 +3291,17 @@
 				"download": "Скачать Firestone",
 				"get": "Получить Firestone"
 			},
-			"document-title": "Firestone Premium — www.firestoneapp.com",
+			"document-title": "Firestone Премиум — www.firestoneapp.com",
 			"free-tier": {
 				"arena": "Арена: {{discovers}} использований открытия в день; {{mulligan}} использований муллигана в день; {{draft}} использование оверлея драфта в неделю",
 				"battlegrounds": "Поля сражений: {{heroSelection}} использований оверлея выбора героя в день; {{quests}} использований заданий в день; {{trinkets}} использований аксессуаров в день; {{timewarped}} использований искажённых временем в день",
 				"constructed": "Рейтинговый режим: {{discovers}} использований оверлея открытия в день; {{mulligan}} использований гайда муллигана в день",
-				"lead": "Firestone остаётся полезным бесплатно. У многих оверлеев есть дневной или недельный лимит; Премиум снимает ограничения для этих гайдов.",
-				"title": "Бесплатно и Премиум",
-				"unlimited": "Премиум снимает эти лимиты для оверлеев выше, чтобы цифры всегда были под рукой в важный момент."
+				"lead": "Firestone полностью функционален бесплатно. Вся статистика доступна, хотя некоторые оверлеи включают дневной или еженедельный лимит без подписки Premium:",
+				"title": "Бесплатно и Премиум"
 			},
 			"hero": {
-				"note": "Оформите подписку здесь с учётной записью Firestone или с экрана Premium в приложении.",
-				"subtitle": "Откройте полный опыт помощника: более глубокая статистика на каждом экране, безлимитные игровые оверлеи, без рекламы и больше способов расти быстрее.",
+				"note": "Подпишитесь здесь или на экране Premium внутри приложения.",
+				"subtitle": "Пользуйтесь функциями Премиум без ограничений, отключите рекламу и поддержите разработчика.",
 				"title": "Firestone Premium"
 			},
 			"lightbox": {
@@ -2830,7 +3359,7 @@
 							"screenshots": {
 								"comp-details": {
 									"alt": "Примеры столов в подробностях композиции",
-									"caption": "Примеры столов для композиции APM пираты"
+									"caption": "Примеры столов для состава свинобразов на основе осквернённых кабанов"
 								}
 							},
 							"text": "Примеры столов в подробностях композиции"
@@ -2838,11 +3367,11 @@
 						"fight-by-fight": {
 							"screenshots": {
 								"chart": {
-									"alt": "График прогноза доли побед по боям на Полях сражений",
-									"caption": "График прогноза доли побед по боям"
+									"alt": "График доли побед по боям на Полях сражений",
+									"caption": "График доли побед по боям"
 								}
 							},
-							"text": "График прогноза доли побед по боям"
+							"text": "График доли побед по боям"
 						},
 						"hero-page-extras": {
 							"screenshots": {
@@ -2860,7 +3389,7 @@
 									"caption": "Оверлей выбора героя с тирами и статистикой"
 								}
 							},
-							"text": "Оверлей выбора героя с тирами и статистикой там, где это важнее всего — на начальном выборе"
+							"text": "Оверлей выбора героя с тирами и статистикой"
 						},
 						"lobby-history": {
 							"screenshots": {
@@ -2892,26 +3421,40 @@
 						"post-match-stats": {
 							"screenshots": {
 								"stats": {
-									"alt": "Статистика после матча Полей сражений: богатая статистика в игре и после матча",
-									"caption": "Богатая статистика в игре и после матча"
+									"alt": "Статистика после матча Полей сражений с вашим финальным столом и общими результатами матча",
+									"caption": "Послематчевая статистика"
+								},
+								"battles": {
+									"alt": "Список сражений Полей сражений с симулированными шансами каждого боя и вашей частотой побед по ходам",
+									"caption": "Посмотрите каждый бой с шансами победы/поражения"
+								},
+								"live": {
+									"alt": "Статистика Полей сражений в реальном времени: ваш стол и здоровье каждого игрока по ходам",
+									"caption": "Статистика в реальном времени во время партии"
 								}
 							},
 							"text": "Богатая статистика в игре и после матча"
 						},
 						"quest-rewards": {
-							"screenshots": {
-								"stats": {
-									"alt": "Статистика заданий и наград Полей сражений в оверлее",
-									"caption": "Статистика выполнения заданий и наград"
-								}
-							},
-							"text": "Контекст выполнения заданий и места за награду для вашего героя и MMR"
+							"text": "Выполнение заданий и итоговые места по наградам"
 						},
 						"remote-sim": {
-							"text": "Опциональная удалённая симуляция боя, если локальная сильно нагружает ПК"
+							"text": "Опциональная удалённая симуляция боя, если локальная сильно нагружает ПК",
+							"screenshots": {
+								"sim": {
+									"alt": "Оверлей симуляции боя, который показывает над столом шансы победы, ничьей и поражения",
+									"caption": "Шансы победы, ничьей и поражения для каждого боя"
+								}
+							}
 						},
 						"trinket-stats": {
-							"text": "Статистика аксессуаров в оверлее"
+							"text": "Статистика аксессуаров в оверлее",
+							"screenshots": {
+								"shop": {
+									"alt": "Магазин Аксессуаров Полей сражений с средним местом и частотой выбора, показанными над каждым аксессуаром",
+									"caption": "Среднее место и частота выбора для каждого аксессуара"
+								}
+							}
 						}
 					},
 					"title": "Поля сражений"
@@ -3028,20 +3571,45 @@
 			},
 			"summary": {
 				"ad-free": "Убрать рекламу в приложении",
-				"battlegrounds": "Оверлей выбора героя Полей сражений, статистика заданий и наград, советы, автоподсветка, аналитика лобби и разборы после игры",
-				"meta-analytics": "Полная аналитика колод и архетипов меты, разборы на уровне карт и более богатые страницы колод в приложении",
+				"battlegrounds": "Оверлей выбора героя Полей сражений, статистика заданий и наград, советы, автоподсветка, аналитика лобби и статистика после игры",
+				"meta-analytics": "Полная аналитика колод и архетипов меты, разборы на уровне карт и дополнительная информация на каждой странице.",
 				"support": "Поддержать дальнейшую разработку Firestone",
 				"title": "Что вы получаете",
-				"unlimited-overlays": "Безлимитные оверлеи открытия и муллигана в классическом Hearthstone и оверлеи выбора и статистики Полей сражений (у бесплатных пользователей дневные или недельные лимиты)"
+				"unlimited-overlays": "Безлимитное использование оверлеев раскопок и стартовой руки в обычном Hearthstone"
 			},
-			"apps-note": "В Firestone войдите этой учётной записью или привяжите её в Настройки > Учётная запись, чтобы получить преимущества Premium в приложении.",
+			"apps-note": "Войдите в Firestone с этим аккаунтом или привяжите его в разделе «Настройки» > «Аккаунт».",
 			"checkout": {
 				"cancel": "Оплата отменена. Списания не было.",
 				"failed": "Не удалось открыть оплату. Попробуйте через минуту.",
 				"success-done": "Готово: Premium активен на вашей учётной записи.",
 				"success-pending": "Спасибо, что поддерживаете Firestone! Оплата подтверждается, Premium появится здесь через несколько минут."
 			},
-			"status-error": "Сейчас не удалось проверить подписку. Если вы уже подписаны, подписываться снова не нужно: обновите страницу через минуту."
+			"status-error": "Мы не смогли проверить вашу подписку в данный момент. Пожалуйста, подождите немного и обновите страницу.",
+			"allowances": {
+				"ads-free": "Показано",
+				"ads-premium": "Нет",
+				"everywhere": "Везде",
+				"feature": "Функция",
+				"free": "Бесплатная",
+				"lead": "Статистика в приложении остаётся бесплатной. Статистику в оверлее можно бесплатно посмотреть ограниченное число раз в день.",
+				"per-day": "{{value}} в день",
+				"per-week": "{{value}} в неделю",
+				"premium": "Премиум",
+				"rows": {
+					"ads": "Реклама в приложении и на сайте",
+					"discover": "Оверлей раскопок",
+					"draft": "Оверлей драфта",
+					"hero-selection": "Оверлей выбора героя",
+					"mulligan": "Подсказки для стартовой руки",
+					"quests": "Статистика заданий",
+					"stats": "Статистика и метааналитика",
+					"timewarped": "Статистика Искажённых временем карт",
+					"trinkets": "Статистика Аксессуаров"
+				},
+				"stats-free": "Вся статистика",
+				"stats-premium": "Вся статистика с подробным разбором карт и архетипов",
+				"unlimited": "Неограниченно"
+			}
 		},
 		"redirect": {
 			"in-game-replay": "Перенаправление в Firestone...",
@@ -3101,7 +3669,7 @@
 				"title": "Firestone без Overwolf"
 			},
 			"thanks": {
-				"body": "Желаем вам всего хорошего и будем рады видеть вас снова. Если вы оставили контакт, мы ответим как можно скорее.",
+				"body": "Если вы оставили контакт, мы свяжемся с вами как можно скорее.",
 				"title": "Спасибо, что рассказали"
 			}
 		},
@@ -3129,7 +3697,8 @@
 			"discover-offered": "Предложено",
 			"discover-offered-count-hint": "Сколько раз предлагали эту карту",
 			"discover-picked": "Выбрано",
-			"discover-search": "Найти карту"
+			"discover-search": "Найти карту",
+			"assemble-class-label": "Класс"
 		},
 		"account": {
 			"account-id-copied": "ID учётной записи скопирован",
@@ -3137,7 +3706,9 @@
 			"sign-in": "Войти",
 			"sign-out": "Выйти",
 			"go-premium": "Оформить Premium",
-			"manage-subscription": "Управлять подпиской"
+			"manage-subscription": "Управлять подпиской",
+			"logins-title": "Способы входа",
+			"main-login": "Основной вход"
 		},
 		"contribute": {
 			"admin": {
@@ -3199,7 +3770,7 @@
 				"soon": "скоро",
 				"subtitle": "Авторы и история",
 				"tab-activity": "Активность",
-				"tab-contributors": "Авторы · {{value}}",
+				"tab-contributors": "Авторы - {{value}}",
 				"title": "Админ",
 				"updated": "Автор {{name}} обновлён.",
 				"user-id": "ID учётной записи",
@@ -3292,7 +3863,7 @@
 				"search-placeholder": "Сила, герой или текст карты",
 				"status-count": "{{value}} подсказок",
 				"status-draft-kept": "Черновик сохранён на этом устройстве",
-				"status-draft-saved": "Черновик сохранён локально · {{time}}",
+				"status-draft-saved": "Черновик сохранён локально - {{time}}",
 				"status-editing": "Вы правите опубликованную подсказку",
 				"status-new": "Новый черновик",
 				"status-none": "Ещё нет подсказки",
@@ -3325,6 +3896,133 @@
 				"body": "Вклад открыт для одобренных учётных записей. Чтобы стать автором, отправьте ID учётной записи (из меню учётной записи) команде Firestone.",
 				"home": "Назад к Firestone",
 				"title": "Этот раздел недоступен для вашей учётной записи"
+			}
+		},
+		"ads": {
+			"close": "Закрыть рекламу",
+			"label": "Реклама",
+			"muted": "Звук выключен",
+			"remove": "Уберите рекламу"
+		},
+		"footer": {
+			"links": "Ссылки на сайт",
+			"tagline": "Бесплатный компаньон Hearthstone: трекер колоды, оверлеи, статистика Полей сражений и Арены. Не аффилирован с Blizzard Entertainment."
+		},
+		"help": {
+			"contact": "Всё ещё застряли? Спросите в Discord",
+			"discord": "Спросите в Discord",
+			"guides": "Руководства",
+			"no-results": "По запросу «{{query}}» ничего не найдено.",
+			"search": "Искать руководства и вопросы",
+			"subtitle": "Смотрите руководства по настройке Firestone и находите помощь по наиболее частым проблемам, с которыми вы можете столкнуться",
+			"title": "Помощь",
+			"troubleshooting": "Неполадки"
+		},
+		"home": {
+			"features": {
+				"lede": "Firestone показывает статистику в оверлее, чтобы вам не приходилось выходить из игры через Alt+Tab.",
+				"title": "Смотрите статистику непосредственно в игре"
+			},
+			"free": {
+				"premium": "Смотреть Премиум",
+				"text": "Статистика в приложении бесплатна. Статистику в оверлее можно бесплатно посмотреть ограниченное число раз в день. Премиум снимает ограничения и рекламу и помогает разработчику.",
+				"title": "Получите бесплатно"
+			},
+			"glance": {
+				"all-classes": "Все классы",
+				"all-heroes": "Все герои",
+				"arena": "Классы Арены",
+				"avg-place": "среднее место",
+				"decks": "Лучшие колоды",
+				"decks-scope": "Легенда - последние 3 дня",
+				"format": "Формат",
+				"games": "Игр: {{value}}",
+				"heroes": "Герои Полей сражений",
+				"hsguru": "Полная мета HS Guru",
+				"lede": "Из игр, отслеживаемых игроками Firestone.",
+				"standard": "Стандартный",
+				"title": "Текущая мета: краткий обзор",
+				"wild": "Вольный",
+				"win-rate": "процент побед"
+			},
+			"hero": {
+				"best-hero": "Лучший герой Полей сражений",
+				"browse": "Проверьте мету",
+				"champions": "Используют чемпионы мира, в том числе OTGxhh, чемпион 2026 года.",
+				"download": "Загрузить для Windows",
+				"shot-battlegrounds": "Firestone на Полях сражений: список существ, итоги сессии, APM и типы существ в лобби",
+				"shot-constructed": "Дек-трекер для режима с готовой колодой рядом с игровым столом",
+				"subtitle": "Следите за колодой и статистикой прямо в игре. В Firestone есть расширенные возможности для режима с готовой колодой, Арены и Полей сражений, а также коллекция, достижения и повторы.",
+				"title": "Бесплатный спутник Hearthstone"
+			},
+			"page-title": "Firestone - бесплатный спутник Hearthstone"
+		},
+		"pages": {
+			"arena-cards": {
+				"title": "Карты Арены"
+			},
+			"arena-classes": {
+				"title": "Классы Арены"
+			},
+			"bg-cards": {
+				"lede": "Узнайте, как каждая карта, доступная в таверне, влияет на итоговое место",
+				"title": "Карты Полей сражений"
+			},
+			"bg-comp": {
+				"addons-subtitle": "Пригодятся после того, как вы соберёте состав",
+				"advice-coming-soon": "Скоро здесь появятся советы о том, как играть этим составом.",
+				"back": "Все составы",
+				"boards-lede": "Столы, выигравшие с этим составом",
+				"boards-locked-text": "Посмотрите примеры столов для каждого состава.",
+				"boards-locked-title": "Примеры столов доступны в Премиум",
+				"by": "От {{author}} - обновлено {{date}}",
+				"core-subtitle": "Важны для раскрытия потенциала состава",
+				"cycles-subtitle": "Покупайте и продавайте этих существ после того, как соберёте состав",
+				"not-found": "Эта композиция не входит в список для этих фильтров.",
+				"premium-lock": "Премиум",
+				"see-premium": "См. Премиум"
+			},
+			"bg-comps": {
+				"comps-by": "Составы от",
+				"difficulty-any": "Любая сложность",
+				"difficulty-label": "Сложность",
+				"empty": "С выбранными фильтрами составы не найдены.",
+				"lede": "Актуальные составы этого обновления, которые описали и оценили сильнейшие игроки.",
+				"open": "Открыть {{name}}",
+				"title": "Составы для Полей сражений"
+			},
+			"bg-dark-gifts": {
+				"lede": "Узнайте, какие тёмные дары выбирают лучшие игроки и каких результатов они добиваются",
+				"title": "Тёмные Дары"
+			},
+			"bg-hero": {
+				"avg-placement": "Средняя позиция",
+				"games": "Игры",
+				"hero-power": "Сила героя: {{value}}",
+				"pick-rate": "Частота выбора",
+				"sections": "Разделы героя",
+				"tier-tooltip": "Тир {{value}} с текущими фильтрами"
+			},
+			"bg-heroes": {
+				"empty": "Нет совпадений героя по вашему запросу.",
+				"games": "игр",
+				"intro-cta": "Получите Firestone бесплатно",
+				"intro-hide": "Скрыть это сообщение",
+				"intro-text": "Эти цифры получены из игр, отслеживаемых приложением Firestone. Установите его, чтобы получить информацию напрямую во время игры.",
+				"intro-title": "Статистика Hearthstone от игроков Firestone",
+				"note": "Четыре золотых столбца обозначают места в первой четвёрке. Откройте карточку героя, чтобы увидеть ходы повышения уровня таверны и статистику тёмных даров.",
+				"placements-header": "Финальные места",
+				"tier-note-A": "Сильные выборы",
+				"tier-note-B": "Надежные выборы",
+				"tier-note-C": "Ситуативные выборы",
+				"tier-note-D": "Слабые выборы",
+				"tier-note-E": "Избегайте, когда можете",
+				"tier-note-S": "Лучшие герои в этом патче",
+				"tier-note-top": "Лучшие герои в этом патче",
+				"title": "Герои Полей сражений"
+			},
+			"constructed-cards": {
+				"title": "Карты для игры с готовой колодой"
 			}
 		}
 	},
@@ -3453,5 +4151,12 @@
 			"restartText": "Firestone вернул параметр, который Hearthstone читает только при запуске. Полностью закройте Hearthstone и откройте его снова, чтобы игры продолжали записываться.",
 			"restartTitle": "Перезапустить Hearthstone"
 		}
+	},
+	"session": {
+		"unknown-rating-change": "Изменение рейтинга этой игры неизвестно"
+	},
+	"turn-timer": {
+		"total-label": "Всего",
+		"turn-label": "Ход"
 	}
 }
