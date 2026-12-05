@@ -312,7 +312,11 @@
             "libram": "聖契",
             "interactable_object": "啟用",
             "discover": "發現",
-            "cards_discarded_this_game": "捨棄"
+            "cards_discarded_this_game": "捨棄",
+            "bacon_old_god": "古神",
+            "keyword_resilient": "強韌",
+            "bacon_mission": "任務",
+            "bacon_elemental_invocation": "元素祝禱"
         },
         "legendary-minion": "傳說手下",
         "patch": "更新檔 {{version}}.{{number}} 於 {{date}} 釋出",
@@ -328,7 +332,8 @@
             "windfury": "風怒",
             "mega-windfury": "超級風怒",
             "venomous": "劇毒",
-            "mana": "法力"
+            "mana": "法力",
+            "resilient": "強韌"
         },
         "duration": {
             "min-sec": "{{min}}分{{sec}}秒",
@@ -568,7 +573,7 @@
             },
             "bgsShowTavernStatsOverlay": {
                 "title": "酒館升級時機",
-                "blurb": "進階會員：依照頂尖玩家，在英雄頁面和停留在酒館按鈕上時查看何時升級。"
+                "blurb": "進階會員：依照頂尖玩家，在英雄頁面和停留在酒館按鈕上時檢視何時升級。"
             },
             "bgsShowHeroTipsOverlay": {
                 "title": "英雄技能提示",
@@ -628,7 +633,7 @@
             },
             "bgsDarkGiftStats": {
                 "title": "黑暗贈禮數據",
-                "blurb": "查看每位英雄使用黑暗贈禮的時機，並開啟選擇數據分頁。"
+                "blurb": "檢視每位英雄使用黑暗贈禮的時機，並開啟選擇數據分頁。"
             },
             "arenaLegendaries": {
                 "title": "競技場傳說",
@@ -689,7 +694,8 @@
                 "hotkey-text": "顯示／隱藏：",
                 "no-hotkey-assigned": "尚未指派快速鍵",
                 "website-button-tooltip": "Firestone 官方網站",
-                "close-button-tooltip": "關閉視窗"
+                "close-button-tooltip": "關閉視窗",
+                "multiselect-remove": "移除"
             },
             "ads": {
                 "support-the-dev": "支持開發者並移除廣告",
@@ -723,6 +729,13 @@
                     "message": "⚠️嚴重錯誤⚠️：請更新遊戲的設定檔。點此即可在線上檢視更多資訊。",
                     "title": "日誌記錄中斷"
                 }
+            },
+            "redesign": {
+                "locked-tooltip": "Premium 專屬功能：訂閱即可解鎖",
+                "other": "其他",
+                "placement-bar-tooltip": "第 {{place}} 名：佔 {{value}}% 對局",
+                "low-sample": "樣本數較少",
+                "low-sample-tooltip": "此統計資料的對戰場次較少，請斟酌參考"
             }
         },
         "tray": {
@@ -844,7 +857,8 @@
                 "load-runs-button": "點此載入更多戰績",
                 "deck-score-tooltip": "此為你的牌組評分，是根據牌組中所有卡牌的「牌組勝率」綜合計算而得。",
                 "average-match-time": "平均對戰時長：{{value}}",
-                "underground-run-name": "地下競技場 {{value}} 勝"
+                "underground-run-name": "地下競技場 {{value}} 勝",
+                "in-draft": "選牌中"
             },
             "empty-state": {
                 "title": "目前尚無任何資料",
@@ -878,7 +892,9 @@
                 "header-deck-winrate-impact": "勝率影響",
                 "header-pickrate-high-wins-variable-tooltip": "在地下競技場中至少 {{value}} 勝、或一般競技場中至少 {{value2}} 勝的輪次中此牌的揀選率",
                 "header-current-options": "當前選項",
-                "low-data-text": "資料樣本不足。此牌僅在 {{value}} 場對局中出現過，統計數據可能存在偏差。"
+                "low-data-text": "資料樣本不足。此牌僅在 {{value}} 場對局中出現過，統計數據可能存在偏差。",
+                "header-your-deck": "你的牌組",
+                "header-picked": "揀選率"
             },
             "draft": {
                 "card-drawn-winrate": "抽到勝率",
@@ -890,7 +906,10 @@
                 "card-deck-impact-tooltip": "「牌組勝率影響」為放入該卡牌之牌組原始勝率（{{deckWinrate}}）與該職業整體勝率之間的差距",
                 "card-drawn-impact": "抽到勝率影響",
                 "card-drawn-impact-tooltip": "「抽到勝率影響」為該卡牌原始抽到勝率（{{drawWinrate}}）與該職業整體勝率之間的差距",
-                "remove-locked-premium-info-tooltip": "永久隱藏此功能的提示框"
+                "remove-locked-premium-info-tooltip": "永久隱藏此功能的提示框",
+                "draft-title": "選牌",
+                "close-tracker-tooltip": "隱藏選牌追蹤器。你可以隨時在「設定」中重新開啟",
+                "no-data-tooltip": "資料不足"
             },
             "class-tier-list": {
                 "header-hero-name": "英雄名稱",
@@ -907,12 +926,15 @@
                     "cell-tooltip": "{{games}} 場對戰中取得 {{wins}} 勝",
                     "reset-sort-corner": "重設為預設行列順序",
                     "global-column-tooltip": "該職業在所有英雄能力下的綜合勝率"
-                }
+                },
+                "header-placements": "名次分布"
             },
             "card-search-tooltip": "你可以使用半形逗號（,）同時搜尋多張卡牌。",
             "deck-details": {
                 "deck-summary-header": "本輪概覽",
-                "picks-header": "選牌記錄"
+                "picks-header": "選牌記錄",
+                "deck-title": "牌組 - {{value}} 張卡牌",
+                "option-header": "選項 {{value}}"
             },
             "personal-stats": {
                 "header-average-wins": "每輪平均勝場",
@@ -1208,7 +1230,9 @@
                 "browse-set-button": "瀏覽系列卡牌",
                 "total-non-golden-cards": "已收藏的普通卡總數",
                 "pity-timer-reset-tooltip": "重設此卡牌包的保底計數器將會忽略先前已開過的所有卡牌包，並重新計算史詩／傳說卡牌的保底進度。",
-                "total-golden-cards": "已收藏金卡、鑽石與珍藏卡的總數"
+                "total-golden-cards": "已收藏金卡、鑽石與珍藏卡的總數",
+                "owned": "已擁有",
+                "golden": "金卡"
             },
             "empty-state": {
                 "no-missing-card-in-set": {
@@ -1231,6 +1255,18 @@
                     "title": "這裡空空如也",
                     "subtitle": "請啟動《爐石戰記》以同步你的牌庫收藏。"
                 }
+            },
+            "card-versions": {
+                "signature": "珍藏",
+                "title": "版本",
+                "owned": "已擁有 {{value}} 張",
+                "normal": "一般",
+                "golden": "金卡",
+                "diamond": "鑽石"
+            },
+            "card-back": {
+                "not-owned": "未擁有",
+                "owned": "已擁有"
             }
         },
         "share": {
@@ -1342,17 +1378,17 @@
                 }
             },
             "matchup-info": {
-                "opponents-popularity-header": "對手職業分布與數據",
-                "total-matches-header": "總對戰場數",
+                "opponents-popularity-header": "對手職業",
+                "total-matches-header": "場數",
                 "win-percent-header": "勝率",
-                "win-total-header": "勝場數",
+                "win-total-header": "勝 - 敗",
                 "win-play-percent-header": "先攻勝率",
-                "win-play-total-header": "先攻勝場",
+                "win-play-total-header": "先攻",
                 "matches-going-first": "先攻共 {{totalMatches}} 場",
                 "win-coin-percent-header": "後攻勝率",
-                "win-coin-total-header": "後攻勝場",
+                "win-coin-total-header": "後攻",
                 "matches-going-second": "後攻共 {{totalMatches}} 場",
-                "total-header": "總計",
+                "total-header": "全部",
                 "show-as-percent-button-label": "以百分比顯示",
                 "reset-button-label": "重設統計數據",
                 "reset-button-tooltip": "重設此牌組的勝負統計數據。過去的對局紀錄仍會保留在重播標籤中。",
@@ -1361,18 +1397,21 @@
                 "delete-button-label": "刪除牌組",
                 "delete-button-step-2": "刪除",
                 "delete-confirmation": "這將從你的所有統計數據中永久刪除此牌組，且無法還原。",
-                "delete-tooltip": "永久刪除你的牌組。此動作無法還原。若僅想隱藏它，建議改用封存功能。"
+                "delete-tooltip": "永久刪除你的牌組。此動作無法還原。若僅想隱藏它，建議改用封存功能。",
+                "opponent-header": "對手",
+                "title": "對戰紀錄"
             },
             "deck-details": {
                 "copy-deck-code-button": "複製牌組代碼",
                 "deck-archived": "此牌組已封存，但其數據仍會計入全域統計中。若想排除其統計，請將此版本退出",
                 "export-deck-picture-button": "複製牌組圖片",
                 "export-deck-picture-still-working": "仍在處理中...",
-                "export-deck-picture-working": "正在擷取高畫質螢幕擷圖...",
+                "export-deck-picture-working": "正在產生圖片…",
                 "export-deck-picture-copied": "已複製至剪貼簿！",
                 "export-deck-picture-tooltip": "將牌組清單以圖片形式複製至剪貼簿",
-                "export-deck-picture-failed": "螢幕擷圖失敗",
-                "export-deck-picture-copied-tooltip": "你現在可以將其貼上至喜愛的社群網站分享"
+                "export-deck-picture-failed": "無法產生圖片",
+                "export-deck-picture-copied-tooltip": "你現在可以將其貼上至喜愛的社群網站分享",
+                "deck-list-title": "牌組清單"
             },
             "deck-recap": {
                 "overall-stats-header": "整體數據",
@@ -1389,7 +1428,11 @@
                 "archive-button-tooltip": "封存此牌組（日後可隨時還原）",
                 "restore-button-tooltip": "還原牌組",
                 "default-deck-name": "牌組名稱",
-                "move-button-tooltip": "將此牌組拖曳至同職業的另一副牌組以合併兩者"
+                "move-button-tooltip": "將此牌組拖曳至同職業的另一副牌組以合併兩者",
+                "games-one": "1 場對戰",
+                "games-many": "{{value}} 場對戰",
+                "created-short": "建立於 {{value}}",
+                "few-games-tooltip": "少於 {{value}} 場對戰，因此數據或許不夠可靠"
             },
             "decks": {
                 "empty-state-title": "目前尚無內容",
@@ -1402,7 +1445,9 @@
                     "click-to-view-all-stats-tooltip": "再次點選以合併檢視所有版本的統計數據"
                 },
                 "group-name-edit-tooltip": "編輯群組名稱",
-                "group-name-label": "群組名稱"
+                "group-name-label": "群組名稱",
+                "deck-count-one": "1 副牌組",
+                "deck-count-many": "{{value}} 副牌組"
             },
             "ladder-stats": {
                 "title-player": "你的職業數據詳細資訊",
@@ -1415,7 +1460,10 @@
                 "tab-selection": {
                     "overview": "總覽",
                     "matchups": "職業對抗"
-                }
+                },
+                "turn-order-all": "先／後攻合計",
+                "cell-tooltip": "{{games}} 場對戰",
+                "matrix-title": "對戰職業勝率"
             },
             "personal-stats-ranking": {
                 "header": "天梯爬分趨勢"
@@ -1435,15 +1483,33 @@
                 "turns-to-lose": "落敗平均回合數",
                 "winrate": "勝率",
                 "winrate-first": "先攻勝率",
-                "winrate-coin": "後攻勝率"
+                "winrate-coin": "後攻勝率",
+                "time-played": "遊玩時間",
+                "going-first": "先攻",
+                "on-the-coin": "後攻",
+                "games": "場數"
             },
             "deckbuilder": {
                 "choose-your-format-title": "選擇遊戲賽制",
-                "choose-your-class-title": "挑選你的職業",
+                "choose-your-class-title": "新牌組：選擇規則與職業",
                 "build-your-deck-title": "構築你的牌組",
                 "go-back-format": "賽制：{{formatName}} - 點此返回賽制選擇畫面",
                 "go-back-class": "職業：{{className}} - 點此返回職業選擇畫面",
-                "import-deck-button-tooltip": "匯入剪貼簿中的牌組代碼"
+                "import-deck-button-tooltip": "匯入剪貼簿中的牌組代碼",
+                "rename-tooltip": "重新命名牌組",
+                "average-cost": "平均法力消耗",
+                "dust-to-craft": "合成所需魔塵",
+                "cards-to-go": "還差 {{value}} 張卡牌",
+                "deck-complete": "牌組已完成",
+                "issue-too-many-cards": "超出 {{value}} 張卡牌",
+                "issue-too-many-copies": "{{value}} 的張數過多",
+                "owned-only": "僅顯示已擁有",
+                "owned-only-tooltip": "只顯示你收藏中已擁有的卡牌",
+                "craft-cost-tooltip": "尚未收藏：合成一張所需的魔塵",
+                "drafts-title": "你的草稿牌組",
+                "drafts-continue": "繼續",
+                "drafts-delete": "刪除此草稿",
+                "format-label": "規則"
             },
             "meta": {
                 "deck": {
@@ -1462,7 +1528,10 @@
                     "view-details-button-tooltip": "檢視單卡層級的詳細資訊與深度數據（Premium 會員專屬）",
                     "added-cards-header-tooltip": "此副牌組額外加入、非屬原型的卡牌",
                     "removed-cards-header-tooltip": "此副牌組未採用的原型核心卡牌",
-                    "archetype-core-cards-header-tooltip": "此類型牌組的大多數構築中均存在的核心牌"
+                    "archetype-core-cards-header-tooltip": "此類型牌組的大多數構築中均存在的核心牌",
+                    "cards-count": "- {{value}}",
+                    "removed-cards-empty": "這副牌組包含所有核心卡牌",
+                    "added-cards-empty": "這副牌組未在核心牌組外額外加入卡牌"
                 },
                 "core-cards-header": "核心卡牌",
                 "details": {
@@ -1498,10 +1567,38 @@
                             "all": "所有先後攻",
                             "coin": "後攻",
                             "play": "先攻"
-                        }
+                        },
+                        "toss-hint": "超過 50% 的對局都會留下這些牌，但留牌反而會降低勝率",
+                        "times-discovered-header-tooltip": "該卡牌被[發現]的次數。",
+                        "times-discovered-header": "發現次數"
                     },
                     "archetype-type": "牌組類型",
-                    "deck-type": "牌組清單"
+                    "deck-type": "牌組清單",
+                    "overview": {
+                        "best-matchups": "最佳對戰職業",
+                        "compared-with-archetype": "與該牌組類型比較",
+                        "mana-curve": "法力曲線",
+                        "keep": "保留",
+                        "toss": "換掉",
+                        "keep-tooltip": "起手保留此牌時，相較於牌組平均勝率所提升的百分點",
+                        "no-matchups": "對戰各職業的場次尚不足",
+                        "no-mulligan": "起手換牌資料尚不足",
+                        "curve-tooltip": "{{count}} 張消耗為 {{cost}} 的卡牌",
+                        "variations-summary": "加入 {{added}} 張卡牌 - 移除 {{removed}} 張核心卡牌",
+                        "variants": "變體牌組",
+                        "most-played-list": "最熱門牌表",
+                        "variant-name": "變體 {{value}}",
+                        "core-only": "僅含核心卡牌",
+                        "no-variants": "開啟此套牌類型的牌組以檢視其牌表",
+                        "worst-matchups": "最劣對戰職業",
+                        "mulligan-advice": "起手換牌建議",
+                        "toss-tooltip": "在 {{keepRate}}% 的對局中被保留，但留牌反而會降低勝率",
+                        "games": "{{value}} 場對戰",
+                        "variant-header": "變體",
+                        "share-header": "佔比",
+                        "vs-core-header": "與核心牌組差異",
+                        "variants-legend": "對戰場次、在該牌組類型中的佔比、勝率，以及相較於核心牌組所加入（綠色）或移除（紅色）的卡牌。"
+                    }
                 },
                 "cost-header": "魔塵消耗",
                 "archetype-header": "牌組類型",
@@ -1528,7 +1625,12 @@
                 "winrate-first-header": "先攻",
                 "matchup-vs-tooltip": "對戰 {{className}}",
                 "load-error": "請檢查網路連線後再試一次。",
-                "load-error-title": "無法載入統計數據"
+                "load-error-title": "無法載入統計數據",
+                "dust-unit": "魔塵",
+                "low-sample-tooltip": "少於 {{value}} 場對戰：此勝率僅供參考",
+                "overview-header": "總覽",
+                "games-label": "場對戰",
+                "free-deck": "免費"
             },
             "notifications": {
                 "turn-start-title": "輪到你了！",
@@ -1655,7 +1757,9 @@
                         "avg-mmr-gain": "平均獲得積分",
                         "avg-mmr-gain-tooltip": "每場對局平均獲得積分",
                         "avg-mmr-loss": "平均扣分",
-                        "avg-mmr-loss-tooltip": "每場對戰平均扣分"
+                        "avg-mmr-loss-tooltip": "每場對戰平均扣分",
+                        "you": "你",
+                        "everyone": "全部玩家"
                     },
                     "last-warbands": {
                         "title": "最近 {{value}} 場對戰",
@@ -1674,29 +1778,37 @@
                         "place-default": "第 {{value}} 名"
                     },
                     "winrate-stats": {
-                        "community-label": "英雄社群平均",
+                        "community-label": "英雄平均",
                         "community-tooltip": "此英雄每回合的平均勝率（贏得戰鬥的機率 %）",
-                        "your-label": "本場對戰",
+                        "your-label": "你的平均",
                         "your-tooltip": "你使用此英雄時的數據",
                         "turn-label": "回合",
                         "winrate-label": "勝率"
                     },
                     "warband-stats": {
-                        "community-label": "英雄社群平均值",
+                        "community-label": "英雄平均",
                         "community-tooltip": "每回合戰鬥開始時，場上陣容的平均總體質（攻擊力 + 生命值）",
-                        "your-label": "本場對戰",
+                        "your-label": "你的平均",
                         "your-tooltip": "你使用此英雄時的數據",
                         "turn-label": "回合",
                         "stat-label": "體質數值"
                     },
                     "mmr": {
                         "empty-state-message": "使用此英雄進行英雄戰場對戰，即可開始累積數據資料"
+                    },
+                    "brackets": {
+                        "all": "全部玩家",
+                        "top": "前 {{value}}%",
+                        "chip-tooltip": "顯示或隱藏此折線",
+                        "empty": "此英雄尚無資料",
+                        "period-tooltip": "決定金色折線統計哪些你的對局。各區間折線一律使用最新的全球統計資料。"
                     }
                 },
                 "rating": {
                     "title": "積分 ／ 對戰場次",
                     "empty-state-message": "開始進行英雄戰場對戰，即可開始累積數據資料",
-                    "axis-label": "積分"
+                    "axis-label": "積分",
+                    "auto-region": "目前顯示 {{value}}（你最近一場對戰的伺服器）。你可在上方篩選器選擇其他伺服器。"
                 },
                 "records": {
                     "title": "最佳紀錄英雄",
@@ -1734,7 +1846,13 @@
                         "total-stats-tooltip": "戰鬥開始時，你場上陣容的最高總體質（攻擊力 + 生命值）"
                     },
                     "record-broken-tooltip": "你打破了個人最佳紀錄！"
-                }
+                },
+                "highest-rating": "最高積分",
+                "average-placement": "平均名次",
+                "top-4": "前四名",
+                "time-played": "遊玩時間",
+                "placements": "名次分布",
+                "matches": "對戰場數"
             },
             "tier-list": {
                 "header": "英雄強度排行榜（{{value}} 場對戰） ",
@@ -1759,7 +1877,7 @@
                 "quest-search-placeholder": "搜尋任務...",
                 "reward-search-placeholder": "搜尋獎勵...",
                 "header-ungroup-difficulty-button-tooltip": "分開顯示任務，讓每種難度各自獨立成行",
-                "tier": "T{{value}}",
+                "tier": "{{value}}⭐️",
                 "player-average-position-tooltip": "你使用此英雄的平均名次",
                 "data-points": "{{value}} 場對戰",
                 "tribe-info-tooltip": "當大廳中有「{{ tribe }}」時，此英雄的平均名次會提升 {{value}}",
@@ -1777,14 +1895,18 @@
                 "header-pickrate": "揀選率",
                 "header-card-details": "卡牌",
                 "card-search-placeholder": "搜尋卡牌...",
-                "header-impact-tooltip": "打出此牌時，平均對最終名次產生的變化幅度",
+                "header-impact-tooltip": "在該回合打出此牌時，對最終名次產生的變化。僅顯示在該回合至少打出過 50 次的卡牌。",
                 "header-impact": "影響值",
                 "player-data-points": "{{value}}",
                 "header-card-image": "旅店",
                 "tavern-tier": "{{value}}⭐️旅店",
                 "impact-hidden-tooltip": "請在上方的下拉式選單中選擇特定回合，以檢視在該回合打出此牌的影響",
                 "major-timewarped-tier": "強效時光扭曲",
-                "minor-timewarped-tier": "次級時光扭曲"
+                "minor-timewarped-tier": "次級時光扭曲",
+                "header-your-position": "你的平均",
+                "quests-empty-title": "無任務統計資料",
+                "impact-needs-turn": "影響幅度取決於打出該牌的回合：請在「回合」篩選器中選擇一個回合以檢視。",
+                "quests-empty-subtitle": "目前英雄戰場輪替中未包含任務，或尚無符合這些篩選條件的對戰。"
             },
             "bgs-tier-list": {
                 "header": "任務強度排行榜（{{value}} 場對戰） "
@@ -1843,7 +1965,8 @@
                 },
                 "curve-label": "營運節奏： ",
                 "date": "發佈於 {{date}}（更新檔 {{patch}}）",
-                "outdated": "此內容是針對舊版英雄能力所撰寫"
+                "outdated": "此內容是針對舊版英雄能力所撰寫",
+                "written-by-top-player": "由頂尖玩家撰寫"
             },
             "compositions": {
                 "columns": {
@@ -1859,12 +1982,14 @@
                     "expert-rating": "專家評級",
                     "expert-rating-tooltip": "由頂尖高端玩家評定的強度等級",
                     "recommended-cards": "推薦卡牌",
-                    "cycle-cards": "刷牌／過渡卡"
+                    "cycle-cards": "刷牌／過渡卡",
+                    "timewarped-cards": "時光扭曲"
                 },
                 "contributors": {
                     "info": "結合客觀大數據分析與英雄戰場頂尖選手的精闢見解。",
                     "text": "陣容配置與攻略技巧皆由頂尖英雄戰場選手親自操刀打造",
-                    "header": "由頂尖高端玩家協力提供"
+                    "header": "由頂尖高端玩家協力提供",
+                    "credentials": "多次獲得天梯排行榜第 1 名"
                 },
                 "advice": {
                     "title": "營運策略"
@@ -2005,6 +2130,13 @@
                 "quadrant-popular-no-gain": "被高估：熱門但未能提升名次",
                 "no-data": "目前篩選條件下尚無黑暗贈禮統計資料。",
                 "gift-tooltip": "{{name}}：出現時揀選率 {{pickRate}}%，影響力 {{impact}}（共出現 {{offers}} 次）"
+            },
+            "perfect-games": {
+                "header-rating": "積分",
+                "header-board": "最終場面",
+                "all-perfect": "全部滿血吃雞",
+                "header-composition": "陣容",
+                "header-tribes": "本局手下種族"
             }
         },
         "duels": {
@@ -2209,7 +2341,7 @@
                 "player-data-points-tooltip": "你使用此牌進行對戰的場數",
                 "header": "強度排行榜（{{value}} 場對戰） ",
                 "header-winrate": "勝率",
-                "tier": "T{{value}}",
+                "tier": "強度 {{value}}",
                 "data-points": "{{value}} 輪",
                 "player-winrate-tooltip": "你使用此英雄的平均勝率",
                 "player-data-points": "{{value}}"
@@ -2341,7 +2473,9 @@
             },
             "class-icon-toggle": {
                 "label": "使用職業圖示",
-                "tooltip": "在職業圖示與英雄圖示之間切換"
+                "tooltip": "在職業圖示與英雄圖示之間切換",
+                "class-icons": "職業圖示",
+                "hero-portraits": "英雄肖像"
             },
             "merc-details-toggle": {
                 "label": "顯示詳細資訊",
@@ -2350,7 +2484,9 @@
             "list": {
                 "load-more-button": "點選以載入更多重播...",
                 "empty-state-title": "尚無紀錄",
-                "empty-state-subtitle": "進行一場對戰即可開啟紀錄"
+                "empty-state-subtitle": "進行一場對戰即可開啟紀錄",
+                "day-summary-rating": "今日 {{games}} 場對戰的積分變化",
+                "day-summary-record": "今日 {{games}} 場對戰的勝負紀錄"
             },
             "in-game": {
                 "error": {
@@ -2445,7 +2581,15 @@
             "copy-deck-tooltip": "點選以將高勝率牌組複製至剪貼簿",
             "with-name": "本週旅店大亂鬥為：{{name}}（開始於 {{date}}）",
             "no-name": "旅店大亂鬥（開始於 {{date}}）",
-            "non-buildable-warning-tooltip": "此職業的所有強勢主流牌組中，均包含你收藏中未擁有的卡牌"
+            "non-buildable-warning-tooltip": "此職業的所有強勢主流牌組中，均包含你收藏中未擁有的卡牌",
+            "average-winrate": "平均勝率",
+            "buildable": "你可以使用現有收藏組成頂尖牌組",
+            "average-mark-tooltip": "此標記代表 Firestone 使用者在該場旅店大亂鬥的平均勝率（{{value}}%）",
+            "started": "開始時間",
+            "games": "場數",
+            "copy-deck": "複製牌組",
+            "few-games": "場次較少",
+            "top-decks": "熱門牌組"
         },
         "lottery": {
             "navigation": {
@@ -2611,10 +2755,10 @@
                 "six-month": "半年計費",
                 "yearly-coupon-text-2": "為慶祝《{{expansionName}}》上市，結帳時輸入以下折扣碼，即可享有額外 {{reduction}} 優惠：",
                 "coupon-text": "為慶祝《{{expansionName}}》上市，結帳時輸入以下折扣碼，所有訂閱方案皆可享有額外 {{reduction}} 優惠：",
-                "six-month-2": "6 個月",
+                "six-month-2": "「6 個月」",
                 "annual-toggle-header": "計費週期為每",
-                "monthly-2": "月",
-                "yearly-2": "年"
+                "monthly-2": "「月」",
+                "yearly-2": "「年」"
             },
             "unsubscribe-button-tooltip-legacy": "取消舊版方案的訂閱。一旦取消，此方案將不再顯示於可選清單中，未來必須選擇新方案才能繼續享有 Premium 專屬權益。",
             "title": "Premium 訂閱方案",
@@ -2659,12 +2803,33 @@
             "login-to-subscribe": "登入以進行訂閱",
             "third-party-auth-tools-unsupported": "使用 Premium 功能需要官方 Firestone 訂閱資格。任何第三方的「授權修復」或解鎖工具皆不受支援且極不安全——這類工具通常會要求系統管理員權限，並修改 hosts 檔案或防火牆規則。請將其移除，並透過官方 Premium 頁面進行訂閱。",
             "price-taxes-excluded-tooltip": "結帳時將根據你的帳單地址另行計入相關稅金。",
-            "price-taxes-excluded": "（未稅）"
+            "price-taxes-excluded": "（未含稅）"
         },
         "cards": {
             "back-to-assemble": "所有[組裝]卡牌",
             "back-to-discover": "所有[發現]卡牌",
-            "stats": "卡牌統計數據"
+            "stats": "卡牌統計數據",
+            "assemble-seen-tooltip": "出現率：該手下在基礎選項中出現的頻率",
+            "discover-filters": {
+                "rarity-rare": "精良",
+                "rarity-legendary": "傳說",
+                "rarity-epic": "史詩",
+                "all-costs": "全部費用",
+                "cost": "{{value}} 點法力",
+                "all-rarities": "全部稀有度",
+                "rarity-common": "普通",
+                "all-formats": "全部",
+                "standard-only": "僅限標準"
+            },
+            "search-card-placeholder": "搜尋卡牌…",
+            "class-filter-placeholder": "職業",
+            "no-card-matches": "沒有符合篩選條件的卡牌",
+            "assemble-base-header": "基礎手下 - 全部 {{value}} 個",
+            "assemble-show-all": "顯示全部 {{value}} 個手下",
+            "assemble-show-less": "顯示較少",
+            "assemble-left-part": "左側組件",
+            "assemble-right-part": "右側組件",
+            "class-header": "職業"
         },
         "replay-viewer": {
             "story": {
@@ -2890,7 +3055,7 @@
                 "never-revealed": "從未揭示",
                 "cast": "施放卡牌",
                 "now-playing": "正在播放",
-                "deck-title": "{{name}} · 套牌"
+                "deck-title": "{{name}} · 牌組"
             },
             "hero-strip": {
                 "corpses": "屍體",
@@ -3037,7 +3202,9 @@
         "mulligan": "起手換牌",
         "current-turn": "第 {{value}} 回合",
         "player-current-turn-tooltip": "你的當前回合已進行的時間。預設一回合為 75 秒，但可能會因卡牌動畫而延長。",
-        "player-total-turn-tooltip": "本場對戰累計總時間"
+        "player-total-turn-tooltip": "本場對戰累計總時間",
+        "turn-label": "本回合",
+        "total-label": "總計"
     },
     "counters": {
         "attack": {
@@ -3420,7 +3587,7 @@
         "grouped": {
             "title": "計數器",
             "opponent": "對手",
-            "player": "玩家"
+            "player": "你"
         },
         "dead-minions-this-turn": {
             "player": "本回合死亡的手下：{{value}} 隻"
@@ -3702,7 +3869,7 @@
             },
             "constructed": {
                 "title": "構築模式",
-                "text": "此視窗提供即時牌組記牌器、起手換牌指引，以及天梯環境與個人戰績統計。"
+                "text": "此視窗提供即時牌組記牌器、起手換牌指南，以及天梯環境與個人戰績統計。"
             }
         },
         "finish": {
@@ -3716,7 +3883,7 @@
         "subtitle-2": "它主要包含兩大核心：能在遊戲中提供即時戰況以協助你做出最佳決策的「遊戲內覆疊視窗」，以及能檢視對戰紀錄、卡牌收藏等詳細數據的「桌面應用程式」。"
     },
     "new-version": {
-        "title": "版本 {{value}}",
+        "title": "更新內容 - 版本 {{value}}",
         "dont-show-again": "不再顯示",
         "dont-show-again-secondary": "你隨時可以在設定中變更此選項",
         "confirm-button": "知道了",
@@ -3873,7 +4040,8 @@
             "board": "戰場上",
             "discovery": "發現中",
             "current-effects": "目前生效效果",
-            "void": "虛無"
+            "void": "虛無",
+            "legendary-bucket": "傳說組合 - {{cardName}}"
         },
         "cards-in-hand-tooltip": "手牌張數",
         "cards-left-in-deck-tooltip": "剩餘牌庫張數",
@@ -3911,10 +4079,10 @@
         "card-discarded": "已捨棄卡牌",
         "card-countered": "被[反制]",
         "card-in-graveyard": "已進入墓地",
-        "gift-created-by-single-card": "由 <br/>「{{value}}」產生",
-        "gift-created-by-multiple-cards": "由 <br/> 多個來源產生",
+        "gift-created-by-single-card": "由 <br/>「{{value}}」衍生",
+        "gift-created-by-multiple-cards": "由 <br/> 多個來源衍生",
         "unnamed-player": "未命名玩家",
-        "created-by": "由「{{value}}」產生",
+        "created-by": "由「{{value}}」衍生",
         "unknown-class-card": "未知的 {{playerClass}} 卡牌",
         "unknown-card": "未知卡牌",
         "unknown-mana-spell": "消耗 {{manaCost}} 點法力的未知法術",
@@ -3938,8 +4106,8 @@
                 "mulligan-keep-rate-tooltip": "玩家在起手時選擇保留這張單卡的比例。",
                 "mulligan-keep-rate": "留牌率%",
                 "mulligan-impact-tooltip-free": "起手保留這張卡牌對總勝率的提升／降低影響。你今天還有 {{value}} 次免費查詢額度。",
-                "deck-mulligan-overview-title": "牌組起手換牌指南",
-                "locked-premium-info-tooltip": "升級為 Premium 會員即可檢視牌組的詳細起手換牌指引。非會員每日可免費體驗 {{value}} 次。",
+                "deck-mulligan-overview-title": "起手換牌",
+                "locked-premium-info-tooltip": "升級為 Premium 會員即可檢視牌組的詳細起手換牌指南。非會員每日可免費體驗 {{value}} 次。",
                 "deck-mulligan-overview-footer": "{{format}} | {{rankBracket}} | 對抗 {{opponentClass}} | {{sampleSize}} 場對戰",
                 "deck-mulligan-filter-time-tooltip": "顯示 {{timeFrame}}（{{patchDetails}}）的對局。點此可切換。",
                 "sample-size-tooltip": "該牌型結構的總對局數（若有紀錄）；若無則採用此精確牌組清單",
@@ -3948,7 +4116,7 @@
                     "play": "僅顯示先攻的對局。點此可切換。",
                     "all": "同時顯示先攻與後攻（有幸運幣）的對局。點此可切換。"
                 },
-                "dismiss-tooltip": "隱藏起手換牌指引",
+                "dismiss-tooltip": "隱藏起手換牌指南",
                 "mulligan-impact-tooltip-premium-with-source": "起手保留這張卡牌對勝率的影響（數據來源：{{source}}）。",
                 "mulligan-keep-rate-yours-tooltip": "你在起手時選擇保留這張單卡的比例。",
                 "mulligan-keep-rate-tooltip-with-source": "這張卡牌起手被保留的比例（數據來源：{{source}}）。",
@@ -3968,7 +4136,13 @@
                 "sample-size-both": "社群數據 {{community}} 場 / 個人數據 {{personal}} 場",
                 "sample-size-tooltip-both": "社群對戰場次，以及你使用該牌組包含單卡換牌數據的個人場次",
                 "personal-min-games-warning": "「個人數據」需要使用此牌組累積 {{threshold}} 場對戰（目前：{{current}} 場）。在達標前覆疊視窗將維持顯示社群數據。可至「設定」→「記牌器」→「起手換牌」調整。",
-                "personal-min-games-warning-never": "此覆疊視窗已停用「個人數據」，因此將固定顯示社群數據。可至「設定」→「記牌器」→「起手換牌」調整。"
+                "personal-min-games-warning-never": "此覆疊視窗已停用「個人數據」，因此將固定顯示社群數據。可至「設定」→「記牌器」→「起手換牌」調整。",
+                "chip-rank": "階級",
+                "chip-opponent": "對手",
+                "chip-period": "期間",
+                "chip-turn": "回合",
+                "chip-format": "規則",
+                "loading": "正在載入起手換牌資料…"
             },
             "lobby": {
                 "toggle-button-tooltip": "在「清單」與「詳細資訊」檢視模式之間切換",
@@ -3979,7 +4153,9 @@
                     "global-stats-tooltip": "此處顯示使用此完全相同 30/40 張卡表對戰的數據（頂端顯示的則是該整體牌型的廣泛統計）"
                 },
                 "close-button-tooltip": "關閉牌組概覽視窗。日後隨時可從「設定」中重新啟用",
-                "toggle-button-locked-tooltip": "Premium 會員可檢視牌組的起手換牌指南與深入統計。點選訂閱即可解鎖所有會員專屬功能！"
+                "toggle-button-locked-tooltip": "Premium 會員可檢視牌組的起手換牌指南與深入統計。點選訂閱即可解鎖所有會員專屬功能！",
+                "tab-cards": "卡牌",
+                "tab-mulligan": "起手換牌"
             },
             "discover": {
                 "will-be-active": "可觸發",
@@ -4015,7 +4191,7 @@
         "card-tooltip-pool-size": "{{ value }} 張卡牌",
         "prepared-tooltip": "此牌已受「準備」效果影響，消耗減少 {{value}} 點法力",
         "card-mulliganed-away": "換牌時洗回",
-        "created-by-label": "產生來源",
+        "created-by-label": "衍生來源",
         "drawn-by-label": "抽取來源",
         "card-tooltip-assemble-first": "前段部件",
         "card-tooltip-assemble-body": "手下本體",
@@ -4026,7 +4202,11 @@
         "card-tooltip-assemble-sort-by": "排序方式",
         "card-tooltip-assemble-appearance-rate": "出現機率",
         "gift-reborn-from": "重生自 <br/>「{{value}}」",
-        "assembled-card": "已組裝：「{{value}}」"
+        "assembled-card": "已組裝：「{{value}}」",
+        "unknown-cards-count": "{{value}} 張未知卡牌",
+        "unknown-card-drawn": "於第 {{value}} 回合抽出",
+        "unknown-card-kept": "起手保留",
+        "gift-created-by-unknown": "由其他卡牌衍生"
     },
     "battlegrounds": {
         "menu": {
@@ -4071,7 +4251,9 @@
             "temp-result-tooltip": "目前顯示的是階段性模擬結果；後台仍在運算中，最終數據可能有些許變動",
             "locked-premium-info-tooltip": "升級為 Premium 會員即可啟用即時模擬預覽，更快掌握對抗勝率",
             "import-tooltip": "點此將此場戰鬥匯入至模擬器",
-            "odds-banner-label": "戰鬥勝率"
+            "odds-banner-label": "戰鬥勝率",
+            "waiting-for-boards": "正在模擬下一場戰鬥…",
+            "waiting-for-next-board": "得知下一位對手的場面後，即會顯示戰鬥勝負機率"
         },
         "sim": {
             "add-minion-button-tooltip": "點此以新增手下",
@@ -4228,7 +4410,33 @@
             "eternal-knight-health-buff-tooltip": "永恆騎士在本局獲得的固定生命值加成（例如來自飾品「永恆肖像」）",
             "golden-minions-played-this-game-tooltip": "你在本賽局打出的金卡手下數量",
             "cards-discarded-this-game": "本局捨棄卡牌數",
-            "cards-discarded-this-game-tooltip": "本賽局你已捨棄的卡牌總張數"
+            "cards-discarded-this-game-tooltip": "本賽局你已捨棄的卡牌總張數",
+            "mode-solo": "單人",
+            "mode-duos": "雙打",
+            "stored-values-title": "儲存數值",
+            "stored-value-1": "數值 1",
+            "select-a-quest-reward": "選擇任務獎勵",
+            "minion-move": "移至隊友",
+            "add-enchantment-placeholder": "新增附加效果…",
+            "add-and-pick-next": "新增並選擇下一個",
+            "enchantment-search-placeholder": "搜尋附加效果…",
+            "enchantments-none": "無附加效果",
+            "enchantments-all": "全部",
+            "enchantments-set": "已設定",
+            "out-of-date": "已過期",
+            "minion-edit": "編輯",
+            "minion-duplicate": "複製",
+            "minion-remove": "移除",
+            "swap-teammate": "交換",
+            "enchantments-title": "附加效果",
+            "stored-value-2": "數值 2",
+            "select-a-hero": "選擇英雄",
+            "select-a-hero-power": "選擇英雄能力",
+            "select-a-trinket": "選擇飾品",
+            "add-minion-title": "新增手下",
+            "add-button": "新增",
+            "keywords-title": "關鍵字",
+            "shared-health": "共享總生命值"
         },
         "hero-stats": {
             "finishes-title": "完成場數",
@@ -4250,7 +4458,13 @@
             "avg-position-details-tooltip-hero-average": "英雄平均名次",
             "avg-position-details-tooltip-lobby-tribes": "本場大廳的種族",
             "avg-position-details-tooltip-estimated-position": "預估名次",
-            "pick-rate-label": "揀選率："
+            "pick-rate-label": "揀選率：",
+            "best-timings-title": "最佳時機",
+            "placements-title": "名次分布",
+            "card-avg-place": "平均名次",
+            "card-pick-rate": "揀選率",
+            "card-your-games": "你的對戰",
+            "you-value": "你 {{value}}"
         },
         "hero-selection": {
             "achievement-completed": "成就已達成",
@@ -4259,11 +4473,11 @@
             "tier-list-title-tooltip": "取自篩選後的 {{totalMatches}} 場對戰（可在主程式中變更篩選條件以更新數據）：",
             "tier-list-title-footer": "上次更新時間：{{lastUpdateDate}}",
             "not-enough-data-points-warning": "該英雄的數據樣本過少（僅 {{value}} 筆資料），統計結果可能存在偏差。你可以嘗試在英雄戰場挑選畫面中關閉部分篩選條件。",
-            "average-position": "平均排名",
+            "average-position": "平均名次",
             "tier": "強度階級",
             "locked-premium-info-tooltip": "升級為 Premium 會員即可檢視詳細的英雄數據。你每天可免費使用此功能 {{value}} 次。",
             "tribes-impact": "手下種族影響",
-            "pickrate": "挑選率",
+            "pickrate": "揀選率",
             "recap": {
                 "adjusted-for-lobby": "已納入本場手下種族及「異變」等特殊規則",
                 "top-4": "前 4 名",
@@ -4321,10 +4535,18 @@
                 "mmr": "積分：{{value}}",
                 "mmr-tooltip": "該玩家的預估積分。我們透過排行榜搜尋玩家名稱獲取此數值，因此數據可能不完全精確，特別是在較低分段。",
                 "trinkets-empty-state": "無飾品",
-                "trinkets-title": "飾品"
+                "trinkets-title": "飾品",
+                "mmr-unit": "MMR",
+                "turn-short": "第 {{value}} 回合",
+                "last-opponent-tag": "上一位對手",
+                "last-fights-title": "近期戰鬥",
+                "last-fight-tooltip": "第 {{turn}} 回合對戰 {{hero}}：{{damage}} 點傷害",
+                "win-streak": "{{value}} 連勝",
+                "mmr-unknown-tooltip": "MMR 未知：無法在公開排行榜上找到此玩家",
+                "leaderboard-list-title": "大廳"
             },
             "minions-list": {
-                "reset-button": "重設",
+                "reset-button": "重設醒目提示",
                 "mechanics-tier-tooltip": "檢視全部「{{value}}」卡牌。按滑鼠右鍵可在旅店中醒目標示所有「{{value}}」卡牌。",
                 "highlight-tribe": "按一下以在旅店中醒目標示所有「{{value}}」",
                 "unhighlight-tribe": "按一下以取消醒目標示旅店中的「{{value}}」",
@@ -4354,7 +4576,7 @@
                     "tribes": "手下種族",
                     "compositions-tooltip": "陣容組成",
                     "tiers": "旅店等級",
-                    "tiers-tribes": "手下"
+                    "tiers-tribes": "卡牌"
                 },
                 "spells-tier-tooltip": "旅店法術",
                 "tribe-category-tooltip": "檢視所有{{tribeName}}卡牌。按滑鼠右鍵可在旅店中醒目標示所有{{tribeName}}卡牌。",
@@ -4386,11 +4608,14 @@
                         "very-hard": "極難"
                     },
                     "recommended-cards-header": "推薦卡牌",
-                    "recommended-cards-header-tooltip": "強烈建議加入該陣容的卡牌；即使缺少這些卡牌，該陣容依然具備可行性"
+                    "recommended-cards-header-tooltip": "強烈建議加入該陣容的卡牌；即使缺少這些卡牌，該陣容依然具備可行性",
+                    "timewarped-header-tooltip": "若能成功入手，能大幅強化此陣容的稀有「時光扭曲」卡牌",
+                    "timewarped-header": "時光扭曲"
                 },
                 "tier-category-tooltip": "檢視所有 {{value}}⭐️卡牌。按滑鼠右鍵可在旅店中醒目標示所有 {{value}}⭐️卡牌。",
                 "hide-all-mechanics-tooltip": "收合「關鍵字」標籤以僅顯示主要關鍵字",
-                "show-all-mechanics-tooltip": "展開「關鍵字」標籤以顯示所有支援的機制與關鍵字"
+                "show-all-mechanics-tooltip": "展開「關鍵字」標籤以顯示所有支援的機制與關鍵字",
+                "card-count": "{{value}} 張卡牌"
             },
             "quests": {
                 "turn-to-complete-tooltip": "在你目前的MMR範圍內完成該英雄的任務的平均輪數和任務難度（越低越好）。任務完成的平均回合為 {{averageTurnsToComplete}}，英雄的平均回合為 {{turnsToCompleteForHero}}，難度修正為 {{turnsToCompleteImpact}}。",
@@ -4427,7 +4652,12 @@
                 "placement-title": "平均排名",
                 "pick-rate-title-tooltip": "此飾品被玩家挑選的頻率。",
                 "placement-title-tooltip": "挑選此飾品的玩家之平均最終排名。",
-                "view-tips": "檢視攻略技巧"
+                "view-tips": "檢視攻略技巧",
+                "stats-for": "目前顯示 {{value}} 的數據。將游標移至數值上可檢視{{other}}。",
+                "avg-place": "平均名次",
+                "bracket-top-25": "前 25% 玩家",
+                "bracket-all": "全部玩家",
+                "picked": "揀選率"
             },
             "action-count": {
                 "close-tooltip": "關閉小工具。",
@@ -4522,7 +4752,11 @@
                 "wiki-source": "資料來源：",
                 "arrives": "後續回合開放",
                 "turns-open": "第 {{min}}–{{max}} 回合",
-                "timings": "使用時機"
+                "timings": "使用時機",
+                "group-last-chance": "最後機會",
+                "group-open": "目前開放",
+                "group-later": "稍後登場",
+                "expired-folded": "已有 {{value}} 個贈禮停止提供"
             }
         },
         "post-match-stats": {
@@ -4549,26 +4783,31 @@
                 "empty-state-subtitle": "較早期的對戰或回合數過長的對戰，並未儲存逐回合的陣容記錄。"
             },
             "winrate-stats": {
-                "community-label": "英雄平均值",
-                "your-label": "本次對局",
+                "community-label": "英雄平均",
+                "your-label": "本賽局",
                 "turn-label": "回合",
                 "winrate-label": "勝率"
             },
             "warband-stats": {
-                "community-label": "英雄平均數值",
-                "your-label": "本場數值",
+                "community-label": "英雄平均",
+                "your-label": "本賽局",
                 "turn-label": "回合",
                 "delta-label": "本回合 +{{delta}}",
                 "stat-label": "體質數值"
-            }
+            },
+            "damage-taken": "受到",
+            "damage-dealt": "造成",
+            "damage-legend": "本賽局傷害："
         },
         "overlay-button": {
             "tooltip": "按一下以顯示／隱藏視窗"
         },
         "banned-tribes": {
             "exceptions": "例外手下：{{value}}",
-            "exceptions-tooltip": "本場對局不會出現「{{tribeNames}}」。{{exceptions}}",
-            "available-tooltip": "本場對局將會出現「{{tribeNames}}」。"
+            "exceptions-tooltip": "本賽局不會出現「{{tribeNames}}」。{{exceptions}}",
+            "available-tooltip": "本賽局將會出現「{{tribeNames}}」。",
+            "title-banned": "禁用手下種族",
+            "title-available": "本局手下種族"
         },
         "board": {
             "seen-just-now": "方才偵測到的陣容",
@@ -4576,7 +4815,9 @@
             "opponent-not-met": "你尚未與該玩家交手過",
             "last-board-empty": "上一個對手的陣容為空",
             "total-damage": "總傷害",
-            "stats-share-warning": "由於英雄戰場底層機制的關係，多個不同手下以及金色手下共享同一筆體質數據"
+            "stats-share-warning": "由於英雄戰場底層機制的關係，多個不同手下以及金色手下共享同一筆體質數據",
+            "seen-one-turn-ago": "1 回合前看到的場面",
+            "final-board": "你的最終場面"
         },
         "empty-state-title": "這裡目前沒有任何資料",
         "empty-state-subtitle": "開始遊玩英雄戰場以接收即時資訊"
@@ -4652,7 +4893,8 @@
             "all-time": "歷史總計",
             "current-season": "本賽季",
             "tooltip": "按一下以切換戰績回顧中統計數據的時間範圍"
-        }
+        },
+        "unknown-rating-change": "這場對戰的積分變化未知"
     },
     "quests": {
         "quests-completed": "你已完成所有任務",
@@ -4870,7 +5112,14 @@
                 "disable-hardware-acceleration-tooltip": "改用 CPU 繪製應用程式視窗與覆疊介面，而非透過顯示卡。這能降低應用程式的記憶體使用量，但動畫與滾動畫面會耗費較多 CPU 資源。若遇到畫面破圖或視窗反白，開啟此功能可能有所幫助。需要重新啟動應用程式。",
                 "close-app-on-game-exit-tooltip": "當《爐石戰記》關閉時一併關閉 Firestone。若已開啟「結束遊戲時顯示戰況回顧」則無法使用此功能。",
                 "show-main-window-on-launch-label": "啟動時開啟主視窗",
-                "show-main-window-on-launch-tooltip": "關閉時，Firestone 會在系統匣中啟動。你可以從系統匣圖示開啟主視窗。"
+                "show-main-window-on-launch-tooltip": "關閉時，Firestone 會在系統匣中啟動。你可以從系統匣圖示開啟主視窗。",
+                "startup-launch-action-label": "啟動 Firestone 時",
+                "startup-launch-action-tooltip": "選擇手動啟動 Firestone 時要同時開啟的程式。",
+                "startup-launch-action-options": {
+                    "off": "關閉",
+                    "battle-net": "開啟 Battle.net",
+                    "hearthstone": "啟動《爐石戰記》"
+                }
             },
             "localization": {
                 "title": "語系與在地化",
@@ -5124,7 +5373,9 @@
                         "window-background": "視窗背景",
                         "tier-s": "S 等",
                         "class-demonhunter": "惡魔獵人",
-                        "class-rogue": "盜賊"
+                        "class-rogue": "盜賊",
+                        "result-loss": "對戰紀錄敗場",
+                        "result-win": "對戰紀錄勝場"
                     },
                     "group": {
                         "battlegrounds": "英雄戰場色彩設定",
@@ -5244,7 +5495,7 @@
                 "perks-lottery-title": "參加抽獎拿好禮",
                 "perks-history-detail": "未綁定帳號的對戰紀錄將在約一年後自動清除。",
                 "perks-replays-title": "延長重播保存期限",
-                "perks-replays-detail": "未登入帳號時，重播檔案會在 60 天後刪除；登入後可保留一年（Premium 會員則可永久保存）。",
+                "perks-replays-detail": "未登入帳號時，重播檔案會在 60 天後刪除；登入帳號後可保留一年（Premium 會員則可永久保存）。",
                 "perks-sync-title": "保留你的資料",
                 "perks-lottery-detail": "每兩週結束時皆有機會抽中 2 個月 Premium 訂閱資格。",
                 "perks-intro": "登入完全免費，還能讓 Firestone 為你帶來更完整的體驗與功能。",
@@ -5342,7 +5593,7 @@
                 "reset-button-confirmation": "記牌器位置已重設，將於下一場對戰生效。",
                 "counters-size": "計數器大小",
                 "discover-help": "[發現]情境輔助提示",
-                "show-gifts-separately-tooltip": "將被製造／衍生的額外卡牌以獨立行顯示（不同衍生來源各自一行）。在「傳統顯示模式」下無效。",
+                "show-gifts-separately-tooltip": "將被衍生的額外卡牌以獨立行顯示（不同衍生來源各自一行）。在「傳統顯示模式」下無效。",
                 "streamer-mode-tooltip": "將你與對手的名字替換為「你」與「對手」。這與遊戲內按 Ctrl + Shift + S 所啟用的「實況主模式」功能相同。",
                 "discover-help-tooltip": "在進行[發現]卡牌時顯示情境提示輔助。從標記牌堆中的連動卡牌到提供具體統計資訊等皆涵蓋在內。",
                 "show-transformed-into-tooltip": "在記牌器中加入卡牌變形後的目標卡牌",
@@ -5498,7 +5749,7 @@
                 "hand-markers-title": "手牌標記",
                 "hide-generated-cards-label": "隱藏衍生卡牌",
                 "group-cards-by-zone-label": "區塊記牌器模式",
-                "hide-generated-cards-tooltip": "隱藏由其他卡牌製造衍生且目前不在手牌或牌堆中的卡牌。警告：隱藏衍生卡牌可能會導致部分功能降級運作（如卡牌醒目標示）",
+                "hide-generated-cards-tooltip": "隱藏由其他卡牌衍生且目前不在手牌或牌堆中的卡牌。警告：隱藏衍生卡牌可能會導致部分功能降級運作（如卡牌醒目標示）",
                 "show-dk-runes-tooltip": "在記牌器頂端加入區塊，顯示該牌組目前已知的死亡騎士符文配置",
                 "show-dk-runes-label": "顯示死亡騎士符文",
                 "group-cards-by-zone-tooltip": "啟用後，記牌器會將卡牌細分為可收合的區塊（牌堆、手牌與其他），並解鎖多項新功能。關閉此選項則使用「傳統顯示模式」，所有卡牌會合併顯示在同一清單中。",
@@ -5512,7 +5763,12 @@
                 "current-effects-tooltip": "啟用後，記牌器頂端會出現專屬區塊，顯示當前影響玩家或牌堆的效果",
                 "width-title": "寬度",
                 "extra-info-label": "額外資訊指示標記",
-                "extra-info-tooltip": "當獲知對手手牌的額外資訊時（如法力消耗降低），在該手牌上顯示提示標記"
+                "extra-info-tooltip": "當獲知對手手牌的額外資訊時（如法力消耗降低），在該手牌上顯示提示標記",
+                "legendary-buckets-off": "關閉",
+                "legendary-buckets-tooltip": "在競技場與地下競技場中，於對手牌組上顯示推測的傳說組合。選擇「摺疊」仍會顯示標題列，方便在對戰中展開檢視。",
+                "legendary-buckets-label": "競技場傳說組合",
+                "legendary-buckets-expanded": "展開",
+                "legendary-buckets-collapsed": "摺疊"
             },
             "your-deck": {
                 "ignore-decklist-label": "忽略牌組清單",
@@ -5627,7 +5883,7 @@
                     "libram-reduction-label": "聖契減費",
                     "libram-reduction-tooltip": "顯示你的聖契所累積減少的消耗數值",
                     "spells-on-friendly-characters-label": "法術（友方）",
-                    "gifts-played-tooltip": "顯示你打出由其他卡牌產生的衍生卡牌數量",
+                    "gifts-played-tooltip": "顯示你打出由其他卡牌衍生的卡牌數量",
                     "gifts-played-label": "衍生牌（已打出）",
                     "spells-on-friendly-characters-tooltip": "顯示本賽局你對友方角色施放的法術數量",
                     "combo-cards-played-label": "連擊牌（已打出）",
@@ -5816,7 +6072,7 @@
                 "keep-after-mulligan-label": "換牌後保留小工具",
                 "keep-after-mulligan-until-dismissed": "直到手動關閉",
                 "keep-after-mulligan-off": "立即隱藏",
-                "keep-after-mulligan-tooltip": "在確認起手換牌後繼續保持留牌指引可見，以便檢視抽到的卡牌。可設定為立即隱藏、數秒後隱藏，或直到手動關閉",
+                "keep-after-mulligan-tooltip": "在確認起手換牌後繼續保持留牌指南可見，以便檢視抽到的卡牌。可設定為立即隱藏、數秒後隱藏，或直到手動關閉",
                 "personal-min-games-tooltip": "在遊戲內起手換牌覆疊視窗中，只有當你使用目前牌組累積達到此對戰場次時，才會顯示個人的留牌率與勝率影響。大廳清單則一律顯示你選擇的數據來源。「永不」：絕不在覆疊視窗顯示個人數據。「一律」：只要有任何對戰紀錄就立即顯示。",
                 "personal-min-games-label": "在此對戰場次後顯示個人換牌數據",
                 "personal-min-games-always": "一律顯示（即使場次較少）",
@@ -5945,7 +6201,9 @@
                 "show-trinket-tips-tooltip": "在飾品挑選階段的覆疊面板中（Premium 會員）或手下清單中（所有玩家），顯示由頂尖戰場玩家提供的飾品評語與建議",
                 "hero-stats-overlay-scale": "「英雄數據」覆疊面板縮放",
                 "show-timewarped-stats-tooltip": "顯示目前可選「時光扭曲」卡牌的平均名次",
-                "show-timewarped-stats-label": "顯示時光扭曲數據"
+                "show-timewarped-stats-label": "顯示時光扭曲數據",
+                "trinket-stats-bracket-label": "飾品數據來源",
+                "trinket-stats-bracket-tooltip": "決定飾品商店統計數據的玩家區間。在遊戲中將游標移至數值上可切換檢視另一項。"
             },
             "overlay": {
                 "overlay-title": "覆疊介面設定",
@@ -6081,7 +6339,7 @@
                 "hero-power-extra-info-label": "英雄能力延伸資訊",
                 "hero-power-extra-info-tooltip": "滑鼠懸停於英雄能力時，在卡牌提示中顯示即時延伸資訊（例如「餅乾大廚」鍋中已放入的手下種族）。",
                 "always-show-tavern-tier-label": "一律顯示旅店等級",
-                "always-show-tavern-tier-tooltip": "在英雄戰場排行榜的玩家頭像旁，一律顯示其目前的旅店等級",
+                "always-show-tavern-tier-tooltip": "在英雄戰場排行榜的每位玩家頭像旁顯示其目前的旅店等級，並在大廳清單中顯示其等級與主要手下種族。",
                 "counter-deity-tooltip": "顯示你的「古神」當前的攻擊力與生命值",
                 "counter-cards-discarded-this-game-label": "已捨棄卡牌",
                 "counter-cards-discarded-this-game-tooltip": "顯示你在這場賽局中已捨棄的卡牌數量",
@@ -6093,7 +6351,10 @@
                 "quest-stats-frame-size-label": "任務小工具大小",
                 "quest-stats-size-label": "任務數據大小",
                 "tavern-stats-label": "懸停顯示旅店統計",
-                "tavern-stats-tooltip": "將滑鼠懸停在「升級旅店」按鈕上方時，顯示該英雄的推薦升級路線，以及玩家通常升至下一旅店等級的回合。"
+                "tavern-stats-tooltip": "將滑鼠懸停在「升級旅店」按鈕上方時，顯示該英雄的推薦升級路線，以及玩家通常升至下一旅店等級的回合。",
+                "leaderboard-as-list-tooltip": "將玩家的名稱、MMR 與旅店等級顯示在可自由拖曳至畫面任何位置的獨立清單中，而非顯示在每位英雄頭像下方。",
+                "leaderboard-as-list-label": "以獨立清單顯示排行榜資訊",
+                "leaderboard-list-size-label": "排行榜清單大小"
             },
             "session-widget": {
                 "title": "當前對戰紀錄小工具",
@@ -6120,7 +6381,8 @@
                 "text": "此設定可讓應用程式直接從官方排行榜擷取資料至覆疊視窗中，方便你在對戰時隨時檢視其他玩家的積分資訊。",
                 "show-in-opponent-recap-tooltip": "在上一次戰鬥回顧中，於盤面手下陣容旁顯示玩家名稱與積分資訊",
                 "text-2": "重要提示：你必須先將滑鼠懸停在該玩家上方，應用程式才能擷取其排行榜資訊。"
-            }
+            },
+            "use-new-tribe-icons-label": "使用新版手下種族圖示"
         },
         "achievements": {
             "menu": {
@@ -6456,7 +6718,8 @@
             "assemble-games-hint": "提供該基底的對戰場數。若在一場對戰中組裝了多個基底，每個基底均各計入一次。",
             "assemble-game": "場對戰",
             "assemble-games": "場對戰",
-            "discover-offered-count-hint": "此牌在[發現]選項中出現的次數。"
+            "discover-offered-count-hint": "此牌在[發現]選項中出現的次數。",
+            "assemble-class-label": "職業"
         },
         "faq": {
             "sections": {
@@ -6830,7 +7093,13 @@
                 "resend-verification": "重新發送確認電子郵件",
                 "no-account": "建立帳號"
             },
-            "link-subtitle-email": "為你的 Firestone 帳號新增電子郵件與密碼登入"
+            "link-subtitle-email": "為你的 Firestone 帳號新增電子郵件與密碼登入",
+            "pitch": {
+                "premium": "訂閱 Premium 會員，無限暢用 Firestone 全部功能",
+                "title": "登入 Firestone",
+                "sync": "追蹤你的數據，並在多台裝置與重新安裝時同步你的設定",
+                "replays": "讓你的重播紀錄在雲端保存更久"
+            }
         },
         "monitoring": {
             "simulator": {
@@ -6903,7 +7172,7 @@
                             "text": "陣容詳細資訊中的範例陣容",
                             "screenshots": {
                                 "comp-details": {
-                                    "caption": "電競海盜（APM海盜）流派的範例陣容",
+                                    "caption": "野豬人「惡魔野豬狂刷」陣容的範例場面",
                                     "alt": "陣容詳細資訊中的範例陣容"
                                 }
                             }
@@ -6938,8 +7207,16 @@
                         "post-match-stats": {
                             "screenshots": {
                                 "stats": {
-                                    "caption": "詳盡的局內與賽後數據統計",
-                                    "alt": "英雄戰場賽後數據，呈現豐富的局內與賽後統計數據"
+                                    "caption": "賽後統計",
+                                    "alt": "英雄戰場賽後統計，包含你的最終場面與整場對戰總計數據"
+                                },
+                                "live": {
+                                    "alt": "英雄戰場對局中的即時統計畫面，顯示你的場面與每回合所有玩家的生命值",
+                                    "caption": "對局中的即時統計數據"
+                                },
+                                "battles": {
+                                    "caption": "檢視每場戰鬥的勝負機率",
+                                    "alt": "英雄戰場戰鬥清單，顯示每場戰鬥的模擬勝率以及你的各回合勝率"
                                 }
                             },
                             "text": "詳盡的局內與賽後數據統計"
@@ -6954,7 +7231,13 @@
                             }
                         },
                         "trinket-stats": {
-                            "text": "覆疊視窗上的飾品數據"
+                            "text": "覆疊視窗上的飾品數據",
+                            "screenshots": {
+                                "shop": {
+                                    "alt": "英雄戰場飾品商店畫面，每個飾品上方皆顯示平均名次與揀選率",
+                                    "caption": "每個飾品的平均名次與挑選率"
+                                }
+                            }
                         },
                         "hero-selection": {
                             "text": "包含梯隊與勝率統計的英雄選擇覆疊視窗",
@@ -6984,7 +7267,13 @@
                             "text": "逐場戰鬥勝率圖表"
                         },
                         "remote-sim": {
-                            "text": "若本機模擬運算負擔過大，可選用雲端遠端戰鬥模擬"
+                            "text": "若本機模擬運算負擔過大，可選用雲端遠端戰鬥模擬",
+                            "screenshots": {
+                                "sim": {
+                                    "caption": "每場戰鬥的勝、平、敗機率",
+                                    "alt": "戰鬥模擬覆疊視窗，於戰鬥期間在場面上方顯示勝率、平手與敗率"
+                                }
+                            }
                         },
                         "auto-highlight": {
                             "text": "依據你的英雄自動在旅店中醒目標示推薦手下"
@@ -7012,20 +7301,20 @@
                             "text": "依階級分類的當前環境：牌組、流派與詳細單卡數據"
                         },
                         "lobby-mulligan": {
-                            "text": "在進入配對佇列前，可先在大廳檢視起手換牌指引",
+                            "text": "在進入配對佇列前，可先在大廳檢視起手換牌指南",
                             "screenshots": {
                                 "lobby": {
-                                    "alt": "傳統對戰中，在進入排隊前即可在大廳查閱起手換牌指引",
-                                    "caption": "可在大廳檢視的起手換牌指引"
+                                    "alt": "傳統對戰中，在進入排隊前即可在大廳查閱起手換牌指南",
+                                    "caption": "可在大廳檢視的起手換牌指南"
                                 }
                             }
                         },
                         "mulligan-overlay": {
-                            "text": "起手換牌指引覆疊視窗無限次使用",
+                            "text": "起手換牌指南覆疊視窗無限次使用",
                             "screenshots": {
                                 "guide": {
-                                    "alt": "傳統對戰起手換牌指引覆疊視窗",
-                                    "caption": "起手換牌指引覆疊視窗無限次使用"
+                                    "alt": "傳統對戰起手換牌指南覆疊視窗",
+                                    "caption": "起手換牌指南覆疊視窗無限次使用"
                                 }
                             }
                         },
@@ -7056,11 +7345,11 @@
                             "text": "覆疊視窗中的職業選擇數據無限次使用"
                         },
                         "mulligan-overlay": {
-                            "text": "起手換牌指引覆疊視窗無限次使用",
+                            "text": "起手換牌指南覆疊視窗無限次使用",
                             "screenshots": {
                                 "guide": {
-                                    "caption": "起手換牌指引覆疊視窗無限次使用",
-                                    "alt": "競技場起手換牌指引覆疊視窗"
+                                    "caption": "起手換牌指南覆疊視窗無限次使用",
+                                    "alt": "競技場起手換牌指南覆疊視窗"
                                 }
                             }
                         },
@@ -7140,7 +7429,7 @@
                 "title": "方案專屬權益",
                 "unlimited-overlays": "在傳統《爐石戰記》模式中無限次使用「發現」與「起手換牌」覆疊視窗",
                 "ad-free": "移除應用程式內廣告",
-                "meta-analytics": "提供完整的環境主流套牌與流派分析、單卡層級解析，以及各頁面更詳盡的資訊。",
+                "meta-analytics": "提供完整的環境主流牌組與流派分析、單卡層級解析，以及各頁面更詳盡的資訊。",
                 "battlegrounds": "英雄戰場英雄選擇覆疊視窗、任務與獎勵統計數據、對局提示、自動標記、大廳戰況分析與賽後統計資料",
                 "support": "支持 Firestone 的持續開發"
             },
@@ -7154,7 +7443,7 @@
                 "title": "免費版 vs Premium 版",
                 "lead": "Firestone 可完全免費使用，所有統計數據皆可免費瀏覽；不過若未訂閱 Premium，部分覆疊視窗會有每日或每週的使用次數限制：",
                 "arena": "競技場：每日可使用 {{discovers}} 次[發現]；每日可使用 {{mulligan}} 次起手換牌；每週可使用 {{draft}} 次選牌覆疊視窗",
-                "constructed": "傳統對戰：每日可使用 {{discovers}} 次[發現]覆疊視窗；每日可使用 {{mulligan}} 次起手換牌指引",
+                "constructed": "傳統對戰：每日可使用 {{discovers}} 次[發現]覆疊視窗；每日可使用 {{mulligan}} 次起手換牌指南",
                 "unlimited": "Premium 會員解除上述所有覆疊視窗的限制，讓你在關鍵時刻隨時掌握精準數據。",
                 "battlegrounds": "英雄戰場：每日可使用 {{heroSelection}} 次英雄選擇覆疊視窗；每日 {{quests}} 次任務；每日 {{trinkets}} 次飾品；每日 {{timewarped}} 次時光扭曲"
             },
@@ -7225,7 +7514,32 @@
                 "failed": "無法開啟結帳頁面，請稍後再試。"
             },
             "apps-note": "在 Firestone 應用程式中，請使用此帳號登入，或前往「設定 > 帳號」綁定此帳號。",
-            "status-error": "目前無法確認你的訂閱狀態。請稍候片刻並重新整理頁面。"
+            "status-error": "目前無法確認你的訂閱狀態。請稍候片刻並重新整理頁面。",
+            "allowances": {
+                "unlimited": "無限制",
+                "per-week": "每週 {{value}} 次",
+                "ads-free": "顯示",
+                "ads-premium": "無廣告",
+                "rows": {
+                    "quests": "任務統計數據",
+                    "trinkets": "飾品統計數據",
+                    "stats": "數據統計與環境主流分析",
+                    "draft": "競技場選牌覆疊視窗",
+                    "hero-selection": "英雄選擇覆疊視窗",
+                    "ads": "應用程式與網站內的廣告",
+                    "discover": "發現覆疊視窗",
+                    "timewarped": "時光扭曲統計數據",
+                    "mulligan": "起手換牌指南"
+                },
+                "premium": "Premium 會員",
+                "stats-free": "完整統計數據",
+                "stats-premium": "完整統計數據，含詳細卡牌與牌組類型分析",
+                "free": "免費版",
+                "lead": "應用程式內的統計功能一律免費，遊戲內覆疊視窗的統計功能則提供每日免費使用次數",
+                "everywhere": "全部位置",
+                "feature": "功能",
+                "per-day": "每日 {{value}} 次"
+            }
         },
         "meta": {
             "title": "Firestone - 《爐石戰記》數據統計與主流環境分析"
@@ -7235,7 +7549,10 @@
             "premium": "Premium",
             "download-alt": "下載 Firestone",
             "language": "語言",
-            "downloads": "下載專區"
+            "downloads": "下載專區",
+            "modes": "遊戲模式",
+            "menu": "選單",
+            "close-menu": "關閉選單"
         },
         "redirect": {
             "partner": "正在重新導向...",
@@ -7291,13 +7608,13 @@
                     "title": "遊戲內覆疊視窗",
                     "alt": "顯示每張候選卡牌「抽取勝率影響」數據的[發現]覆疊視窗",
                     "caption": "附帶「抽取勝率影響」數據的發現覆疊視窗",
-                    "blurb": "提供附帶每日免費額度的「發現」與「起手換牌」指引。"
+                    "blurb": "提供附帶每日免費額度的[發現]與起手換牌指南。"
                 },
                 "mods": {
                     "alt": "附有開啟／關閉開關的 Firestone 社群模組設定清單",
                     "title": "模組",
                     "caption": "內建模組管理器",
-                    "blurb": "在「設定」中輕鬆開啟社群模組——一鍵切換自動消音、自動完成套牌、卡牌收藏介面微調等豐富功能。"
+                    "blurb": "在「設定」中輕鬆開啟社群模組——一鍵切換自動消音、自動完成牌組、卡牌收藏介面微調等豐富功能。"
                 }
             },
             "lightbox": {
@@ -7319,7 +7636,8 @@
                 "step-3-text": "Firestone 將會自動開始記錄與追蹤。",
                 "badge": "最穩定版本",
                 "step-2-text": "照常開啟遊戲，對戰追蹤與覆疊視窗將自動載入。",
-                "step-3-title": "開始遊玩"
+                "step-3-title": "開始遊玩",
+                "platform": "免費 - Windows PC - 透過 Overwolf 安裝"
             },
             "social-proof": {
                 "titles": {
@@ -7372,6 +7690,11 @@
                 },
                 "title": "冠軍選手的共同選擇",
                 "lead": "世界冠軍、大師巡迴賽冠軍以及天梯排行榜頂尖好手都在使用 Firestone——包括 2026 年世界冠軍 OTGxhh。"
+            },
+            "phone": {
+                "copy": "複製下載連結",
+                "copied": "已複製連結",
+                "note": "Firestone 可在 Windows PC 上與《爐石戰記》同步運行。保存此連結以便在電腦上開啟。"
             }
         },
         "uninstall": {
@@ -7627,7 +7950,135 @@
             "premium-badge": "Premium",
             "manage-subscription": "管理訂閱",
             "go-premium": "升級 Premium",
-            "main-login": "主要登入方式"
+            "main-login": "主要登入方式",
+            "logins-title": "登入方式"
+        },
+        "footer": {
+            "links": "網站連結",
+            "tagline": "免費《爐石戰記》輔助工具：記牌器、遊戲內覆疊視窗、英雄戰場與競技場統計。本應用程式與 Blizzard Entertainment 無關。"
+        },
+        "home": {
+            "hero": {
+                "title": "免費《爐石戰記》輔助工具",
+                "champions": "連 2026 年世界冠軍 OTGxhh 等世界冠軍選手都在使用。",
+                "shot-constructed": "位於牌桌旁的構築對戰記牌器",
+                "subtitle": "在遊戲內即時追蹤牌組與對戰數據，提供構築對戰、競技場與英雄戰場的進階功能。整合收藏管理、成就追蹤與重播檢視於一身。",
+                "download": "下載 Windows 版",
+                "browse": "檢視環境主流",
+                "best-hero": "英雄戰場最強英雄",
+                "shot-battlegrounds": "Firestone 於英雄戰場對局中的畫面：手下清單、戰績總結、APM 與本局手下種族"
+            },
+            "glance": {
+                "lede": "數據取自 Firestone 玩家追蹤的對戰紀錄。",
+                "avg-place": "平均名次",
+                "all-classes": "全部職業",
+                "all-heroes": "全部英雄",
+                "heroes": "英雄戰場英雄",
+                "title": "當前環境主流一覽",
+                "decks": "最佳牌組",
+                "format": "規則",
+                "standard": "標準",
+                "hsguru": "前往 HS Guru 檢視完整環境主流",
+                "wild": "開放",
+                "games": "{{value}} 場對戰",
+                "decks-scope": "傳說階級 - 最近 3 天",
+                "arena": "競技場職業",
+                "win-rate": "勝率"
+            },
+            "free": {
+                "title": "免費立即取得",
+                "premium": "了解 Premium 會員",
+                "text": "應用程式內的統計功能一律免費，遊戲內覆疊視窗則提供每日免費使用次數。訂閱 Premium 可享無限次數使用、移除廣告並支持開發者"
+            },
+            "features": {
+                "title": "直接在遊戲內檢視統計數據",
+                "lede": "Firestone 會在遊戲內覆疊視窗顯示統計數據，讓你無須切換視窗"
+            },
+            "page-title": "Firestone - 免費《爐石戰記》輔助工具"
+        },
+        "pages": {
+            "bg-heroes": {
+                "games": "場對戰",
+                "intro-title": "來自 Firestone 玩家的《爐石戰記》數據統計",
+                "intro-cta": "免費取得 Firestone",
+                "intro-hide": "隱藏此訊息",
+                "tier-note-top": "本版本頂尖英雄",
+                "tier-note-S": "本版本頂尖英雄",
+                "tier-note-A": "強勢首選",
+                "tier-note-B": "穩定選擇",
+                "tier-note-D": "表現較弱",
+                "tier-note-E": "盡量避開",
+                "title": "英雄戰場英雄",
+                "placements-header": "最終名次分布",
+                "empty": "沒有符合你搜尋條件的英雄。",
+                "note": "四條金色長條代表前四名完賽率。點開英雄即可檢視其旅店升級時機與黑暗贈禮數據。",
+                "intro-text": "這些數據取自 Firestone 應用程式追蹤的對戰紀錄。安裝程式即可在遊玩時直接檢視即時資訊。",
+                "tier-note-C": "視情況選擇"
+            },
+            "bg-hero": {
+                "hero-power": "英雄能力：{{value}}",
+                "tier-tooltip": "依目前篩選條件判定為 T{{value}}",
+                "avg-placement": "平均名次",
+                "games": "場數",
+                "sections": "英雄資訊區塊",
+                "pick-rate": "揀選率"
+            },
+            "bg-comps": {
+                "title": "英雄戰場陣容",
+                "lede": "由頂尖玩家撰寫並評級的本版本推薦陣容。",
+                "open": "開啟 {{name}}",
+                "difficulty-any": "不限難度",
+                "empty": "沒有符合篩選條件的陣容。",
+                "comps-by": "陣容提供者：",
+                "difficulty-label": "難度"
+            },
+            "bg-comp": {
+                "advice-coming-soon": "此陣容的文字玩法指南即將推出。",
+                "by": "作者：{{author}} - 更新於 {{date}}",
+                "core-subtitle": "發揮此陣容最大潛力的核心關鍵卡牌",
+                "boards-lede": "使用此陣容奪冠的範例場面",
+                "boards-locked-title": "範例場面為 Premium 會員專屬內容",
+                "see-premium": "了解 Premium 會員",
+                "boards-locked-text": "檢視每個陣容的範例場面。",
+                "cycles-subtitle": "陣容成形後用來買賣過牌的卡牌",
+                "addons-subtitle": "陣容成形後實用的搭配卡牌",
+                "not-found": "在目前的篩選條件下，清單中沒有這個陣容。",
+                "premium-lock": "Premium",
+                "back": "全部陣容"
+            },
+            "bg-dark-gifts": {
+                "title": "黑暗贈禮",
+                "lede": "檢視頂尖玩家如何選擇黑暗贈禮以及其表現數據"
+            },
+            "constructed-cards": {
+                "title": "構築卡牌"
+            },
+            "arena-classes": {
+                "title": "競技場職業"
+            },
+            "bg-cards": {
+                "lede": "檢視旅店中每張可購買卡牌對最終名次的影響幅度",
+                "title": "英雄戰場卡牌"
+            },
+            "arena-cards": {
+                "title": "競技場卡牌"
+            }
+        },
+        "help": {
+            "title": "說明中心",
+            "search": "搜尋教學指南與常見問題",
+            "guides": "教學指南",
+            "troubleshooting": "疑難排解",
+            "contact": "還是無法解決嗎？前往 Discord 詢問",
+            "discord": "前往 Discord 詢問",
+            "subtitle": "檢視設定 Firestone 的教學指南，並尋找常見問題的解決方案",
+            "no-results": "找不到符合「{{query}}」的結果。"
+        },
+        "ads": {
+            "muted": "已消音",
+            "close": "關閉廣告",
+            "label": "廣告",
+            "remove": "移除廣告"
         }
     },
     "archetype": {
@@ -8483,7 +8934,22 @@
         "yshaarj-warrior": "亞煞拉懼戰",
         "void-cthun-dh": "虛無靈魂克蘇恩惡獵",
         "yogg-paladin": "尤格薩倫聖",
-        "summoner-mage": "召喚(坐牢的曼納斯頓)法"
+        "summoner-mage": "召喚(坐牢的曼納斯頓)法",
+        "nzoth-paladin": "恩若司聖",
+        "bfu-vyranoth-dk": "BFU 維蘭諾斯死騎",
+        "bu-nzoth-dk": "BU 恩若司死騎",
+        "bbb-vyranoth-dk": "血魄維蘭諾斯死騎",
+        "harold-blood-dk": "血魄預兆死騎",
+        "ff-stego-herenn-dk": "FF 劍龍海瑞恩死騎",
+        "unholy-nzoth-dk": "穢邪恩若司死騎",
+        "nzoth-dh": "恩若司惡魔獵",
+        "uuu-nzoth-handbuff-dk": "穢邪恩若司手牌加加死騎",
+        "deathrattle-druid": "死聲德",
+        "ayaya-harold-rogue": "阿雅預兆盜賊",
+        "yogg-priest": "優格牧",
+        "yogg-warlock": "優格術",
+        "yogg-warrior": "優格戰",
+        "loh-cky-druid": "好運樂樂德魯伊"
     },
     "arena": {
         "overlay": {
@@ -8625,7 +9091,16 @@
         "undead_apm": "手速流不死族",
         "murloc_end_of_turn": "回合結束流魚人",
         "undead_eternal_knight": "永恆騎士流不死族",
-        "quilboar_gem_spam": "鮮血寶石流(熱氣勘測員)野豬人"
+        "quilboar_gem_spam": "鮮血寶石流(熱氣勘測員)野豬人",
+        "murloc_spell": "法術魚人",
+        "mech_divine_shield": "聖盾術流機械",
+        "elemental_bonus_keyword": "額外關鍵字流元素",
+        "dragon_end_of_turn": "回合結束流龍類",
+        "quilboar_bonus_keyword": "額外關鍵字流野豬人",
+        "elemental_deathrattle": "死亡之聲流元素",
+        "beast_goldrinn's_blessing": "戈德林的祝福流野獸",
+        "aberration_ooze": "汙泥怪流變異怪",
+        "demon_shop_buff": "旅店增益流惡魔"
     },
     "androidDeckTracker": {
         "onboarding": {
