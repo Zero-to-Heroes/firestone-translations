@@ -314,7 +314,11 @@
             "shattered": "已裂变",
             "discover": "发现",
             "interactable_object": "发动",
-            "cards_discarded_this_game": "弃牌"
+            "cards_discarded_this_game": "弃牌",
+            "bacon_mission": "任务",
+            "keyword_resilient": "坚韧",
+            "bacon_old_god": "神明",
+            "bacon_elemental_invocation": "元素祈咒"
         },
         "legendary-minion": "传说随从",
         "patch": "补丁 {{version}}.{{number}} 发布于{{date}}",
@@ -330,7 +334,8 @@
             "stealth": "潜行",
             "windfury": "风怒",
             "mega-windfury": "超级风怒",
-            "mana": "法力水晶"
+            "mana": "法力水晶",
+            "resilient": "坚韧"
         },
         "duration": {
             "min-sec": "{{min}}:{{sec}} 分",
@@ -691,7 +696,8 @@
                 "multiselect-reset-button": "重置",
                 "hotkey-text": "显示/隐藏:",
                 "no-hotkey-assigned": "未设置快捷键",
-                "close-button-tooltip": "关闭窗口"
+                "close-button-tooltip": "关闭窗口",
+                "multiselect-remove": "移除"
             },
             "ads": {
                 "support-the-dev": "支持开发者并移除广告",
@@ -725,6 +731,13 @@
                     "message": "严重错误：请更新游戏配置文件。点击在线查看更多信息。",
                     "title": "日志卡住了"
                 }
+            },
+            "redesign": {
+                "low-sample-tooltip": "这项统计的对局数不多，请谨慎参考",
+                "placement-bar-tooltip": "第{{place}}名：占{{value}}%的对局",
+                "locked-tooltip": "会员功能：订阅即可解锁",
+                "other": "其他",
+                "low-sample": "样本量较低"
             }
         },
         "tray": {
@@ -846,7 +859,8 @@
                 "load-runs-button": "点击加载更多轮次",
                 "deck-score-tooltip": "这是你的套牌分数，由你套牌中的所有卡牌的胜率计算得到",
                 "average-match-time": "平均对局时长 {{value}}",
-                "underground-run-name": "地下竞技场 {{value}} 胜"
+                "underground-run-name": "地下竞技场 {{value}} 胜",
+                "in-draft": "选牌中"
             },
             "empty-state": {
                 "title": "暂无信息",
@@ -862,7 +876,10 @@
                 "card-drawn-impact-tooltip": "“抽到影响”指卡牌抽到胜率（{{drawWinrate}}）与职业胜率的差值",
                 "card-deck-impact": "对套牌影响",
                 "card-deck-impact-tooltip": "“对套牌影响”指单卡在套牌中的胜率与职业胜率的差值",
-                "remove-locked-premium-info-tooltip": "永久隐藏此功能的信息框"
+                "remove-locked-premium-info-tooltip": "永久隐藏此功能的信息框",
+                "close-tracker-tooltip": "隐藏选牌记牌器。之后可以在设置中重新显示。",
+                "no-data-tooltip": "数据不足",
+                "draft-title": "选牌"
             },
             "card-stats": {
                 "header-drawn-winrate": "抽到胜率",
@@ -892,7 +909,9 @@
                 "header-deck-winrate-impact": "影响",
                 "header-pickrate-high-wins-variable-tooltip": "在地下竞技场至少获得 {{value}} 胜场，或在普通竞技场获得 {{value2}} 胜场的选取率",
                 "header-current-options": "当前选项",
-                "low-data-text": "数据不足。该卡牌仅在{{value}}场对局中出现，因此统计数据可能不准确。"
+                "low-data-text": "数据不足。该卡牌仅在{{value}}场对局中出现，因此统计数据可能不准确。",
+                "header-picked": "选取率",
+                "header-your-deck": "你的套牌"
             },
             "class-tier-list": {
                 "header-hero-name": "职业名",
@@ -909,11 +928,14 @@
                     "cell-tooltip": "{{games}} 场对局中获得 {{wins}} 场胜利",
                     "global-column-tooltip": "该职业在所有英雄技能中的综合胜率",
                     "reset-sort-corner": "恢复默认行列顺序"
-                }
+                },
+                "header-placements": "排名"
             },
             "deck-details": {
                 "picks-header": "抓牌选项",
-                "deck-summary-header": "轮次总览"
+                "deck-summary-header": "轮次总览",
+                "option-header": "选项{{value}}",
+                "deck-title": "套牌 - {{value}}张卡牌"
             },
             "card-search-tooltip": "你可以使用英文半角逗号(,)来同时搜索多张卡牌。",
             "personal-stats": {
@@ -1210,7 +1232,9 @@
                 "in-packs": "在 {{value}} 个卡牌包中",
                 "browse-set-button": "浏览扩展包",
                 "total-non-golden-cards": "收集的非金色卡总数",
-                "total-golden-cards": "已收集的金色、钻石和异画卡总数"
+                "total-golden-cards": "已收集的金色、钻石和异画卡总数",
+                "golden": "金色",
+                "owned": "已拥有"
             },
             "empty-state": {
                 "no-missing-card-in-set": {
@@ -1233,6 +1257,18 @@
                     "title": "暂无内容",
                     "subtitle": "请启动炉石传说以同步“我的收藏”。"
                 }
+            },
+            "card-versions": {
+                "owned": "已拥有{{value}}张",
+                "diamond": "钻石",
+                "golden": "金色",
+                "normal": "普通",
+                "signature": "异画",
+                "title": "版本"
+            },
+            "card-back": {
+                "not-owned": "未拥有",
+                "owned": "已拥有"
             }
         },
         "share": {
@@ -1344,17 +1380,17 @@
                 }
             },
             "matchup-info": {
-                "opponents-popularity-header": "对手职业明细",
-                "total-matches-header": "对战场数",
-                "win-percent-header": "胜率",
-                "win-total-header": "胜-负",
-                "win-play-percent-header": "先手胜率",
+                "opponents-popularity-header": "对手职业",
+                "total-matches-header": "对局场数",
+                "win-percent-header": "胜",
+                "win-total-header": "胜 - 负",
+                "win-play-percent-header": "先手",
                 "win-play-total-header": "先手",
                 "matches-going-first": "先手对战 {{totalMatches}} 局",
-                "win-coin-percent-header": "后手胜率",
+                "win-coin-percent-header": "后手",
                 "win-coin-total-header": "后手",
                 "matches-going-second": "后手对战 {{totalMatches}} 局",
-                "total-header": "总计",
+                "total-header": "全部",
                 "show-as-percent-button-label": "显示百分比",
                 "reset-button-label": "重置统计数据",
                 "reset-button-tooltip": "重置当前套牌胜负数据。之前的对战仍将出现在回放选项卡中。",
@@ -1363,18 +1399,21 @@
                 "delete-button-label": "删除套牌",
                 "delete-button-step-2": "删除",
                 "delete-confirmation": "这将从您的数据中永久删除这副套牌的记录，且无法撤销。",
-                "delete-tooltip": "删除您的套牌。这将无法撤消。如果您只想隐藏它，请考虑将其存档。"
+                "delete-tooltip": "删除您的套牌。这将无法撤消。如果您只想隐藏它，请考虑将其存档。",
+                "title": "对战记录",
+                "opponent-header": "对手"
             },
             "deck-details": {
                 "copy-deck-code-button": "复制套牌代码",
                 "deck-archived": "套牌已存档，但仍计入全局统计。如果您想要忽略它，请排除此版本",
                 "export-deck-picture-copied": "已复制到剪贴板！",
-                "export-deck-picture-button": "复制图片",
+                "export-deck-picture-button": "复制套牌图片",
                 "export-deck-picture-tooltip": "将套牌列表以图片形式复制到剪贴板",
-                "export-deck-picture-failed": "截图失败",
+                "export-deck-picture-failed": "无法生成图片",
                 "export-deck-picture-still-working": "仍在处理中...",
-                "export-deck-picture-working": "正在截取高分辨率截图...",
-                "export-deck-picture-copied-tooltip": "现在可以将其粘贴到你常用的社交网络了"
+                "export-deck-picture-working": "正在生成图片...",
+                "export-deck-picture-copied-tooltip": "现在可以将其粘贴到你常用的社交网络了",
+                "deck-list-title": "套牌列表"
             },
             "deck-recap": {
                 "overall-stats-header": "数据总览",
@@ -1391,7 +1430,11 @@
                 "move-button-tooltip": "拖动到另一个同职业的套牌上可以合并为同一套牌的不同版本",
                 "archive-button-tooltip": "存档这副套牌(您可以稍后还原它)",
                 "restore-button-tooltip": "还原这副套牌",
-                "default-deck-name": "套牌名称"
+                "default-deck-name": "套牌名称",
+                "games-one": "1场对局",
+                "created-short": "创建于 {{value}}",
+                "few-games-tooltip": "少于{{value}}场对局，因此数据不完全可靠",
+                "games-many": "{{value}}场对局"
             },
             "decks": {
                 "empty-state-title": "暂无记录",
@@ -1404,7 +1447,9 @@
                     "click-to-view-all-stats-tooltip": "再次点击查看包含所有版本的统计数据"
                 },
                 "group-name-label": "分组名称",
-                "group-name-edit-tooltip": "编辑分组名称"
+                "group-name-edit-tooltip": "编辑分组名称",
+                "deck-count-one": "1副套牌",
+                "deck-count-many": "{{value}}副套牌"
             },
             "ladder-stats": {
                 "title-player": "己方职业明细",
@@ -1417,7 +1462,10 @@
                 "tab-selection": {
                     "overview": "概览",
                     "matchups": "匹配"
-                }
+                },
+                "matrix-title": "按对局职业统计胜率",
+                "turn-order-all": "先/后手总计",
+                "cell-tooltip": "{{games}}场对局"
             },
             "personal-stats-ranking": {
                 "header": "晋级赛"
@@ -1437,15 +1485,33 @@
                 "turns-to-lose": "败局回合数",
                 "winrate": "胜率",
                 "winrate-first": "先手胜率",
-                "winrate-coin": "后手胜率"
+                "winrate-coin": "后手胜率",
+                "games": "场数",
+                "going-first": "先手",
+                "on-the-coin": "后手",
+                "time-played": "游戏时长"
             },
             "deckbuilder": {
                 "choose-your-format-title": "选择模式",
-                "choose-your-class-title": "选择职业",
+                "choose-your-class-title": "新套牌：选择模式和职业",
                 "build-your-deck-title": "构筑套牌",
                 "go-back-format": "模式：{{formatName}} - 点击返回模式选择界面",
                 "go-back-class": "职业：{{className}} - 点击返回职业选择界面",
-                "import-deck-button-tooltip": "从剪贴板导入套牌代码"
+                "import-deck-button-tooltip": "从剪贴板导入套牌代码",
+                "format-label": "模式",
+                "average-cost": "平均法力消耗",
+                "deck-complete": "套牌完成",
+                "issue-too-many-copies": "{{value}}的数量过多",
+                "issue-too-many-cards": "超出{{value}}张卡牌",
+                "dust-to-craft": "合成所需奥术之尘",
+                "cards-to-go": "还差{{value}}张卡牌",
+                "drafts-title": "你的草稿",
+                "owned-only": "仅显示已拥有",
+                "owned-only-tooltip": "仅显示你拥有的卡牌",
+                "craft-cost-tooltip": "尚未收藏：合成一张所需的奥术之尘",
+                "drafts-continue": "继续",
+                "drafts-delete": "删除此草稿",
+                "rename-tooltip": "重命名套牌"
             },
             "meta": {
                 "archetype-header": "套牌类型",
@@ -1466,7 +1532,10 @@
                     "no-data-empty-state-title": "我们没有此套牌/分段/时间/模式组合的数据",
                     "archetype-core-cards-header-tooltip": "在此类型套牌的多数套牌中出现的卡牌",
                     "removed-cards-header-tooltip": "不在套牌中的核心卡牌",
-                    "added-cards-header-tooltip": "套牌中的非核心卡牌"
+                    "added-cards-header-tooltip": "套牌中的非核心卡牌",
+                    "added-cards-empty": "这套牌没有在核心卡组的基础上加入新卡牌",
+                    "removed-cards-empty": "这套牌包含所有核心卡牌",
+                    "cards-count": "- {{value}}"
                 },
                 "cards-header": "卡牌",
                 "class-header": "职业",
@@ -1512,10 +1581,38 @@
                             "all": "后手",
                             "play": "先手",
                             "coin": "后手"
-                        }
+                        },
+                        "toss-hint": "超过 50% 的对局中都保留了这些牌，但保留它们会降低胜率",
+                        "times-discovered-header": "发现次数",
+                        "times-discovered-header-tooltip": "此卡牌被发现的次数。"
                     },
                     "deck-type": "套牌列表",
-                    "archetype-type": "套牌类型"
+                    "archetype-type": "套牌类型",
+                    "overview": {
+                        "best-matchups": "最佳匹配",
+                        "mulligan-advice": "起手换牌建议",
+                        "worst-matchups": "最劣对局",
+                        "compared-with-archetype": "与该套牌类型比较",
+                        "keep": "保留",
+                        "mana-curve": "法力曲线",
+                        "games": "{{value}}场对局",
+                        "toss": "换牌",
+                        "toss-tooltip": "在 {{keepRate}}% 的对局中都保留了这些牌，但保留它们会降低胜率",
+                        "no-matchups": "与各职业对阵的对局数据都还不足",
+                        "no-mulligan": "起手换牌数据还不足",
+                        "keep-tooltip": "保留此牌起手时的胜率变化，与套牌平均胜率相比",
+                        "most-played-list": "最常用列表",
+                        "vs-core-header": "对比核心卡组",
+                        "share-header": "占比",
+                        "variant-header": "变体",
+                        "variant-name": "变体{{value}}",
+                        "variants": "变体",
+                        "variations-summary": "添加了{{added}}张卡牌，移除了{{removed}}张核心卡牌",
+                        "no-variants": "打开该套牌类型的套牌列表",
+                        "variants-legend": "对局场次、该卡组类型的占比、胜率，以及相较于核心卡组新增（绿色）或移除（红色）的卡牌。",
+                        "core-only": "仅核心卡牌",
+                        "curve-tooltip": "{{count}}张消耗{{cost}}点法力值的卡牌"
+                    }
                 },
                 "archetype": {
                     "archetype-core-cards-header": "关键卡牌"
@@ -1531,7 +1628,12 @@
                 "winrate-first-header": "先手",
                 "winrate-second-header": "后手",
                 "load-error": "检查你的网络连接并重试。",
-                "load-error-title": "无法载入这些统计数据"
+                "load-error-title": "无法载入这些统计数据",
+                "overview-header": "概览",
+                "games-label": "场对局",
+                "free-deck": "免费",
+                "dust-unit": "奥术之尘",
+                "low-sample-tooltip": "少于{{value}}场对局：胜率仅供参考"
             },
             "notifications": {
                 "turn-start-message": "该你出牌了（第 {{value}} 回合）！",
@@ -1658,7 +1760,9 @@
                         "avg-mmr-gain": "平均上分",
                         "avg-mmr-gain-tooltip": "每场比赛平均上分",
                         "avg-mmr-loss": "平均掉分",
-                        "avg-mmr-loss-tooltip": "每场对战平均掉分"
+                        "avg-mmr-loss-tooltip": "每场对战平均掉分",
+                        "everyone": "所有玩家",
+                        "you": "您"
                     },
                     "last-warbands": {
                         "title": "最近 {{value}} 场对战",
@@ -1677,29 +1781,37 @@
                         "place-default": "第 {{value}}"
                     },
                     "winrate-stats": {
-                        "community-label": "此英雄平均值",
+                        "community-label": "英雄平均",
                         "community-tooltip": "此英雄每轮战斗的平均胜率（赢得战斗的几率百分比）",
-                        "your-label": "当前对局",
+                        "your-label": "你的平均",
                         "your-tooltip": "您使用此英雄的数值",
                         "turn-label": "回合",
                         "winrate-label": "胜率"
                     },
                     "warband-stats": {
-                        "community-label": "此英雄平均值",
+                        "community-label": "英雄平均",
                         "community-tooltip": "每轮战斗开始时场上的平均总属性值（攻击力+生命值）",
-                        "your-label": "当前对局",
+                        "your-label": "你的平均",
                         "your-tooltip": "您使用此英雄的数值",
                         "turn-label": "回合",
                         "stat-label": "属性值"
                     },
                     "mmr": {
                         "empty-state-message": "在酒馆战棋中使用此英雄以开启记录"
+                    },
+                    "brackets": {
+                        "period-tooltip": "金色折线统计的是你的对局。括号折线始终使用最新的全球数据。",
+                        "empty": "暂时还没有该英雄的数据",
+                        "all": "全部玩家",
+                        "top": "前{{value}}%",
+                        "chip-tooltip": "显示或隐藏此行"
                     }
                 },
                 "rating": {
                     "title": "排名积分/对战场数",
                     "empty-state-message": "快去玩一场酒馆战棋",
-                    "axis-label": "等级"
+                    "axis-label": "等级",
+                    "auto-region": "当前显示{{value}}，即你最近一场对局所在的区服。你可以在上方的筛选器中选择其他区服。"
                 },
                 "records": {
                     "title": "最佳创纪录英雄",
@@ -1737,7 +1849,13 @@
                         "watch-replay-tooltip": "观看获得此纪录的回放"
                     },
                     "record-broken-tooltip": "您打破了您的个人记录！"
-                }
+                },
+                "highest-rating": "最高排名积分",
+                "matches": "对战局数",
+                "placements": "排名",
+                "time-played": "游戏时长",
+                "top-4": "前四",
+                "average-placement": "平均排名"
             },
             "tier-list": {
                 "header": "英雄评级表 ( {{value}} 场对战) ",
@@ -1781,13 +1899,17 @@
                 "header-pickrate": "选取率",
                 "header-card-details": "卡牌",
                 "card-search-placeholder": "搜索卡牌…",
-                "header-impact-tooltip": "使用这张牌时，最终位次平均会发生多少变化",
+                "header-impact-tooltip": "在该回合打出此牌后，最终名次的变化。仅显示该回合打出次数至少为50次的卡牌。",
                 "header-impact": "影响",
                 "header-card-image": "酒馆等级",
                 "tavern-tier": "酒馆等级{{value}}",
                 "impact-hidden-tooltip": "请在上方的下拉菜单中选择一个具体回合，以显示在该回合打出这张牌的影响",
                 "major-timewarped-tier": "大型时空扭曲",
-                "minor-timewarped-tier": "小型时空扭曲"
+                "minor-timewarped-tier": "小型时空扭曲",
+                "impact-needs-turn": "影响取决于打出卡牌的回合：请在“回合”筛选器中选择一个回合进行查看。",
+                "quests-empty-title": "无任务数据",
+                "header-your-position": "你的平均",
+                "quests-empty-subtitle": "当前酒馆战棋规则轮换中没有任务，或暂时没有符合这些筛选条件的对局。"
             },
             "bgs-tier-list": {
                 "header": "任务评级表 ( {{value}} 场对战) "
@@ -1846,13 +1968,15 @@
                         "hero-power": "英雄技能"
                     }
                 },
-                "outdated": "此内容是对英雄技能的旧版本撰写的"
+                "outdated": "此内容是对英雄技能的旧版本撰写的",
+                "written-by-top-player": "由顶尖玩家撰写"
             },
             "compositions": {
                 "contributors": {
                     "info": "结合了纯粹的大数据与顶级酒馆战棋玩家的见解。",
                     "text": "由顶级酒馆战棋玩家精心打造的流派和技巧",
-                    "header": "由职业玩家提供"
+                    "header": "由职业玩家提供",
+                    "credentials": "多次登顶排行榜榜首"
                 },
                 "columns": {
                     "core-cards": "核心卡牌",
@@ -1867,7 +1991,8 @@
                     "first-percent": "强度",
                     "first-percent-tooltip": "反映了此流派在所有取得第一名的对局中所占的百分比，并根据各种偏差进行了调整。",
                     "recommended-cards": "推荐卡牌",
-                    "cycle-cards": "循环刷牌"
+                    "cycle-cards": "循环刷牌",
+                    "timewarped-cards": "时空扭曲"
                 },
                 "advice": {
                     "title": "策略"
@@ -2008,6 +2133,12 @@
                 "gift-tooltip": "{{name}}：出现时有 {{pickRate}}% 的概率被选取，影响为 {{impact}}（出现 {{offers}} 次）",
                 "popularity-tooltip": "每个圆点代表出现1000次以上的黑暗之赐。越靠右，表示出现时被选择的频率越高；越靠上，表示选择该黑暗之赐的玩家名次优于同回合选择其他黑暗之赐的玩家。",
                 "turn-by-turn-tooltip": "选取率：此黑暗之赐出现在3选1选项中时被玩家选取的频率。<br/>影响力：该回合选择此黑暗之赐的玩家平均最终名次，减去该回合选择任意黑暗发现选项的所有玩家的平均最终名次。"
+            },
+            "perfect-games": {
+                "header-tribes": "本局大厅中的随从类型",
+                "header-composition": "流派",
+                "header-board": "最终阵容",
+                "header-rating": "排名积分"
             }
         },
         "duels": {
@@ -2344,7 +2475,9 @@
             },
             "class-icon-toggle": {
                 "label": "使用职业图标",
-                "tooltip": "切换 职业图标/英雄头像"
+                "tooltip": "切换 职业图标/英雄头像",
+                "class-icons": "职业图标",
+                "hero-portraits": "英雄肖像"
             },
             "merc-details-toggle": {
                 "label": "显示详情",
@@ -2353,7 +2486,9 @@
             "list": {
                 "load-more-button": "点击加载更多回放...",
                 "empty-state-title": "暂无历史记录",
-                "empty-state-subtitle": "快去开始一场对战以开启记录"
+                "empty-state-subtitle": "快去开始一场对战以开启记录",
+                "day-summary-rating": "今天{{games}}场对局中的排名积分变化",
+                "day-summary-record": "今天{{games}}场对局中的胜负数"
             },
             "in-game": {
                 "error": {
@@ -2448,7 +2583,15 @@
             "copy-deck-tooltip": "点击复制高胜率套牌到剪贴板",
             "with-name": "本周的乱斗模式是： {{name}} (开始于 {{date}} )",
             "no-name": "乱斗模式，开始于 {{date}}",
-            "non-buildable-warning-tooltip": "在本期乱斗中，这个职业的所有热门套牌都含有你收藏中缺失的卡牌"
+            "non-buildable-warning-tooltip": "在本期乱斗中，这个职业的所有热门套牌都含有你收藏中缺失的卡牌",
+            "games": "场数",
+            "top-decks": "顶尖套牌",
+            "buildable": "你可以用自己的收藏组建一套顶尖套牌",
+            "average-winrate": "平均胜率",
+            "copy-deck": "复制套牌",
+            "few-games": "对局场数较少",
+            "average-mark-tooltip": "此标记表示 Firestone 用户在该场乱斗中的平均胜率（{{value}}%）",
+            "started": "开始"
         },
         "lottery": {
             "title": "抽奖点数",
@@ -2683,7 +2826,28 @@
         "cards": {
             "back-to-assemble": "所有拼装卡牌",
             "back-to-discover": "所有发现卡牌",
-            "stats": "统计数据"
+            "stats": "统计数据",
+            "class-filter-placeholder": "职业",
+            "search-card-placeholder": "搜索卡牌…",
+            "assemble-base-header": "基础随从 - 全部{{value}}个",
+            "no-card-matches": "没有符合这些筛选条件的卡牌",
+            "assemble-seen-tooltip": "出现率：该随从出现在基础选项中的频率",
+            "assemble-show-all": "显示全部{{value}}个随从",
+            "assemble-show-less": "收起",
+            "discover-filters": {
+                "all-costs": "全部法力消耗",
+                "all-rarities": "全部稀有度",
+                "rarity-common": "普通",
+                "rarity-epic": "史诗",
+                "rarity-rare": "稀有",
+                "cost": "{{value}}点法力值",
+                "all-formats": "全部",
+                "rarity-legendary": "传说",
+                "standard-only": "仅标准模式"
+            },
+            "class-header": "职业",
+            "assemble-left-part": "左侧部分",
+            "assemble-right-part": "右侧部分"
         },
         "replay-viewer": {
             "coming-soon": {
@@ -3056,7 +3220,9 @@
         "mulligan": "起手换牌",
         "current-turn": "第{{value}}回合",
         "player-current-turn-tooltip": "您当前回合持续的时长。默认情况下，回合时长为75秒，此时长可被动画效果延长。",
-        "player-total-turn-tooltip": "这场对局的总时长"
+        "player-total-turn-tooltip": "这场对局的总时长",
+        "turn-label": "回合",
+        "total-label": "总计"
     },
     "counters": {
         "attack": {
@@ -3442,7 +3608,7 @@
         },
         "grouped": {
             "title": "计数器",
-            "player": "玩家",
+            "player": "您",
             "opponent": "对手"
         },
         "dead-minions-this-turn": {
@@ -3739,7 +3905,7 @@
         "subtitle-2": "它有两个主要组成部分：游戏内浮窗，提供实时信息以帮助你做出最佳决策，以及一个桌面应用程序，显示你的所有对局、卡牌收藏等统计数据。"
     },
     "new-version": {
-        "title": "版本{{value}}",
+        "title": "更新内容 - 版本{{value}}",
         "dont-show-again": "不再显示",
         "dont-show-again-secondary": "您可以在设置中更改",
         "confirm-button": "知道了",
@@ -3896,7 +4062,8 @@
             "other-generated": "其他（衍生）",
             "discovery": "发现",
             "current-effects": "当前效果",
-            "void": "虚空"
+            "void": "虚空",
+            "legendary-bucket": "传说团队 - {{cardName}}"
         },
         "cards-in-hand-tooltip": "手牌",
         "cards-left-in-deck-tooltip": "牌库",
@@ -3958,7 +4125,7 @@
                 "no-mulligan-data": "无数据",
                 "no-mulligan-data-tooltip": "暂无此类型套牌的起手调度数据",
                 "locked-premium-info-tooltip": "成为会员可查看你的套牌的详细调度数据。你每日可以免费使用此功能{{value}}次",
-                "deck-mulligan-overview-title": "卡牌起手调度总览",
+                "deck-mulligan-overview-title": "起手换牌",
                 "deck-mulligan-overview-footer": "{{format}} | {{rankBracket}} | vs {{opponentClass}} | {{sampleSize}} 场对局",
                 "mulligan-keep-rate-tooltip": "此牌在起始手牌中的保留率",
                 "mulligan-keep-rate": "保留率%",
@@ -3992,7 +4159,13 @@
                 "sample-size-both": "{{community}} 社区 / {{personal}} 个人",
                 "personal-min-games-warning-never": "此浮窗已禁用个人统计，因此将继续显示社区数据。可前往“设置 → 记牌器 →起手调度”更改此设置。",
                 "personal-min-games-warning": "你的统计需要使用这套牌进行 {{threshold}} 场对局（当前为 {{current}} 场）。在达到要求前，此浮窗将继续显示社区数据。可前往“设置 → 记牌器 → 起手换牌”更改此设置。",
-                "sample-size-tooltip-personal": "你使用这套牌进行且包含逐卡换牌数据的对局数量"
+                "sample-size-tooltip-personal": "你使用这套牌进行且包含逐卡换牌数据的对局数量",
+                "chip-opponent": "对手",
+                "chip-period": "期间",
+                "chip-rank": "排名",
+                "loading": "正在加载起手换牌数据…",
+                "chip-format": "模式",
+                "chip-turn": "回合"
             },
             "lobby": {
                 "close-button-tooltip": "禁用套牌概览。您可以在设置中重新激活它",
@@ -4003,7 +4176,9 @@
                     "global-stats-subtitle": "全球套牌列表统计",
                     "title": "套牌数据",
                     "global-stats-tooltip": "此数据是针对套牌中的卡完全相同的套牌的统计数据，而顶部的统计数据是对整个套牌类型的。"
-                }
+                },
+                "tab-cards": "卡牌",
+                "tab-mulligan": "起手换牌"
             },
             "discover": {
                 "will-be-active": "可触发",
@@ -4049,7 +4224,11 @@
         "card-tooltip-assemble-other-class": "非{{ class }}",
         "card-tooltip-assemble-pick-rate": "选取率",
         "card-tooltip-assemble-sort-by": "排序方式",
-        "assembled-card": "已拼装：“{{value}}”"
+        "assembled-card": "已拼装：“{{value}}”",
+        "unknown-cards-count": "{{value}}张未知卡牌",
+        "unknown-card-kept": "起手保留",
+        "gift-created-by-unknown": "由其他卡牌创建",
+        "unknown-card-drawn": "第{{value}}回合抽到"
     },
     "battlegrounds": {
         "menu": {
@@ -4094,7 +4273,9 @@
             "temp-result-text": "模拟进行中",
             "locked-premium-info": "解锁快速模拟",
             "temp-result-tooltip": "你当前看到的是半途结果；模拟仍在进行，最终结果可能改变",
-            "odds-banner-label": "对战胜率"
+            "odds-banner-label": "对战胜率",
+            "waiting-for-next-board": "得知下一位对手的阵容后，即可查看战斗胜率",
+            "waiting-for-boards": "正在模拟下一场战斗…"
         },
         "sim": {
             "add-minion-button-tooltip": "点击添加一个随从",
@@ -4141,7 +4322,7 @@
             "quest-reward-title": "任务奖励",
             "quest-reward-header": "任务奖励",
             "quest-reward-search-placeholder": "搜索任务奖励",
-            "select-quest-reward-placeholder": "选择一个任务奖励",
+            "select-quest-reward-placeholder": "选择任务奖励",
             "select-hero-placeholder": "选择一个英雄技能",
             "hero-selection-title": "英雄",
             "heroes-header": "英雄",
@@ -4214,7 +4395,7 @@
             "haunted-carapace-health-tooltip": "寄灵龟甲提供的额外生命值",
             "haunted-carapace-attack": "寄灵龟甲攻击力",
             "haunted-carapace-attack-tooltip": "寄灵龟甲提供的额外攻击力",
-            "select-trinket-placeholder": "选择一个饰品",
+            "select-trinket-placeholder": "选择饰品",
             "gold-spent-this-game": "本局对战花费的铸币",
             "goldrinn-attack": "戈德林攻击力",
             "goldrinn-health": "戈德林生命值",
@@ -4251,7 +4432,33 @@
             "eternal-knight-health-buff-tooltip": "本局对战中你的“永恒骑士”获得的固定生命值加成（例如来自永恒肖像）",
             "golden-minions-played-this-game-tooltip": "你在本局对战中使用过的金色随从数量",
             "cards-discarded-this-game": "本局对战中弃掉的卡牌",
-            "cards-discarded-this-game-tooltip": "你在本局对战中弃掉了多少卡牌"
+            "cards-discarded-this-game-tooltip": "你在本局对战中弃掉了多少卡牌",
+            "enchantments-all": "全部",
+            "mode-duos": "双打",
+            "enchantment-search-placeholder": "搜索额外效果…",
+            "select-a-quest-reward": "选择任务奖励",
+            "mode-solo": "单人",
+            "select-a-hero": "选择英雄",
+            "stored-value-1": "数值1",
+            "stored-value-2": "数值2",
+            "enchantments-set": "已设置",
+            "add-button": "添加",
+            "add-minion-title": "添加随从",
+            "add-enchantment-placeholder": "添加额外效果…",
+            "add-and-pick-next": "添加并选择下一个",
+            "minion-duplicate": "复制",
+            "minion-edit": "编辑",
+            "enchantments-title": "附加效果",
+            "keywords-title": "关键词",
+            "minion-move": "移至队友",
+            "enchantments-none": "无额外效果",
+            "out-of-date": "已过期",
+            "minion-remove": "移除",
+            "select-a-hero-power": "选择英雄技能",
+            "select-a-trinket": "选择饰品",
+            "shared-health": "共享总生命值",
+            "stored-values-title": "已存储的数值",
+            "swap-teammate": "交换"
         },
         "hero-stats": {
             "finishes-title": "已完成",
@@ -4270,10 +4477,16 @@
             "strategies-link-tooltip": "将打开单独窗口来显示这个英雄的玩法建议",
             "avg-position-details-tooltip-base-value": "基础值",
             "avg-position-details-tooltip-details-text": "所有玩家扮演这个英雄在此分段时的平均排名，受下列因素影响",
-            "avg-position-details-tooltip-hero-average": "英雄平均值",
+            "avg-position-details-tooltip-hero-average": "英雄平均",
             "avg-position-details-tooltip-estimated-position": "预计名次",
             "avg-position-details-tooltip-lobby-tribes": "本局大厅中的随从类型",
-            "pick-rate-label": "选取率："
+            "pick-rate-label": "选取率：",
+            "card-avg-place": "平均名次",
+            "best-timings-title": "最佳时机",
+            "card-pick-rate": "选取率",
+            "placements-title": "排名",
+            "card-your-games": "你的对局",
+            "you-value": "你{{value}}"
         },
         "hero-selection": {
             "achievement-completed": "完成成就",
@@ -4282,7 +4495,7 @@
             "tier-list-title-tooltip": "筛选后共计 {{totalMatches}} 场（更改主应用程序中的筛选规则将更新数据）：",
             "tier-list-title-footer": "最近更新于 {{lastUpdateDate}}",
             "not-enough-data-points-warning": "此英雄的样本数量太少（仅{{value}}个数据点），因此数据将被剔除。你可以试试取消某些战棋数据页的筛选。",
-            "average-position": "位次",
+            "average-position": "平均名次",
             "tier": "等级",
             "locked-premium-info-tooltip": "订阅会员查看详细的英雄数据。此功能每日可免费使用{{value}}次。",
             "tribes-impact": "随从类型影响",
@@ -4344,10 +4557,18 @@
                 "mmr-tooltip": "该玩家的预测等级分数。我们仅仅使用排行榜上的玩家昵称获取此数据（可能存在同名昵称），所以并不保证精准，尤其是在低分段。",
                 "mmr": "{{value}} 排名积分",
                 "trinkets-empty-state": "无饰品",
-                "trinkets-title": "饰品"
+                "trinkets-title": "饰品",
+                "last-fights-title": "最近战斗",
+                "last-opponent-tag": "上一个对手",
+                "mmr-unit": "等级积分",
+                "win-streak": "{{value}}连胜",
+                "last-fight-tooltip": "第{{turn}}回合对阵{{hero}}：造成{{damage}}点伤害",
+                "turn-short": "第{{value}}回合",
+                "mmr-unknown-tooltip": "等级积分未知：在公开排行榜中找不到这位玩家",
+                "leaderboard-list-title": "大厅"
             },
             "minions-list": {
-                "reset-button": "重置",
+                "reset-button": "重置高亮提示",
                 "mechanics-tier-tooltip": "查看全部{{value}}类型的卡牌。右键点击在酒馆中特殊标记全部{{value}}卡牌。",
                 "buddies-tier-tooltip": "查看所有战棋伙伴",
                 "highlight-tribe": "点击以特殊标记酒馆中所有的 {{value}}",
@@ -4374,10 +4595,10 @@
                 "navigation": {
                     "compositions-tooltip": "阵容构成",
                     "compositions": "流派",
-                    "mechanics": "分类",
+                    "mechanics": "机制",
                     "tiers": "等级",
                     "tribes": "随从类型",
-                    "tiers-tribes": "随从"
+                    "tiers-tribes": "卡牌"
                 },
                 "spells-tier-tooltip": "法术",
                 "tribe-category-tooltip": "查看全部{{tribeName}}类型的卡牌。右键点击在酒馆中高亮显示全部{{tribeName}}卡牌。",
@@ -4409,11 +4630,14 @@
                         "very-hard": "非常困难"
                     },
                     "recommended-cards-header": "推荐卡牌",
-                    "recommended-cards-header-tooltip": "强烈推荐包含在阵容中的卡牌，即使在没有它们的情况下流派仍然可行"
+                    "recommended-cards-header-tooltip": "强烈推荐包含在阵容中的卡牌，即使在没有它们的情况下流派仍然可行",
+                    "timewarped-header-tooltip": "如果能拿到稀有的时空扭曲卡牌，它们会大幅强化这个流派",
+                    "timewarped-header": "时空扭曲"
                 },
                 "tier-category-tooltip": "查看所有{{value}}级卡牌。右键点击高亮显示酒馆中的所有{{value}}级卡牌。",
                 "hide-all-mechanics-tooltip": "折叠“能力”标签以仅显示主要关键词",
-                "show-all-mechanics-tooltip": "展开“能力”标签以显示所有支持的关键词"
+                "show-all-mechanics-tooltip": "展开“能力”标签以显示所有支持的关键词",
+                "card-count": "{{value}}张卡牌"
             },
             "quests": {
                 "turn-to-complete-tooltip": "当前分段的任务难度（数值越低越容易）：完成此任务平均需要{{averageTurnsToComplete}}回合，此英雄平均需要{{turnsToCompleteForHero}}回合，难度调整为{{turnsToCompleteImpact}}",
@@ -4443,14 +4667,19 @@
             },
             "trinkets": {
                 "placement-title-tooltip": "选择此饰品的玩家的平均最终排名",
-                "placement-title": "平均位次",
+                "placement-title": "平均排名",
                 "global-header": "全局",
                 "pick-rate-title-tooltip": "此饰品的选取频率",
                 "pick-rate-title": "选取率",
                 "high-mmr-header": "前{{value}}%",
                 "high-mmr-header-tooltip": "仅顶尖分段玩家的数据",
                 "global-header-tooltip": "全分段玩家的数据",
-                "view-tips": "查看提示"
+                "view-tips": "查看提示",
+                "avg-place": "平均名次",
+                "bracket-all": "全部玩家",
+                "stats-for": "{{value}} 的数据。将鼠标悬停在数字上可查看 {{other}}。",
+                "picked": "选取率",
+                "bracket-top-25": "前25%的玩家"
             },
             "action-count": {
                 "actions-title": "本回合操作数",
@@ -4545,12 +4774,16 @@
                 "pool": "池",
                 "rules": "规则",
                 "wiki-source": "来源：",
-                "timings": "时机"
+                "timings": "时机",
+                "group-later": "稍后到达",
+                "group-last-chance": "最后机会",
+                "group-open": "现已开启",
+                "expired-folded": "已不再提供{{value}}种黑暗之赐"
             }
         },
         "post-match-stats": {
             "title": "上场对战数据",
-            "final-board": "您的最终阵容",
+            "final-board": "你的最终阵容",
             "current-board": "您的当前阵容",
             "final-position": "对局结束：第{{position}}名",
             "live-stats-title": "实时数据 - 第 {{turn}} 回合",
@@ -4572,18 +4805,21 @@
                 "empty-state-subtitle": "更早的对战或过长的对战将没有详细的回合记录"
             },
             "winrate-stats": {
-                "community-label": "此英雄平均值",
-                "your-label": "当前回合",
+                "community-label": "英雄平均",
+                "your-label": "当前对局",
                 "turn-label": "回合",
                 "winrate-label": "胜率"
             },
             "warband-stats": {
-                "community-label": "此英雄平均值",
+                "community-label": "英雄平均",
                 "your-label": "当前对局",
                 "turn-label": "回合",
                 "stat-label": "属性值",
                 "delta-label": "此回合 +{{delta}}"
-            }
+            },
+            "damage-legend": "本局伤害：",
+            "damage-taken": "受到了",
+            "damage-dealt": "造成了"
         },
         "overlay-button": {
             "tooltip": "点击显示/隐藏此应用窗口"
@@ -4591,7 +4827,9 @@
         "banned-tribes": {
             "exceptions": "特例: {{value}}",
             "exceptions-tooltip": "这场对战中将不会出现 {{tribeNames}} 。 {{exceptions}}",
-            "available-tooltip": "本局对战中将出现 {{tribeNames}} 。"
+            "available-tooltip": "本局对战中将出现 {{tribeNames}} 。",
+            "title-banned": "禁用随从类型",
+            "title-available": "大厅随从类型"
         },
         "board": {
             "seen-just-now": "上回合阵容",
@@ -4599,7 +4837,9 @@
             "opponent-not-met": "您未曾与这名对手交手",
             "last-board-empty": "上次遇见时空场",
             "total-damage": "伤害总计",
-            "stats-share-warning": "由于酒馆战棋的内部代码设定，多个同类的随从以及金色的随从会共享统计的数值"
+            "stats-share-warning": "由于酒馆战棋的内部代码设定，多个同类的随从以及金色的随从会共享统计的数值",
+            "seen-one-turn-ago": "1回合前的阵容",
+            "final-board": "你的最终阵容"
         },
         "empty-state-title": "暂无记录",
         "empty-state-subtitle": "快去玩一场酒馆战棋"
@@ -4675,7 +4915,8 @@
             "all-time": "所有时段的数据",
             "current-season": "当前赛季",
             "tooltip": "点击更改赛季回顾中显示的统计数据的时间范围"
-        }
+        },
+        "unknown-rating-change": "本场对局的积分变化未知"
     },
     "quests": {
         "quests-completed": "您已完成所有任务",
@@ -4964,7 +5205,14 @@
                 "disable-hardware-acceleration-tooltip": "使用 CPU 而非显卡渲染应用窗口和浮窗。这可以降低应用的显存占用，但动画和滚动可能会占用更多 CPU。如果出现显示异常或窗口空白，也可以尝试启用此选项。更改后需重启应用。",
                 "close-app-on-game-exit-tooltip": "关闭炉石传说时退出 Firestone。启用“结束游戏时显示战绩”后，此选项不可用。",
                 "show-main-window-on-launch-tooltip": "关闭时，Firestone 会启动到系统托盘中。点击托盘中的图标即可打开主窗口。",
-                "show-main-window-on-launch-label": "启动时打开主窗口"
+                "show-main-window-on-launch-label": "启动时打开主窗口",
+                "startup-launch-action-tooltip": "选择手动启动 Firestone 时打开的页面。",
+                "startup-launch-action-options": {
+                    "off": "关闭",
+                    "hearthstone": "启动炉石传说",
+                    "battle-net": "打开 Battle.net"
+                },
+                "startup-launch-action-label": "启动 Firestone 时"
             },
             "localization": {
                 "title": "本地化",
@@ -5147,7 +5395,9 @@
                         "class-deathknight": "死亡骑士",
                         "class-demonhunter": "恶魔猎手",
                         "stat-attack": "攻击力",
-                        "window-background": "窗口背景"
+                        "window-background": "窗口背景",
+                        "result-loss": "对局记录败北",
+                        "result-win": "对局记录胜利"
                     },
                     "intro": "选择游戏内浮窗的外观和样式（记牌器、计数器、战斗胜率、随从列表等）。",
                     "group": {
@@ -5536,7 +5786,12 @@
                 "current-effects-tooltip": "启用此功能，记牌器顶端会出现一个新的区块用于记录当前影响英雄或牌库的效果。",
                 "width-title": "宽度",
                 "extra-info-label": "额外信息标记",
-                "extra-info-tooltip": "当已知对手手牌中的卡牌有法力值消耗降低等额外信息时，在卡牌上显示标记"
+                "extra-info-tooltip": "当已知对手手牌中的卡牌有法力值消耗降低等额外信息时，在卡牌上显示标记",
+                "legendary-buckets-label": "竞技模式传说团队",
+                "legendary-buckets-tooltip": "在竞技模式和地下竞技场中，在对手的套牌上显示推测的传说团队。折叠时仍会显示标题，方便在游戏过程中展开查看",
+                "legendary-buckets-collapsed": "折叠",
+                "legendary-buckets-expanded": "展开",
+                "legendary-buckets-off": "关闭"
             },
             "your-deck": {
                 "ignore-decklist-label": "忽略套牌内容",
@@ -5971,7 +6226,9 @@
                 "show-trinket-tips-tooltip": "显示由顶尖战棋玩家提供的饰品提示，高级会员可在饰品选择阶段查看浮窗，所有用户可在随从列表中查看。",
                 "hero-stats-overlay-scale": "英雄数据浮窗尺寸",
                 "show-timewarped-stats-label": "显示时空扭曲统计数据",
-                "show-timewarped-stats-tooltip": "显示提供给你的时空扭曲卡牌的平均排名。"
+                "show-timewarped-stats-tooltip": "显示提供给你的时空扭曲卡牌的平均排名。",
+                "trinket-stats-bracket-label": "饰品数据来源",
+                "trinket-stats-bracket-tooltip": "饰品商店数据的统计对象。将鼠标悬停在游戏中的某个数值上，即可查看另一组数据。"
             },
             "overlay": {
                 "overlay-title": "浮窗选项",
@@ -6108,7 +6365,7 @@
                 "hide-battle-odds-until-mouseover-tooltip": "启用此功能，屏幕顶部会保留一个小型战斗胜率横幅；将鼠标移到其上时，会显示完整的胜／平／负组件",
                 "hero-power-extra-info-label": "英雄技能额外信息",
                 "hero-power-extra-info-tooltip": "将鼠标悬停在英雄技能上时，在卡牌提示中显示额外的实时详情（例如已经进入厨师曲奇锅中的随从类型）。",
-                "always-show-tavern-tier-tooltip": "在酒馆战棋排行榜上，在每位玩家头像旁显示当前酒馆等级。",
+                "always-show-tavern-tier-tooltip": "在酒馆战棋排行榜中，于每位玩家的头像旁显示其当前酒馆等级，并在大厅列表中显示其酒馆等级和主要随从类型。",
                 "always-show-tavern-tier-label": "始终显示酒馆等级",
                 "counter-cards-discarded-this-game-tooltip": "显示你在本局对战中丢弃了多少张卡牌",
                 "counter-deity-tooltip": "显示你的神明攻击力和生命值",
@@ -6121,7 +6378,10 @@
                 "quest-stats-frame-size-label": "任务小组件尺寸",
                 "quest-stats-size-label": "任务数据尺寸",
                 "tavern-stats-label": "悬停时显示酒馆数据",
-                "tavern-stats-tooltip": "鼠标悬停在酒馆升级按钮上时，显示适合你所选英雄的升级曲线，以及玩家通常升至下一级酒馆的回合数。"
+                "tavern-stats-tooltip": "鼠标悬停在酒馆升级按钮上时，显示适合你所选英雄的升级曲线，以及玩家通常升至下一级酒馆的回合数。",
+                "leaderboard-as-list-label": "在独立列表中显示排行榜信息",
+                "leaderboard-as-list-tooltip": "在一个可移动到屏幕任意位置的独立列表中显示玩家名称、等级积分和酒馆等级，而不显示在各英雄头像下方。",
+                "leaderboard-list-size-label": "排行榜列表尺寸"
             },
             "session-widget": {
                 "title": "战绩记录小组件",
@@ -6148,7 +6408,8 @@
                 "show-in-leaderboard-tooltip": "直接在游戏内的位次栏中显示玩家昵称和等级分数信息",
                 "show-in-opponent-recap": "在回顾中显示",
                 "show-in-opponent-recap-tooltip": "在上局对战回顾中同时显示玩家昵称和等级分数信息"
-            }
+            },
+            "use-new-tribe-icons-label": "使用新版随从类型图标"
         },
         "achievements": {
             "menu": {
@@ -6359,7 +6620,8 @@
             "discover-offered-count-hint": "该卡牌的出现次数",
             "assemble-games": "场对局",
             "assemble-games-hint": "提供过基础牌的对局次数。如果某局拼装出了多个基础牌，每个基础牌分别计为一局。",
-            "assemble-game": "场对局"
+            "assemble-game": "场对局",
+            "assemble-class-label": "职业"
         },
         "auth": {
             "callback": {
@@ -6456,7 +6718,13 @@
             "linking-google": "正在将你重定向至 Google…",
             "linking-wechat": "正在跳转至微信……",
             "link-subtitle-wechat": "将微信关联到你的 Firestone 账号",
-            "continue-with-wechat": "使用微信继续"
+            "continue-with-wechat": "使用微信继续",
+            "pitch": {
+                "sync": "追踪数据，并在不同设备和重新安装后同步设置",
+                "premium": "订阅会员，即可无限使用 Firestone 所有功能",
+                "replays": "延长回放的在线保存时间",
+                "title": "登录 Firestone"
+            }
         },
         "faq": {
             "images": {
@@ -6595,7 +6863,10 @@
             "home": "Firestone 首页",
             "premium": "会员",
             "language": "语言",
-            "downloads": "下载"
+            "downloads": "下载",
+            "close-menu": "关闭菜单",
+            "menu": "菜单",
+            "modes": "游戏模式"
         },
         "redirect": {
             "in-game-replay": "正在跳转至 Firestone……",
@@ -6713,7 +6984,7 @@
                             "screenshots": {
                                 "comp-details": {
                                     "alt": "流派详情中的示例场面",
-                                    "caption": "海盗手速流派的示例场面"
+                                    "caption": "邪能野猪人流派的示例战场阵容"
                                 }
                             },
                             "text": "流派详情中的示例场面"
@@ -6778,8 +7049,8 @@
                         "post-match-stats": {
                             "screenshots": {
                                 "stats": {
-                                    "caption": "丰富的游戏内与赛后数据",
-                                    "alt": "酒馆战棋赛后数据，显示丰富的游戏内与赛后数据"
+                                    "caption": "赛后数据",
+                                    "alt": "酒馆战棋赛后数据，包含您的最终阵容与对战统计数据"
                                 }
                             },
                             "text": "丰富的游戏内与赛后数据"
@@ -6995,7 +7266,12 @@
                 "loading": "正在检查订阅状态…"
             },
             "status-error": "暂时无法查询订阅状态。请稍后刷新页面。",
-            "apps-note": "在 Firestone 中使用此账号登录，或前往“设置”>“账号”关联此账号。"
+            "apps-note": "在 Firestone 中使用此账号登录，或前往“设置”>“账号”关联此账号。",
+            "allowances": {
+                "rows": {
+                    "ads": "在网站与应用程序内的广告"
+                }
+            }
         },
         "docs": {
             "images": {
@@ -7223,7 +7499,8 @@
                 "step-2-text": "像往常一样打开游戏。",
                 "step-3-title": "玩吧",
                 "badge": "最稳定的版本",
-                "step-1-title": "安装"
+                "step-1-title": "安装",
+                "platform": "免费 - Windows 电脑 - 通过 Overwolf 安装"
             },
             "editions-label": "可用版本",
             "social-proof": {
@@ -7277,6 +7554,11 @@
                         "portrait-alt": "Slyders 的肖像"
                     }
                 }
+            },
+            "phone": {
+                "copied": "链接已复制",
+                "note": "Firestone 会在你的 Windows 电脑上与炉石传说同时运行。请保留此链接以便在电脑上打开。",
+                "copy": "复制下载链接"
             }
         },
         "uninstall": {
@@ -7344,7 +7626,8 @@
             "go-premium": "升级会员",
             "manage-subscription": "管理订阅",
             "premium-badge": "会员",
-            "main-login": "主登录方式"
+            "main-login": "主登录方式",
+            "logins-title": "登录方式"
         },
         "contribute": {
             "nav-label": "贡献",
@@ -7533,6 +7816,102 @@
                 "body": "仅获批准的账号可以贡献内容。若想成为贡献者，请将账号ID（可在账号菜单中找到）发送给 Firestone 团队。",
                 "title": "你的账号暂时无法使用此版块"
             }
+        },
+        "pages": {
+            "bg-heroes": {
+                "intro-text": "这些数据来自 Firestone 应用追踪的对局。安装应用后，即可在游戏过程中直接查看这些信息。"
+            },
+            "bg-comp": {
+                "addons-subtitle": "阵容成型后值得拿的卡牌",
+                "core-subtitle": "对于充分发挥此流派的实力至关重要",
+                "advice-coming-soon": "此流派的玩法指南即将推出。",
+                "back": "全部流派",
+                "boards-lede": "使用此流派获胜的阵容",
+                "boards-locked-text": "查看每套流派的示例战场阵容。",
+                "boards-locked-title": "示例战场阵容为会员专属功能",
+                "by": "作者：{{author}} - 更新于 {{date}}",
+                "cycles-subtitle": "阵容成型后再买卖这些随从",
+                "not-found": "当前筛选条件下的流派列表中没有这个流派。",
+                "premium-lock": "会员",
+                "see-premium": "查看高级会员"
+            },
+            "arena-cards": {
+                "title": "竞技模式卡牌"
+            },
+            "arena-classes": {
+                "title": "竞技模式职业"
+            },
+            "bg-cards": {
+                "lede": "查看酒馆中每张可购买卡牌对最终名次的影响",
+                "title": "酒馆战棋卡牌"
+            },
+            "bg-comps": {
+                "comps-by": "流派提供者：",
+                "difficulty-any": "任意难度",
+                "difficulty-label": "难度"
+            },
+            "bg-hero": {
+                "avg-placement": "平均排名"
+            }
+        },
+        "home": {
+            "hero": {
+                "subtitle": "在游戏中追踪套牌和数据，并使用传统对战、竞技模式和酒馆战棋的高级功能。在同一个应用中管理卡牌收藏与成就，还能查看对局回放。",
+                "best-hero": "最佳酒馆战棋英雄",
+                "browse": "查看环境数据",
+                "champions": "包括2026年世界冠军小红花（OTGxhh）在内的多位世界冠军都在使用。",
+                "download": "下载 Windows 版",
+                "title": "免费的炉石传说助手",
+                "shot-battlegrounds": "酒馆战棋对局中的 Firestone：随从列表、对局回顾、每分钟操作次数和本局随从类型",
+                "shot-constructed": "棋盘旁的传统对战记牌器"
+            },
+            "glance": {
+                "arena": "竞技模式职业",
+                "lede": "数据来自 Firestone 用户追踪的对局。",
+                "title": "当前环境一览",
+                "heroes": "酒馆战棋英雄",
+                "all-heroes": "所有英雄",
+                "avg-place": "平均名次",
+                "decks": "最佳套牌",
+                "format": "模式",
+                "games": "{{value}}场对局",
+                "standard": "标准模式",
+                "wild": "狂野模式",
+                "decks-scope": "传说 - 最近3天",
+                "win-rate": "胜率",
+                "all-classes": "所有职业",
+                "hsguru": "在 HS Guru 查看完整环境数据"
+            },
+            "page-title": "Firestone - 免费的炉石传说助手",
+            "features": {
+                "title": "直接在游戏中查看数据",
+                "lede": "Firestone 会在浮窗中显示数据，无需切换窗口查看"
+            },
+            "free": {
+                "title": "免费获取",
+                "text": "应用内的数据始终免费查看，浮窗中的数据每天也可免费使用若干次。订阅会员即可无限使用、去除广告并支持开发者",
+                "premium": "查看高级会员"
+            }
+        },
+        "ads": {
+            "close": "关闭广告",
+            "label": "广告",
+            "muted": "已静音",
+            "remove": "去除广告"
+        },
+        "help": {
+            "subtitle": "查看 Firestone 设置指南，并获取常见问题的帮助",
+            "title": "帮助",
+            "contact": "问题还没解决吗？欢迎在 Discord 上求助",
+            "guides": "指南",
+            "no-results": "没有找到与“{{query}}”匹配的内容。",
+            "search": "搜索指南和常见问题",
+            "troubleshooting": "故障排除",
+            "discord": "前往 Discord 求助"
+        },
+        "footer": {
+            "links": "网站链接",
+            "tagline": "免费的炉石传说助手：记牌器、浮窗、酒馆战棋和竞技模式数据。与 Blizzard Entertainment 无关联。"
         }
     },
     "twitch": {
@@ -8465,7 +8844,22 @@
         "harold-cthun-warlock": "兆示克苏恩术",
         "j-Lock": "大王控制术",
         "nzoth-warlock": "恩佐斯术",
-        "nzoth-warrior": "恩佐斯战"
+        "nzoth-warrior": "恩佐斯战",
+        "bbb-vyranoth-dk": "威拉诺兹血DK",
+        "bu-nzoth-dk": "恩佐斯DK（红绿）",
+        "harold-blood-dk": "兆示血DK",
+        "unholy-nzoth-dk": "恩佐斯邪DK",
+        "bfu-vyranoth-dk": "威拉诺兹DK（红蓝绿）",
+        "nzoth-dh": "恩佐斯瞎",
+        "loh-cky-druid": "好运洛德",
+        "uuu-nzoth-handbuff-dk": "恩佐斯污手邪DK",
+        "deathrattle-druid": "亡语德",
+        "nzoth-paladin": "恩佐斯骑",
+        "yogg-warlock": "尤格萨隆术",
+        "yogg-priest": "尤格萨隆牧",
+        "yogg-warrior": "尤格萨隆战",
+        "ayaya-harold-rogue": "艾雅兆示贼",
+        "ff-stego-herenn-dk": "剑龙赫雷恩DK（蓝蓝）"
     },
     "arena": {
         "overlay": {
@@ -8607,7 +9001,16 @@
         "undead_apm": "手速流亡灵",
         "murloc_end_of_turn": "回合结束流鱼人",
         "undead_eternal_knight": "永恒骑士流亡灵",
-        "quilboar_gem_spam": "鲜血宝石流野猪人"
+        "quilboar_gem_spam": "鲜血宝石流野猪人",
+        "beast_goldrinn's_blessing": "戈德林的祝福流野兽",
+        "aberration_ooze": "软泥怪流畸变怪",
+        "demon_shop_buff": "商店增强流恶魔",
+        "elemental_bonus_keyword": "额外关键词流元素",
+        "quilboar_bonus_keyword": "额外关键词流野猪人",
+        "elemental_deathrattle": "亡语流元素",
+        "mech_divine_shield": "圣盾流机械",
+        "dragon_end_of_turn": "回合结束流龙族",
+        "murloc_spell": "法术流鱼人"
     },
     "androidDeckTracker": {
         "onboarding": {
