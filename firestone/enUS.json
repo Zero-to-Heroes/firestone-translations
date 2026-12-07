@@ -5119,6 +5119,27 @@
 				"lottery-sync-label": "Lottery points",
 				"lottery-sync-tooltip": "Restore this season's lottery points from the server. Use this after reinstalling Firestone."
 			},
+			"hdt-import": {
+				"title": "Import from Hearthstone Deck Tracker",
+				"intro": "Bring your HDT matches and saved decks into your Firestone account.",
+				"guide": "Read the migration guide",
+				"detect": "Scan the default HDT folder",
+				"browse": "Choose an HDT folder",
+				"confirm": "Import games and decks",
+				"view-all": "Load all-time history",
+				"sign-in": "Sign in to Firestone, then scan your HDT folder again.",
+				"no-data": "No importable HDT games or decks were found. Choose your HDT data folder or a backup.",
+				"unknown-dates": "Date unknown",
+				"scanning": "Scanning the HDT folder…",
+				"preview": "Import into {{account}}. Found {{games}} games and {{decks}} decks ({{range}}). Games by mode: {{modes}}. Skipped matches: {{skipped}}. Unreadable files: {{files}}.",
+				"progress": "Processed {{saved}} of {{total}} records.",
+				"done": "Added {{added}} records. {{existing}} were already imported. Skipped matches: {{skipped}}. Unreadable files: {{files}}. Select All time in the history settings to see older games.",
+				"failed": "The import could not finish. Check your account and connection, then try again. Saved records are kept.",
+				"open-replay": "Open on HSReplay",
+				"won": "Win",
+				"lost": "Loss",
+				"tied": "Draw"
+			},
 			"data": {
 				"remote-title": "Remote data",
 				"remote-intro-text": "Firestone stores most of your data online, to make it easy to use it across different computers. Some of that data is cached locally to improve the loading time of the app and reduce the bandwidth usage. You can however force a refresh of that data with the buttons below, typically after you've switched computers.",
@@ -6355,6 +6376,29 @@
 			"permalink-aria": "Link to this section",
 			"back-label": "All docs",
 			"pages": {
+				"migrate-from-hearthstone-deck-tracker": {
+					"title": "How to switch from Hearthstone Deck Tracker (HDT) to Firestone",
+					"blurb": "Import your HDT match history and saved Hearthstone decks into Firestone, including when you move to a new Windows PC.",
+					"intro": "<p>Use your Hearthstone Deck Tracker data folder to bring past games and saved decks into your Firestone account.</p>",
+					"sections": {
+						"backup": {
+							"title": "Find your HDT folder or copy it to a new PC",
+							"body": "<p>Close HDT. Press <strong>Windows key + R</strong>, enter <code>%APPDATA%\\HearthstoneDeckTracker</code> and press <strong>Enter</strong>. If you configured another data location, use that folder. When moving PCs, copy the folder to the new PC first.</p>"
+						},
+						"import": {
+							"title": "Import your match history and decks",
+							"body": "<ol><li>Install the <a href='/downloads'>Firestone desktop app</a> and sign in.</li><li>Open <strong>Settings → General → Data → Import from Hearthstone Deck Tracker</strong>.</li><li>Scan the default folder or choose your copied HDT folder. Check the destination account, game count, date range and deck count before selecting <strong>Import games and decks</strong>.</li><li>Open match history and select <strong>All time</strong> to see older games. Open your personal deck library to find imported decks.</li></ol>"
+						},
+						"stats": {
+							"title": "How imported games affect your stats",
+							"body": "<p>Imported games keep their original play dates. Last season’s games appear in that season and in all-time stats. Games whose dates could not be recovered are excluded from date-based stats.</p>"
+						},
+						"hsreplay": {
+							"title": "Open replays saved in HDT",
+							"body": "<p>If HDT saved a replay link or upload ID, choose <strong>Open on HSReplay</strong> next to the game. Your imported match summary stays in Firestone even when the replay is unavailable. The import reads your local HDT folder. If you only have an HSReplay account, look for a backup or your original HDT installation.</p>"
+						}
+					}
+				},
 				"setup": {
 					"title": "Setting up Firestone",
 					"subtitle": "Firestone is highly configurable, but the default config might not be fully adapted to what you need (it's something I plan to work on at some point in the near future). So you will probably want to tweak a few things first, as more or less everything you see in the app can be toggled off or on.",
