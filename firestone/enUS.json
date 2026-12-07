@@ -391,6 +391,18 @@
 			"arenaLegendaries": {
 				"title": "Arena legendaries",
 				"blurb": "Arena > Cards > Legendaries lists each legendary offered in the draft, with its package, pick rate and average wins."
+			},
+			"startupLaunchAction": {
+				"title": "Open Battle.net or Hearthstone on launch",
+				"blurb": "Choose what Firestone opens when you start it manually."
+			},
+			"bgsUseNewTribeIcons": {
+				"title": "New Battlegrounds tribe icons",
+				"blurb": "Switch to the new tribe icons in Battlegrounds."
+			},
+			"opponentArenaLegendaryBuckets": {
+				"title": "Opponent legendary packages",
+				"blurb": "See the inferred legendary package in the opponent tracker in Arena and Underground Arena."
 			}
 		},
 		"menu": {
@@ -6034,6 +6046,8 @@
 				"battle-simulation-tooltip": "Show the current battle simulation results as an overlay on top of the game",
 				"hide-battle-odds-until-mouseover-label": "Hide odds until mouse over",
 				"hide-battle-odds-until-mouseover-tooltip": "When active, a small Battle odds banner stays at the top of the screen and the full win / tie / lose widget appears when you mouse over it",
+				"keep-battle-odds-open-until-next-fight-label": "Keep odds open until the next fight",
+				"keep-battle-odds-open-until-next-fight-tooltip": "Once you have moused over the odds, they stay open instead of collapsing when the mouse leaves, until the next opponent is known",
 				"battle-simulation-example-label": "Simulation example in overlay",
 				"battle-simulation-example-tooltip": "Adds a button to view an example of how the simulator reached a specific result. WARNING: clicking on it will open a new tab in your default browser",
 				"widget-size-label": "Widget size",
@@ -6378,12 +6392,12 @@
 			"pages": {
 				"migrate-from-hearthstone-deck-tracker": {
 					"title": "How to switch from Hearthstone Deck Tracker (HDT) to Firestone",
-					"blurb": "Import your HDT match history and saved Hearthstone decks into Firestone, including when you move to a new Windows PC.",
-					"intro": "<p>Use your Hearthstone Deck Tracker data folder to bring past games and saved decks into your Firestone account.</p>",
+					"blurb": "Import your HDT match history and saved Hearthstone decks into Firestone.",
+					"intro": "<p>Use your Hearthstone Deck Tracker data folder to import past games and saved decks into your Firestone account.</p>",
 					"sections": {
 						"backup": {
-							"title": "Find your HDT folder or copy it to a new PC",
-							"body": "<p>Close HDT. Press <strong>Windows key + R</strong>, enter <code>%APPDATA%\\HearthstoneDeckTracker</code> and press <strong>Enter</strong>. If you configured another data location, use that folder. When moving PCs, copy the folder to the new PC first.</p>"
+							"title": "Find your HDT folder",
+							"body": "<p>Close HDT. Press <strong>Windows key + R</strong>, enter <code>%APPDATA%\\HearthstoneDeckTracker</code> and press <strong>Enter</strong>. If you configured another data location, use that folder.</p>"
 						},
 						"import": {
 							"title": "Import your match history and decks",
@@ -6395,7 +6409,7 @@
 						},
 						"hsreplay": {
 							"title": "Open replays saved in HDT",
-							"body": "<p>If HDT saved a replay link or upload ID, choose <strong>Open on HSReplay</strong> next to the game. Your imported match summary stays in Firestone even when the replay is unavailable. The import reads your local HDT folder. If you only have an HSReplay account, look for a backup or your original HDT installation.</p>"
+							"body": "<p>If HDT saved a replay link, you can view the game on HSReplay with the <strong>Open on HSReplay</strong> button on the replays list.</p>"
 						}
 					}
 				},
