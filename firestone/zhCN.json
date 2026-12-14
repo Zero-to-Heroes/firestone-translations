@@ -315,7 +315,7 @@
             "discover": "发现",
             "interactable_object": "发动",
             "cards_discarded_this_game": "弃牌",
-            "bacon_mission": "任务",
+            "bacon_mission": "使命",
             "keyword_resilient": "坚韧",
             "bacon_old_god": "神明",
             "bacon_elemental_invocation": "元素祈咒"
@@ -6482,7 +6482,7 @@
                 "show-hero-selection-overlay-tooltip": "（会员专属）在选择英雄时显示数据",
                 "show-card-selection-overlay": "选择卡牌浮窗",
                 "tracker-size": "竞技模式抓牌器尺寸",
-                "show-hero-selection-overlay": "选择英雄浮窗",
+                "show-hero-selection-overlay": "英雄选择浮窗",
                 "show-draft-tracker-tooltip": "当抓牌时显示记牌器，在鼠标停靠选项时高亮显示可配合的卡牌",
                 "show-draft-tracker": "抓牌时记牌器",
                 "draft-overlay-size": "抓牌器尺寸",
@@ -7009,7 +7009,13 @@
                             "text": "在大厅中按 Tab 快速查看所有英雄概览"
                         },
                         "trinket-stats": {
-                            "text": "浮窗中的饰品数据"
+                            "text": "浮窗中的饰品数据",
+                            "screenshots": {
+                                "shop": {
+                                    "alt": "酒馆战棋饰品商店，在每个饰品上方显示其平均排名和选取率",
+                                    "caption": "每个饰品的平均名次和选取率"
+                                }
+                            }
                         },
                         "quest-rewards": {
                             "text": "任务完成情况与奖励排名",
@@ -7052,6 +7058,14 @@
                                 "stats": {
                                     "caption": "赛后数据",
                                     "alt": "酒馆战棋赛后数据，包含您的最终阵容与对战统计数据"
+                                },
+                                "battles": {
+                                    "alt": "酒馆战棋战斗列表，显示每场战斗模拟得出的胜、平、负概率，以及你在各回合的胜率",
+                                    "caption": "查看每场战斗及其胜负概率"
+                                },
+                                "live": {
+                                    "alt": "酒馆战棋对局实时统计，按回合显示你的场上阵容和所有玩家的生命值",
+                                    "caption": "对局实时统计"
                                 }
                             },
                             "text": "丰富的游戏内与赛后数据"
@@ -7069,7 +7083,13 @@
                             "text": "根据你的英雄自动高亮酒馆中的随从"
                         },
                         "remote-sim": {
-                            "text": "本地模拟对电脑负担较重时，可选择使用远程战斗模拟"
+                            "text": "本地模拟对电脑负担较重时，可选择使用远程战斗模拟",
+                            "screenshots": {
+                                "sim": {
+                                    "alt": "战斗模拟器浮窗，在战斗期间于棋盘上方显示获胜、平局和落败的概率",
+                                    "caption": "每场战斗的胜、平、负概率"
+                                }
+                            }
                         }
                     },
                     "title": "酒馆战棋"
@@ -7270,9 +7290,28 @@
             "apps-note": "在 Firestone 中使用此账号登录，或前往“设置”>“账号”关联此账号。",
             "allowances": {
                 "rows": {
-                    "ads": "在网站与应用程序内的广告"
+                    "ads": "在网站与应用程序内的广告",
+                    "timewarped": "时空扭曲统计数据",
+                    "discover": "发现浮窗",
+                    "mulligan": "起手换牌指南",
+                    "draft": "选牌浮窗",
+                    "hero-selection": "英雄选择浮窗",
+                    "quests": "任务数据",
+                    "trinkets": "饰品统计数据",
+                    "stats": "统计数据与环境分析"
                 },
-                "stats-free": "完整统计数据"
+                "stats-free": "完整统计数据",
+                "stats-premium": "完整统计数据，包含完整的卡牌和套牌类型细分分析",
+                "everywhere": "全部位置",
+                "feature": "功能",
+                "free": "免费",
+                "ads-premium": "无",
+                "ads-free": "显示",
+                "lead": "应用内的统计功能可免费使用，浮窗中的统计功能每天有一定的免费使用次数。",
+                "unlimited": "无限制",
+                "per-day": "每日{{value}}次",
+                "per-week": "每周{{value}}次",
+                "premium": "会员"
             }
         },
         "docs": {
@@ -7821,7 +7860,22 @@
         },
         "pages": {
             "bg-heroes": {
-                "intro-text": "这些数据来自 Firestone 应用追踪的对局。安装应用后，即可在游戏过程中直接查看这些信息。"
+                "intro-text": "这些数据来自 Firestone 应用追踪的对局。安装应用后，即可在游戏过程中直接查看这些信息。",
+                "tier-note-A": "强势首选",
+                "tier-note-top": "当前版本的强势英雄",
+                "tier-note-S": "当前版本的强势英雄",
+                "tier-note-E": "尽量避免选择",
+                "tier-note-C": "视情况选择",
+                "tier-note-B": "稳妥之选",
+                "tier-note-D": "弱势别选",
+                "title": "酒馆战棋英雄",
+                "games": "场对局",
+                "intro-title": "来自 Firestone 玩家的《炉石传说》统计数据",
+                "placements-header": "最终排名",
+                "intro-cta": "免费获取 Firestone",
+                "intro-hide": "隐藏此信息",
+                "empty": "没有符合搜索条件的英雄。",
+                "note": "四根金色柱分别对应前四名。点开任意英雄，即可查看该英雄的酒馆升级时机和黑暗之赐统计数据。"
             },
             "bg-comp": {
                 "addons-subtitle": "阵容成型后值得拿的卡牌",
@@ -7850,10 +7904,26 @@
             "bg-comps": {
                 "comps-by": "流派提供者：",
                 "difficulty-any": "任意难度",
-                "difficulty-label": "难度"
+                "difficulty-label": "难度",
+                "title": "酒馆战棋流派",
+                "empty": "没有符合这些筛选条件的流派。",
+                "open": "打开{{name}}",
+                "lede": "当前版本值得一玩的流派，由顶尖玩家撰写攻略并评分。"
             },
             "bg-hero": {
-                "avg-placement": "平均排名"
+                "avg-placement": "平均排名",
+                "hero-power": "英雄技能：{{value}}",
+                "tier-tooltip": "当前筛选条件下的评级为{{value}}级",
+                "pick-rate": "选取率",
+                "games": "场数",
+                "sections": "英雄板块"
+            },
+            "constructed-cards": {
+                "title": "传统对战模式卡牌"
+            },
+            "bg-dark-gifts": {
+                "title": "黑暗之赐",
+                "lede": "查看顶尖玩家都选了哪些黑暗之赐，以及他们选用后的表现"
             }
         },
         "home": {
