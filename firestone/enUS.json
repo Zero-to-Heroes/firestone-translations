@@ -5061,6 +5061,8 @@
 				"configuration-title": "Stream configuration",
 				"delay-label": "Stream delay",
 				"delay-desc": "Holds overlay updates back to match your stream delay.",
+				"require-obs-label": "Only send game data while OBS Studio is open",
+				"require-obs-desc": "Closing OBS Studio clears the Twitch overlay and pauses updates from this PC. Reopen OBS Studio to resume.",
 				"appear-on-live-streams-label": "Appear on live streams",
 				"appear-on-live-streams-desc": "Lists your stream on the Firestone Live streams tab."
 			},
@@ -5292,7 +5294,7 @@
 				"unlink-generic-failed": "Could not unlink this login. Try again later.",
 				"link-battlenet-label": "Battle.net",
 				"link-battlenet-button": "Link",
-				"link-battlenet-tooltip": "Log in with Overwolf first, then link Battle.net. After that you can sign in with Battle.net and refresh your data.",
+				"link-battlenet-tooltip": "Link your Battle.net account so you can sign in with it.",
 				"link-battlenet-need-overwolf": "Log in with Overwolf first, then try Link Battle.net again.",
 				"link-battlenet-failed": "Could not start Battle.net linking. Try again later.",
 				"unlink-battlenet-label": "Battle.net",
@@ -6591,25 +6593,31 @@
 				},
 				"developer-resources": {
 					"title": "Developer resources",
-					"subtitle": "Public Firestone APIs for stats, infographics, or just for fun.",
-					"blurb": "Public stats APIs for Battlegrounds, Duels, and card data.",
-					"intro": "<p>You can use these APIs directly to build interesting stats, infographics, or just for fun. If you publish anything, be sure to credit Firestone as the source of the data.</p><p>If you want to use data for a public app, please reach out to me on <a href=\"https://discord.gg/FhEHn8w\" target=\"_blank\" rel=\"noopener noreferrer\">Discord</a></p>",
+					"access-subtitle": "How to request access to Firestone data",
+					"access-blurb": "Check the usage rules and find out which Hearthstone data you can request.",
+					"permission": "Ask for permission before using any Firestone API, dataset or other resource.",
+					"contact": "Even if you can open a link, access is restricted. Tell the Firestone maintainer about your project and the data you need.",
+					"contact-link": "Request access on Discord",
 					"sections": {
-						"api-links": {
-							"title": "API links",
-							"body": "<p>A few placeholders used at various places in the APIs:</p><ul><li><code>%timeSuffix%</code> can be replaced by <code>all-time</code>, <code>past-three</code>, <code>past-seven</code> or <code>last-patch</code> to get data for different time periods</li><li><code>%tribeSuffix%</code> is either <code>all-tribes</code> (recommended), or a combination of five tribes, separated by a hyphen (<code>-</code>), and using the tribe id as defined in <a href=\"https://github.com/Zero-to-Heroes/hs-reference-data/blob/master/src/enums/race.ts\" target=\"_blank\" rel=\"noopener noreferrer\">race.ts</a> (but the sample size is usually too small)</li></ul>"
+						"usage": {
+							"title": "Usage guidelines",
+							"research": "For research and personal projects, get permission first and credit Firestone as the data source.",
+							"commercial": "Do not use Firestone data for public apps or commercial projects, including to build your own statistics database.",
+							"simulator": "The Battlegrounds simulator is separate from the datasets. All rights reserved. Reuse requires express permission from the Firestone maintainer."
 						},
-						"general": {
-							"title": "General",
-							"body": "<ul><li>All cards: <a href=\"https://static.firestoneapp.com/data/cards/cards_enUS.gz.json\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://static.firestoneapp.com/data/cards/cards_enUS.gz.json</code></a><ul><li>Other languages are also accessible by replacing <code>enUS</code> with a language code supported by HS</li></ul></li></ul>"
+						"data": {
+							"title": "Data you can request",
+							"extracts": "Daily game extracts for Battlegrounds and Constructed",
+							"constructed": "Constructed endpoints for deck and archetype statistics",
+							"battlegrounds": "Battlegrounds endpoints for hero stats",
+							"arena": "Arena endpoints for class and card statistics",
+							"cards": "Card reference data, including identifiers, names and localized text"
 						},
-						"battlegrounds": {
-							"title": "Battlegrounds",
-							"body": "<ul><li>Hero stats: <code>https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-%tribeSuffix%-%timeSuffix%.gz.json</code><ul><li>e.g. <a href=\"https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-all-tribes-last-patch.gz.json\" target=\"_blank\" rel=\"noopener noreferrer\">bgs-global-stats-all-tribes-last-patch.gz.json</a></li><li><a href=\"https://github.com/Zero-to-Heroes/cron-build-bgs-hero-stats\" target=\"_blank\" rel=\"noopener noreferrer\">cron-build-bgs-hero-stats</a></li></ul></li><li>Perfect games: <a href=\"https://static.zerotoheroes.com/api/bgs-perfect-games.json\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://static.zerotoheroes.com/api/bgs-perfect-games.json</code></a><ul><li><a href=\"https://github.com/Zero-to-Heroes/trigger-publish-bgs-perfect-game\" target=\"_blank\" rel=\"noopener noreferrer\">trigger-publish-bgs-perfect-game</a></li></ul></li><li>Quest stats: <code>https://static.zerotoheroes.com/api/bgs/quests/bgs-global-stats-%timeSuffix%.gz.json</code><ul><li><a href=\"https://github.com/Zero-to-Heroes/cron-build-bgs-hero-stats\" target=\"_blank\" rel=\"noopener noreferrer\">cron-build-bgs-hero-stats</a></li></ul></li></ul>"
-						},
-						"duels": {
-							"title": "Duels",
-							"body": "<ul><li>Hero / hero power / signature treasure: <code>https://static.zerotoheroes.com/api/duels/duels-global-stats-hero-class-%mmr%-%date%.gz.json</code></li><li>High-wins decks: <a href=\"https://static.zerotoheroes.com/api/duels/duels-global-stats-hero-class-decks.gz.json\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://static.zerotoheroes.com/api/duels/duels-global-stats-hero-class-decks.gz.json</code></a></li><li>Buckets: <a href=\"https://static.zerotoheroes.com/api/duels/duels-buckets.gz.json\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://static.zerotoheroes.com/api/duels/duels-buckets.gz.json</code></a></li></ul>"
+						"projects": {
+							"title": "Projects using Firestone data",
+							"reports": "Regular Standard and Wild meta reports from glormagic on X",
+							"invite": "Want your project listed here? Send the Firestone maintainer a link to your project and a short description of how it uses Firestone data.",
+							"submit-link": "Suggest a project on Discord"
 						}
 					}
 				}
