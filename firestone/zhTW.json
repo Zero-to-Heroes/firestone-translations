@@ -613,7 +613,7 @@
             },
             "cardTooltipUseCanvasFallback": {
                 "title": "自動繪製遺失的卡牌圖像",
-                "blurb": "當卡牌圖像載入失敗時，以畫布自動繪製卡牌。預設為關閉。"
+                "blurb": "當卡牌圖像載入失敗時，直接繪製該卡牌。"
             },
             "playerCthunCostCounter": {
                 "title": "克蘇恩費用計數",
@@ -686,6 +686,18 @@
             "arenaLegendaries": {
                 "title": "競技場傳說",
                 "blurb": "競技場 > 卡牌 > 傳說列出選牌中出現的每張傳說，以及其配套卡、選取率和平均勝場。"
+            },
+            "startupLaunchAction": {
+                "title": "啟動時自動開啟 Battle.net 或《爐石戰記》",
+                "blurb": "選擇手動啟動 Firestone 時要同時開啟的程式。"
+            },
+            "bgsUseNewTribeIcons": {
+                "title": "新版英雄戰場手下類型圖示",
+                "blurb": "在英雄戰場中切換為新版手下類型圖示。"
+            },
+            "opponentArenaLegendaryBuckets": {
+                "title": "對手傳說組合",
+                "blurb": "在競技場與地下競技場的對手記牌器中，查看系統推測的傳說組合。"
             }
         },
         "menu": {
@@ -1511,7 +1523,8 @@
                 },
                 "turn-order-all": "先／後攻合計",
                 "cell-tooltip": "{{games}} 場對戰",
-                "matrix-title": "對戰職業勝率"
+                "matrix-title": "對戰職業勝率",
+                "reset-sort-tooltip": "恢復預設排序"
             },
             "personal-stats-ranking": {
                 "header": "天梯爬分趨勢"
@@ -1732,7 +1745,8 @@
                     "last-patch": "最新版本",
                     "past-100": "所有時間",
                     "past-30": "過去 30 天",
-                    "all-time": "所有時間"
+                    "all-time": "所有時間",
+                    "current-season": "本賽季"
                 },
                 "tier": {
                     "all-tiers": "所有旅店等級",
@@ -2632,12 +2646,13 @@
             "non-buildable-warning-tooltip": "此職業的所有強勢主流牌組中，均包含你收藏中未擁有的卡牌",
             "average-winrate": "平均勝率",
             "buildable": "你可以使用現有收藏組成頂尖牌組",
-            "average-mark-tooltip": "此標記代表 Firestone 使用者在該場旅店大亂鬥的平均勝率（{{value}}%）",
+            "average-mark-tooltip": "此標記顯示 Firestone 使用者在此旅店大亂鬥的平均勝率（{{value}}%）。",
             "started": "開始時間",
             "games": "場數",
             "copy-deck": "複製牌組",
             "few-games": "場次較少",
-            "top-decks": "熱門牌組"
+            "top-decks": "熱門牌組",
+            "no-data": "目前沒有旅店大亂鬥資料。"
         },
         "lottery": {
             "navigation": {
@@ -2783,7 +2798,9 @@
                 "subscribe-button": "前往結帳！",
                 "title": "訂閱 {{plan}} 方案",
                 "text-legacy": "系統將引導你至 Overwolf 結帳頁面完成訂閱（將以預設瀏覽器開啟）。你隨時可透過本應用程式取消訂閱。",
-                "text": "系統將引導你至 Tebex 結帳頁面完成訂閱（將以預設瀏覽器開啟）。你隨時可透過本應用程式取消訂閱。"
+                "text": "系統將引導你至 Tebex 結帳頁面完成訂閱（將以預設瀏覽器開啟）。你隨時可透過本應用程式取消訂閱。",
+                "checkout-failed": "Firestone 無法開啟結帳頁面，請再試一次。",
+                "sign-in-required": "請先前往「設定」>「一般」>「帳號」登入 Firestone，再重試一次。若你已登入，請先登出。"
             },
             "unsubscribe-modal": {
                 "cancel-button": "保留我的訂閱",
@@ -3819,7 +3836,8 @@
             "player": "本回合尚需死亡的友方手下：{{value}} 隻"
         },
         "yshaarj-titan-bane": {
-            "player": "本場對戰召喚手下尚需消耗法力：{{value}}（已消耗 {{spent}}）"
+            "player": "本場對戰召喚手下尚需消耗法力：{{value}}（已消耗 {{spent}}）",
+            "opponent": "對手本賽局在手下上還需消耗 {{value}} 點法力（已消耗 {{spent}} 點）"
         },
         "nzoth-dreams-end": {
             "player": "本場對戰你已召喚[死亡之聲]手下：{{value}} 隻。『夢境終結』恩若司消耗為：{{cost}}",
@@ -3838,7 +3856,8 @@
         },
         "crash-of-thunder": {
             "player": "你在本回合已施放的自然法術：{{value}} 個。「轟響雷霆」消耗為：{{cost}}"
-        }
+        },
+        "possible-legendary-bucket-card": "可能的傳說組合卡牌"
     },
     "loading": {
         "hotkey": "若要開啟應用程式視窗，請按下",
@@ -4089,7 +4108,8 @@
             "discovery": "發現中",
             "current-effects": "目前生效效果",
             "void": "虛無",
-            "legendary-bucket": "傳說組合 - {{cardName}}"
+            "legendary-bucket": "傳說組合 - {{cardName}}",
+            "possible-cards": "可能的卡牌"
         },
         "cards-in-hand-tooltip": "手牌張數",
         "cards-left-in-deck-tooltip": "剩餘牌庫張數",
@@ -4227,7 +4247,11 @@
             "minion-types": "手下種族",
             "minion-type": "手下種族",
             "attack": "攻擊力",
-            "health": "生命值"
+            "health": "生命值",
+            "runes": "符文",
+            "bloodrune": "血魄",
+            "frostrune": "冰霜",
+            "unholyrune": "穢邪"
         },
         "tourist": "遊客：{{className}}",
         "burns-in": "{{value}} 回合後爆牌",
@@ -4254,7 +4278,8 @@
         "unknown-cards-count": "{{value}} 張未知卡牌",
         "unknown-card-drawn": "於第 {{value}} 回合抽出",
         "unknown-card-kept": "起手保留",
-        "gift-created-by-unknown": "由其他卡牌衍生"
+        "gift-created-by-unknown": "由其他卡牌衍生",
+        "stolen-away-tooltip": "被對方偷走並在對方控制下死亡。"
     },
     "battlegrounds": {
         "menu": {
@@ -4705,7 +4730,10 @@
                 "avg-place": "平均名次",
                 "bracket-top-25": "前 25% 玩家",
                 "bracket-all": "全部玩家",
-                "picked": "揀選率"
+                "picked": "揀選率",
+                "free-games-text": "今日剩餘 {{value}} 場",
+                "free-games-tooltip": "你每天可免費在 {{max}} 場對戰中查看飾品統計數據。今日剩餘場數：{{left}}。",
+                "locked-premium-info-tooltip": "你每天可免費在 {{value}} 場對戰中查看飾品統計數據。訂閱 Premium 即可無限次數查看。"
             },
             "action-count": {
                 "close-tooltip": "關閉小工具。",
@@ -4946,7 +4974,9 @@
     },
     "quests": {
         "quests-completed": "你已完成所有任務",
-        "bloodstones-daily": "每日鮮血寶石"
+        "bloodstones-daily": "每日鮮血寶石",
+        "brawl-wins": "贏得旅店大亂鬥對戰即可獲得獎勵",
+        "brawl-games": "完成旅店大亂鬥對戰即可獲得獎勵"
     },
     "settings": {
         "title": "設定",
@@ -5085,17 +5115,37 @@
                 "todo-3": "3. 調整你的選項： ",
                 "link": "這裡",
                 "login-button-text": "使用 Twitch 登入",
-                "logout-button-text": "中斷連線",
+                "logout-button-text": "登出",
                 "logged-in-as-text": "登入身分：",
                 "configuration-title": "實況設定",
-                "delay-label": "實況延遲（毫秒）",
+                "delay-label": "實況延遲",
                 "delay-label-tooltip": "將傳送到 Twitch 的事件延遲指定的毫秒數。若你設定了實況延遲以防範狙擊（窺屏偷看），此功能將非常實用。",
                 "appear-on-live-streams-tooltip": "顯示在「實況直播」標籤中。該功能仍在開發中，將列出目前所有使用 Firestone 的實況主、他們正在遊玩的遊戲模式、牌組（若適用），並提供前往其 Twitch 實況頻道的連結。",
                 "appear-on-live-streams-label": "顯示在實況直播清單",
                 "other-options-title": "其他選項",
                 "another-pc-sending": "目前該頻道正由另一台電腦進行實況",
                 "broadcast-from-this-pc": "從這台電腦進行實況",
-                "sending-overlay": "目前正從這台電腦進行實況"
+                "sending-overlay": "目前正從這台電腦進行實況",
+                "logged-in-as": "目前登入帳號：",
+                "install-extension-link": "安裝 Firestone 擴充功能",
+                "logged-out": "尚未連結",
+                "logged-out-desc": "連結你的 Twitch 帳號，讓 Firestone 能將你的對戰資料傳送至頻道上的擴充功能。",
+                "broadcast-title": "實況傳送狀態",
+                "install-extension-text": "至你的頻道以顯示覆疊視窗。",
+                "account-title": "帳號",
+                "status-this-app": "目前由此程式傳送：{{label}}",
+                "status-this-app-desc": "你的觀眾正在接收來自此程式的即時更新。",
+                "status-other-app": "目前由 {{label}} 傳送中",
+                "status-other-app-unnamed": "目前由另一個 Firestone 程式傳送中",
+                "status-other-app-desc": "你的觀眾目前看到的是該台電腦的資料。你可以接管傳送權以改由本程式傳送。",
+                "status-nobody": "未在傳送",
+                "broadcast-from-this-app": "改由此電腦傳送",
+                "require-obs-label": "僅在 OBS Studio 開啟時傳送對戰資料",
+                "delay-desc": "延後覆疊視窗更新，以配合你的實況延遲時間。",
+                "appear-on-live-streams-desc": "將你的實況顯示於 Firestone 的「實況直播」分頁。",
+                "status-nobody-desc": "開始對戰時將自行啟動。",
+                "require-obs-desc": "關閉 OBS Studio 會清除 Twitch 覆疊視窗並暫停由此電腦傳送更新；重新開啟 OBS Studio 即可恢復。",
+                "broadcast-help": "同一時間只能有一個應用程式將對戰資料傳送至你的頻道。如果你同時執行多個程式（例如多位實況主同時在同一個 Twitch 頻道開台），將由最先進入對戰的程式取得傳送權。此列會顯示目前正在傳送資料的程式。"
             },
             "launch": {
                 "launch-on-game-start-label": "啟動遊戲時同步啟動 Firestone",
@@ -5167,7 +5217,11 @@
                     "off": "關閉",
                     "battle-net": "開啟 Battle.net",
                     "hearthstone": "啟動《爐石戰記》"
-                }
+                },
+                "beta-updates-label": "Beta 測試版更新",
+                "beta-updates-tooltip": "搶先體驗 Firestone 最新測試版本。關閉此選項即可切回目前的正式穩定版。",
+                "text-font": "文字字型",
+                "number-font": "數字字型"
             },
             "localization": {
                 "title": "語系與在地化",
@@ -5522,7 +5576,7 @@
                 "link-battlenet-label": "Battle.net",
                 "unlink-battlenet-tooltip": "解除 Battle.net 與 Overwolf Firestone 帳號的綁定。解除後，各個登入帳號將僅顯示各自獨立的對戰紀錄。",
                 "intro": "將 Battle.net 帳號綁定至你現有的 Overwolf Firestone 帳號，即可使用 Battle.net 登入並保留原有的對戰紀錄。",
-                "link-battlenet-tooltip": "請先使用 Overwolf 登入，再綁定 Battle.net。完成後即可直接透過 Battle.net 登入並同步資料。",
+                "link-battlenet-tooltip": "連結你的 Battle.net 帳號，即可使用該帳號登入。",
                 "sign-in-tooltip": "開啟登入頁面。",
                 "signed-in-as": "已透過 {{provider}} 登入為 <b>{{name}}</b>。Firestone 使用者名稱：{{username}}",
                 "intro-battlenet": "你目前已透過 Battle.net 登入。綁定現有的 Overwolf 帳號，即可將該帳號的對戰紀錄匯入此帳號。",
@@ -5591,6 +5645,44 @@
                 "manage-tooltip": "開啟廣告隱私權設定。顯示的選項取決於你所在的地區。",
                 "manage-label": "廣告隱私權設定",
                 "intro": "管理 Firestone 及其廣告合作夥伴在此裝置上使用資料的方式。"
+            },
+            "offline-pack": {
+                "restart": "重新啟動 Firestone",
+                "title": "離線資料包",
+                "intro": "若你的網路環境無法連線至 Firestone 伺服器，可下載對應語言的資料包並在此匯入。資料包內含遊戲中使用的卡牌、翻譯與數據資料，但不包含圖片。",
+                "outdated": "你目前的卡牌資料停留在 {{date}}（更新檔 {{patch}} 之前）。Firestone 無法下載較新版本，因此可能缺少近期新卡；匯入新版資料包即可解決此問題。",
+                "import": "匯入資料包",
+                "file-type": "Firestone 資料包",
+                "importing": "正在匯入資料包…",
+                "imported": "已匯入 {{date}}（{{language}}）的資料包。請重新啟動 Firestone 以套用。",
+                "up-to-date": "無需匯入：你目前的資料已至少與此資料包（{{date}}，{{language}}）一樣新。",
+                "other-language": "此資料包適用於「{{language}}」，與 Firestone 目前使用的語言不同。請在設定中切換語言，或改為匯入你目前語言的資料包。",
+                "cache-disabled": "停用本機快取時無法匯入資料包。請先關閉上方的「停用本機快取」，再重試一次。",
+                "unreadable": "無法讀取此檔案。請確認檔案是否仍存在，然後再試一次。",
+                "invalid": "此檔案不是有效的 Firestone 資料包。檔案可能不完整：請重新下載後再試一次。",
+                "unsupported-version": "此資料包需要較新版本的 Firestone。請更新應用程式後再試一次。",
+                "write-failed": "無法儲存資料包。請檢查硬碟剩餘空間，然後再試一次。"
+            },
+            "hdt-import": {
+                "title": "從 Hearthstone Deck Tracker 匯入",
+                "intro": "將你的 HDT 對戰紀錄與儲存的牌組匯入至你的 Firestone 帳號。",
+                "guide": "閱讀轉移教學指南",
+                "detect": "掃描預設 HDT 資料夾",
+                "browse": "選擇 HDT 資料夾",
+                "confirm": "匯入對戰紀錄與牌組",
+                "view-all": "載入所有時間紀錄",
+                "sign-in": "請先登入 Firestone，然後重新掃描你的 HDT 資料夾。",
+                "no-data": "找不到可匯入的 HDT 對戰紀錄或牌組。請選擇你的 HDT 資料夾或備份資料夾。",
+                "unknown-dates": "日期未知",
+                "scanning": "正在掃描 HDT 資料夾…",
+                "preview": "將匯入至 {{account}}。共找到 {{games}} 場對戰與 {{decks}} 副牌組（{{range}}）。各模式場數：{{modes}}。已略過對戰：{{skipped}}。無法讀取的檔案：{{files}}。",
+                "failed": "匯入未能完成。請檢查你的帳號狀態與網路連線後再試一次，已儲存的紀錄仍會保留。",
+                "open-replay": "在 HSReplay 中開啟",
+                "won": "勝",
+                "lost": "敗",
+                "tied": "平手",
+                "progress": "已處理 {{saved}}／{{total}} 筆紀錄。",
+                "done": "已新增 {{added}} 筆紀錄（{{existing}} 筆先前已匯入）。已略過對戰：{{skipped}}。無法讀取的檔案：{{files}}。請在對戰紀錄設定中選擇「所有時間」以查看較早以前的對戰。"
             }
         },
         "decktracker": {
@@ -5790,7 +5882,9 @@
                     "cthun-cost-label": "克蘇恩消耗",
                     "hero-attacks-tooltip": "顯示對手英雄在本場對戰的攻擊次數",
                     "cards-discarded-tooltip": "顯示對手在本場對戰捨棄的卡牌數量",
-                    "cthun-cost-tooltip": "顯示『帝國之眼』克蘇恩降低的法力消耗"
+                    "cthun-cost-tooltip": "顯示『帝國之眼』克蘇恩降低的法力消耗",
+                    "yshaarj-titan-bane-label": "『泰坦剋星』亞煞拉懼",
+                    "yshaarj-titan-bane-tooltip": "當對手消耗法力在手下後，顯示還需消耗多少法力在手下才能觸發『泰坦剋星』亞煞拉懼的戰吼"
                 },
                 "size-title": "大小與不透明度",
                 "opacity-title": "不透明度",
@@ -5816,7 +5910,9 @@
                 "legendary-buckets-tooltip": "在競技場與地下競技場中，於對手牌組上顯示推測的傳說組合。選擇「摺疊」仍會顯示標題列，方便在對戰中展開檢視。",
                 "legendary-buckets-label": "競技場傳說組合",
                 "legendary-buckets-expanded": "展開",
-                "legendary-buckets-collapsed": "摺疊"
+                "legendary-buckets-collapsed": "摺疊",
+                "show-card-counts-label": "顯示手牌與牌堆張數",
+                "show-card-counts-tooltip": "在記牌器標題列中顯示手牌張數與牌堆剩餘張數"
             },
             "your-deck": {
                 "ignore-decklist-label": "忽略牌組清單",
@@ -6165,7 +6261,8 @@
                 "show-transformed-info-label": "顯示變形後的卡牌",
                 "show-transformed-info-tooltip": "顯示卡牌變形後的目標卡牌（例如被變形術變為綿羊或妖術變為青蛙時）",
                 "remove-duplicate-in-tooltip-tooltip": "當滑鼠懸停在記牌器的特定卡牌上時（例如列出死亡手下的卡牌），每種卡牌最多僅顯示 1 張，不顯示重複卡牌",
-                "remove-duplicate-in-tooltip-label": "移除提示資訊中的重複項目"
+                "remove-duplicate-in-tooltip-label": "移除提示資訊中的重複項目",
+                "always-show-set-counts-label": "在收藏系列中一律顯示「已擁有」與「金卡」數量"
             },
             "history-show-only-new-cards": "僅顯示新卡牌",
             "pack-stats-show-only-buyable-packs": "僅顯示主要卡牌包",
@@ -6402,7 +6499,9 @@
                 "tavern-stats-tooltip": "將滑鼠懸停在「升級旅店」按鈕上方時，顯示該英雄的推薦升級路線，以及玩家通常升至下一旅店等級的回合。",
                 "leaderboard-as-list-tooltip": "將玩家的名稱、MMR 與旅店等級顯示在可自由拖曳至畫面任何位置的獨立清單中，而非顯示在每位英雄頭像下方。",
                 "leaderboard-as-list-label": "以獨立清單顯示排行榜資訊",
-                "leaderboard-list-size-label": "排行榜清單大小"
+                "leaderboard-list-size-label": "排行榜清單大小",
+                "keep-battle-odds-open-until-next-fight-label": "保持勝率視窗開啟直到下一場戰鬥",
+                "keep-battle-odds-open-until-next-fight-tooltip": "將游標移至勝率上之後，即使移開游標也不會收合，直到得知下一位對手為止"
             },
             "session-widget": {
                 "title": "當前對戰紀錄小工具",
@@ -6614,14 +6713,14 @@
             "constructed": "構築模式",
             "battlegrounds": "英雄戰場",
             "invert-tracker": "反轉記牌器位置",
-            "magnifier-help": "強制固定放大鏡圖示的位置，避免遮擋你的實況畫面。",
+            "magnifier-help": "設定放大鏡圖示在排行榜上的顯示位置，或將其隱藏。",
             "magnifier-user": "觀眾自訂",
             "magnifier-bottom": "底部",
             "widgets": "小工具",
             "minion-list": "手下清單",
             "magnifier-top": "頂端",
             "magnifier-options-help": "觀眾自訂：每位觀眾可自行選擇底部或頂端，預設為底部。「底部」與「頂端」則會強制將其固定於排行榜的該位置。",
-            "page-title": "設定頁面",
+            "page-title": "Firestone 覆疊視窗設定",
             "language": "語言",
             "language-auto": "自動",
             "language-help": "使用你的 Twitch 語言設定；若 Twitch 未提供，則使用瀏覽器語言。",
@@ -6632,8 +6731,97 @@
             "battle-simulator": "戰鬥模擬器",
             "save": "儲存",
             "opponent-tracker": "對手記牌器",
-            "invert-tracker-help": "讓觀眾看到你的記牌器顯示在畫面左側。觀眾仍可自行拖曳移動位置。"
-        }
+            "invert-tracker-help": "讓觀眾看到你的記牌器顯示在畫面左側。觀眾仍可自行拖曳移動位置。",
+            "theme-light": "淺色",
+            "status-checking": "正在檢查 Firestone 是否已連線…",
+            "status-connected": "已連線：Firestone 正在此頻道傳送對戰資料",
+            "status-connected-named": "已連線：{{label}} 正在此頻道傳送對戰資料",
+            "status-last-update": "上次更新於 {{value}} 秒前",
+            "status-unknown": "無法檢查連線狀態。",
+            "not-connected-title": "尚未收到對戰資料。請確認以下三個步驟：",
+            "step-1": "在你開台實況的電腦上{{link}}。",
+            "step-1-link": "安裝 Firestone",
+            "step-2": "在 Firestone 中開啟「設定 › Twitch」，並使用此頻道的 Twitch 帳號登入。",
+            "step-3": "在《爐石戰記》分類下開台並開始一場對戰。",
+            "layout-group": "實況版面配置",
+            "offset-label": "遊戲擷取畫面偏移",
+            "offset-help": "橫向移動卡牌懸停提示的對齊位置。",
+            "offset-help-details": "當你的遊戲擷取畫面未置中時（例如旁邊放了視訊鏡頭欄位），請調整此數值。",
+            "offset-error": "請輸入介於 -40 至 40 之間的數值。",
+            "side-label": "記牌器顯示側",
+            "side-help": "觀眾首次看到你的記牌器時所處的位置。",
+            "side-help-details": "觀眾仍可自行拖曳移動位置。",
+            "side-right": "右側",
+            "side-left": "左側",
+            "magnifier-label": "排行榜放大鏡圖示",
+            "magnifier-help-details": "選擇最不會遮擋你實況畫面的位置。",
+            "magnifier-off": "關閉",
+            "defaults-group": "觀眾預設顯示項目",
+            "mode-hs": "構築對戰",
+            "widget-tracker": "你的記牌器",
+            "widget-tracker-desc": "你的牌組清單，並附帶「複製牌組代碼」按鈕。",
+            "widget-opponent": "對手記牌器",
+            "widget-opponent-desc": "對手已打出的卡牌。",
+            "widget-sim": "戰鬥模擬器",
+            "widget-sim-desc": "上一場戰鬥的勝率、平手與敗率。",
+            "widget-minions-desc": "依旅店等級、手下類型與機制分類的手下清單。",
+            "hovers-group": "實況畫面上的滑鼠懸停效果",
+            "hover-boards": "對手場面",
+            "hover-boards-desc-details": "觀眾可在自己的設定中自由開啟或關閉。",
+            "hover-boards-desc": "將游標移至排行榜肖像時，顯示該玩家最後一次已知的場面。",
+            "defaults-help-details": "新觀眾開啟覆疊視窗時預設看到的內容。每位觀眾仍可在自己的設定中單獨開啟或關閉任何元件。",
+            "hover-cards": "畫面上的卡牌",
+            "hover-cards-desc": "觀眾隨時都能將游標移至畫面上的卡牌，以檢視完整卡牌內容",
+            "shown": "顯示",
+            "hidden": "隱藏",
+            "preview-group": "預覽",
+            "preview-help": "虛線框代表卡牌懸停提示與你的遊戲畫面對齊的位置。",
+            "preview-help-details": "方框代表觀眾首次看到你記牌器時的位置。",
+            "profile-group": "實況主個人資料",
+            "profile-toggle": "向觀眾顯示「實況主數據」按鈕",
+            "profile-desc": "觀眾可點開查看你的階級、今日戰績與近期對戰紀錄。",
+            "profile-desc-details": "預設為關閉",
+            "profile-includes": "面板包含內容",
+            "profile-rank": "階級與 MMR",
+            "profile-today": "今日戰績",
+            "profile-recent": "近期對戰",
+            "profile-modes": "遊戲模式",
+            "profile-preview": "觀眾看到的畫面",
+            "save-idle": "所有變更皆已儲存。",
+            "save-idle-at": "所有變更皆已儲存。上次儲存於 {{time}}。",
+            "save-dirty": "尚有未儲存的變更。",
+            "save-checking": "已傳送至 Twitch，正在確認是否儲存成功…",
+            "save-saved": "已儲存。正在觀看實況的觀眾將在數秒內看到更新。",
+            "save-never": "早於儲存時間紀錄開始之前",
+            "save-unconfirmed": "已傳送，但 Twitch 仍回傳較舊的版本（{{time}}）。請於一分鐘後再試一次儲存。",
+            "save-error": "無法儲存，Twitch 回傳發生錯誤。請稍後再試。",
+            "save-unavailable": "請從你的 Twitch 擴充功能設定開啟此頁面以進行儲存。",
+            "mode-bg": "英雄戰場",
+            "status-waiting": "Firestone 已連結。開始對戰後即會顯示遊戲資訊。"
+        },
+        "settings-title": "覆疊視窗設定",
+        "opponent-hover-buddy-title": "夥伴",
+        "widget-hidden-by-default": "此頻道預設為隱藏",
+        "widget-viewer-choice": "由你自行決定",
+        "widget-use-channel-default": "套用頻道預設值",
+        "show-opponent-board-hover": "滑鼠懸停時顯示對手場面",
+        "show-opponent-board-hover-tooltip": "將游標移至排行榜上的玩家頭像時，顯示該玩家最後一次已知的場面",
+        "stats": {
+            "title": "實況主數據",
+            "loading": "正在載入實況主數據…",
+            "empty": "目前尚無近期對戰可顯示。",
+            "recent": "近期對戰",
+            "average-placement": "平均名次",
+            "top-4": "前四名",
+            "legend": "傳說 {{value}}",
+            "league-rank": "{{league}} {{value}}",
+            "result-won": "勝",
+            "result-lost": "敗",
+            "result-tied": "平",
+            "versus": "對戰 {{value}}"
+        },
+        "copy-deck-code-manual": "你的瀏覽器封鎖了自動複製功能。請選取下方的牌組代碼並手動複製。",
+        "minimize-tracker-tooltip": "將記牌器縮到最小。你可以隨時從實況畫面左側的設定面板重新顯示"
     },
     "website": {
         "battlegrounds": {
@@ -6917,12 +7105,37 @@
                         "general": {
                             "body": "<ul><li>所有卡牌資料：<a href=\"https://static.firestoneapp.com/data/cards/cards_zhTW.gz.json\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://static.firestoneapp.com/data/cards/cards_zhTW.gz.json</code></a><ul><li>將 <code>zhTW</code> 替換為《爐石戰記》支援的其他語言代碼即可存取相應語系版本</li></ul></li></ul>",
                             "title": "一般資料"
+                        },
+                        "usage": {
+                            "title": "使用規範",
+                            "research": "用於學術研究與個人專案時，請先取得授權並註明資料來源為 Firestone。",
+                            "commercial": "請勿將 Firestone 資料用於公開應用程式或商業專案，包括藉此建立你自己的統計資料庫。",
+                            "simulator": "英雄戰場戰鬥模擬器與資料集為各自獨立的資源，保留一切權利。任何重複使用皆須獲得我們的明確書面許可。"
+                        },
+                        "data": {
+                            "title": "可申請的資料項目",
+                            "extracts": "英雄戰場與構築對戰的每日對戰資料匯出檔",
+                            "constructed": "提供牌組與套牌類型統計數據的構築對戰 API 端點",
+                            "battlegrounds": "提供英雄統計數據的英雄戰場 API 端點",
+                            "cards": "卡牌參考資料，包含識別碼、名稱及各地區在地化文字",
+                            "arena": "提供職業與卡牌統計數據的競技場 API 端點"
+                        },
+                        "projects": {
+                            "title": "使用 Firestone 資料的專案",
+                            "invite": "想讓你的專案列在這裡嗎？請傳送你的專案連結，並簡短說明專案如何使用 Firestone 資料。",
+                            "submit-link": "在 Discord 上推薦專案",
+                            "reports": "glormagic 在 X(twitter) 上定期發布的標準與開放規則環境主流報告"
                         }
                     },
                     "title": "開發者資源",
                     "subtitle": "用於數據統計、資訊圖表或個人研究的公開 Firestone API。",
                     "blurb": "用於英雄戰場、決鬥擂台與卡牌資料的公開統計數據 API。",
-                    "intro": "<p>你可以直接使用這些 API 來產製有趣的統計數據、視覺化圖表或個人愛好研究。若你公開發表任何內容，請務必標註資料來源為 Firestone。</p><p>若你想將資料用於公開發佈的應用程式，請先透過 <a href=\"https://discord.gg/FhEHn8w\" target=\"_blank\" rel=\"noopener noreferrer\">Discord</a> 與我聯繫。</p>"
+                    "intro": "<p>你可以直接使用這些 API 來產製有趣的統計數據、視覺化圖表或個人愛好研究。若你公開發表任何內容，請務必標註資料來源為 Firestone。</p><p>若你想將資料用於公開發佈的應用程式，請先透過 <a href=\"https://discord.gg/FhEHn8w\" target=\"_blank\" rel=\"noopener noreferrer\">Discord</a> 與我聯繫。</p>",
+                    "access-subtitle": "如何申請存取 Firestone 資料",
+                    "access-blurb": "查看使用規範，並了解你可以申請哪些《爐石戰記》資料。",
+                    "permission": "使用任何 Firestone API、資料集或其他資源前，請先取得授權。",
+                    "contact": "即使你能直接開啟連結，該資源的存取仍受權限管制。請向 Firestone 維護者說明你的專案內容及所需資料。",
+                    "contact-link": "在 Discord 上申請存取權限"
                 },
                 "setup": {
                     "sections": {
@@ -7029,6 +7242,29 @@
                     "subtitle": "若要兌換 Firestone Premium 折扣碼，請開啟 Premium 頁面、選擇 Tebex 單月訂閱方案，並在「Coupon/Gift Card」（折價券／禮品卡）欄位輸入折扣碼。",
                     "blurb": "在 Tebex 單月訂閱方案中兌換 Premium 折扣碼。",
                     "intro": "<p>如何兌換 Firestone Premium 折扣碼：</p><ul><li>前往 Premium 頁面：<ul><li>在應用程式中，點擊主視窗左下角的「Premium」按鈕（金色愛心圖示），或上方的「升級 Premium」按鈕</li><li>在網站上，點擊上方的「Premium」按鈕</li></ul></li><li>選擇你的訂閱方案：必須選擇 Tebex 上的單月 Premium 方案</li><li>進入 Tebex 頁面後，在「Coupon/Gift Card」（折價券／禮品卡）欄位填入你獲得的折扣碼</li></ul>"
+                },
+                "migrate-from-hearthstone-deck-tracker": {
+                    "title": "如何從 Hearthstone Deck Tracker（HDT）轉移至 Firestone",
+                    "blurb": "將你的 HDT 對戰紀錄與儲存的《爐石戰記》牌組匯入至 Firestone。",
+                    "intro": "<p>使用你的 Hearthstone Deck Tracker 資料夾，將過去的對戰紀錄與儲存的牌組匯入至你的 Firestone 帳號。</p>",
+                    "sections": {
+                        "backup": {
+                            "title": "尋找你的 HDT 資料夾",
+                            "body": "<p>先關閉 HDT。按下 <strong>Windows 鍵 + R</strong>，輸入 <code>%APPDATA%\\HearthstoneDeckTracker</code> 並按下 <strong>Enter</strong>。若你曾將資料設定在其他位置，請開啟該資料夾。</p>"
+                        },
+                        "import": {
+                            "title": "匯入你的對戰紀錄與牌組",
+                            "body": "<ol><li>安裝 <a href='/downloads'>Firestone 桌面版應用程式</a>並登入帳號。</li><li>依序開啟<strong>設定 → 一般 → 資料 → 從 Hearthstone Deck Tracker 匯入</strong>。</li><li>掃描預設資料夾，或選擇你複製過來的 HDT 資料夾。在按下<strong>匯入對戰紀錄與牌組</strong>前，請確認目標帳號、對戰場數、日期範圍與牌組數量。</li><li>開啟對戰紀錄並選擇<strong>所有時間</strong>即可查看較早的對戰；開啟你的個人牌組庫即可找到已匯入的牌組。</li></ol>"
+                        },
+                        "stats": {
+                            "title": "匯入的對戰會如何影響你的數據統計",
+                            "body": "<p>匯入的對戰會保留原本的遊玩日期。上賽季的對戰會顯示在該賽季與所有時間的統計數據中。無法還原日期的對戰則不會計入依日期篩選的統計中。</p>"
+                        },
+                        "hsreplay": {
+                            "title": "開啟儲存在 HDT 中的重播紀錄",
+                            "body": "<p>如果 HDT 存有重播連結，你可以透過對戰重播清單上的<strong>在 HSReplay 中開啟</strong>按鈕，在 HSReplay 上觀看該場對戰。</p>"
+                        }
+                    }
                 }
             },
             "images": {
@@ -8088,7 +8324,7 @@
                 "boards-locked-title": "範例場面為 Premium 會員專屬內容",
                 "see-premium": "了解 Premium 會員",
                 "boards-locked-text": "檢視每個陣容的範例場面。",
-                "cycles-subtitle": "陣容成形後用來買賣過牌的卡牌",
+                "cycles-subtitle": "陣容成形後用來買賣刷牌的卡牌",
                 "addons-subtitle": "陣容成形後實用的搭配卡牌",
                 "not-found": "在目前的篩選條件下，清單中沒有這個陣容。",
                 "premium-lock": "Premium",
@@ -9148,7 +9384,10 @@
         "elemental_deathrattle": "死亡之聲流元素",
         "beast_goldrinn's_blessing": "戈德林的祝福流野獸",
         "aberration_ooze": "汙泥怪流變異怪",
-        "demon_shop_buff": "旅店增益流惡魔"
+        "demon_shop_buff": "旅店增益流惡魔",
+        "murloc_apm": "APM流魚人",
+        "murloc_squirky": "史奎奇流魚人",
+        "neutral_eclectic_musician": "萬象音樂家流"
     },
     "androidDeckTracker": {
         "onboarding": {
@@ -9267,5 +9506,26 @@
             "notificationTitle": "Firestone 追蹤中",
             "restartText": "Firestone 已還原《爐石戰記》僅在啟動時讀取的設定檔。請完全退出《爐石戰記》並重新開啟，以繼續記錄對局資料。"
         }
+    },
+    "bg-discover": {
+        "heading": "陣容",
+        "more": "更多",
+        "CORE": "核心",
+        "owned": "已擁有其他核心卡牌",
+        "oneComp": "屬於 1 個陣容",
+        "manyComps": "屬於 {{count}} 個陣容",
+        "loading": "正在載入陣容…",
+        "missing": "目前此版本尚無陣容資料",
+        "empty": "不屬於任何陣容",
+        "pin": "釘選以在旅店中醒目提示",
+        "unpin": "取消釘選",
+        "less": "顯示較少",
+        "title": "發現",
+        "showWithQuota": "在發現選項中顯示陣容（每日免費 {{count}} 場，Premium 會員無限制）",
+        "limit": "每個選項顯示的陣容數量",
+        "details": "滑鼠懸停時顯示陣容詳情",
+        "all": "全部",
+        "CYCLE": "刷牌",
+        "ADDON": "搭配"
     }
 }
