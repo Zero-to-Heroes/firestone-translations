@@ -469,7 +469,7 @@
             },
             "ftueExperience": {
                 "title": "初次設定",
-                "blurb": "選擇你需要的輔助程度：簡潔版面、推薦預設值，或是啟用所有額外工具。你可以隨時在「設定」中重新觀看導覽。"
+                "blurb": "比較各模式會啟用的功能。想減少小工具並只在需要時獲得輔助，可以試試「平衡」模式。"
             },
             "notificationsScale": {
                 "title": "通知大小",
@@ -713,7 +713,7 @@
             "replays-header": "對戰重播",
             "achievements-header": "成就",
             "collection-header": "我的收藏",
-            "streams-header": "實況直播",
+            "streams-header": "實況主",
             "mailbox-header": "收件匣",
             "mailbox-text-details": "你有 {{value}} 則未讀訊息。",
             "stats-header": "統計數據",
@@ -931,14 +931,14 @@
                 "header-deck-winrate": "牌組勝率",
                 "header-drawn-winrate-tooltip": "對戰中抽到此牌時的獲勝機率",
                 "header-pickrate-impact-tooltip": "在至少獲得 {{value}} 勝的輪次中，此牌的揀選率與其全體平均揀選率的差距",
-                "header-pickrate-high-wins-tooltip": "在至少贏得 {{value}} 勝的輪次中的揀選率",
+                "header-pickrate-high-wins-tooltip": "在至少達成 {{value}} 勝的輪次中的揀選率。",
                 "header-play-on-curve-winrate": "順費打出勝率",
                 "header-play-on-curve-total": "順費打出總次數",
                 "header-play-on-curve-winrate-tooltip": "在當前回合法力剛好等於卡牌消耗法力時順費打出該牌的平均勝率",
                 "header-deck-winrate-tooltip": "放入此牌之牌組的平均勝率",
                 "header-mulligan-winrate": "起手留牌勝率",
                 "header-mulligan-winrate-tooltip": "起手調牌後起始手牌包含此牌時的平均勝率",
-                "header-pickrate-tooltip": "在選牌階段出現此牌時被揀選的機率",
+                "header-pickrate-tooltip": "涵蓋所有勝場數（包含未達 6 勝的輪次）的基礎揀選率。",
                 "header-offered-total": "備選總次數",
                 "header-deck-total-tooltip": "牌組中包含此牌的對戰場次總數",
                 "header-deck-total": "牌組入選總場次",
@@ -954,7 +954,38 @@
                 "header-current-options": "當前選項",
                 "low-data-text": "資料樣本不足。此牌僅在 {{value}} 場對局中出現過，統計數據可能存在偏差。",
                 "header-your-deck": "你的牌組",
-                "header-picked": "揀選率"
+                "header-picked": "揀選率",
+                "standalone": "基礎",
+                "in-package": "組合內",
+                "all-legendaries": "所有傳說卡牌",
+                "legendary": "傳說組合",
+                "package-winrate": "組合勝率",
+                "package-winrate-info": "包含此起始傳說組合的所有對戰勝率。",
+                "deck-winrate-info": "當起始傳說組合不包含此卡牌時，放入該卡牌的牌組勝率。",
+                "pickrate-info": "在達成 6 勝以上的輪次中，起始傳說組合不包含此卡牌時的揀選率。",
+                "pickrate-delta-info": "在達成 6 勝以上的輪次中，組合揀選率減去基礎揀選率。",
+                "since": "拆分數據起始日期",
+                "package-info": "基礎數據已排除起始傳說組合包含此卡牌的輪次。",
+                "compare": "對比組合",
+                "offers": "次出現",
+                "search-package-cards": "搜尋組合內的任何卡牌",
+                "package-games-info": "使用此起始傳說組合進行的總對戰場數。",
+                "close": "關閉",
+                "empty": "沒有符合這些篩選條件的卡牌。",
+                "pickrate": "基礎揀選率",
+                "package-pickrate": "組合揀選率",
+                "winrate-delta": "Δ 勝率",
+                "pickrate-delta": "Δ 揀選率",
+                "legendary-info": "選擇傳說組合名稱以篩選表格。",
+                "winrate-delta-info": "組合勝率減去基礎勝率。",
+                "insufficient": "數據不足",
+                "package-pickrate-info": "在達成 6 勝以上的輪次中，選定此起始傳說組合後再度出現此卡牌時的揀選率。",
+                "games": "場賽局",
+                "deck-winrate": "基礎勝率",
+                "standalone-info": "牌組勝率與揀選率已排除起始傳說組合包含此卡牌的輪次。",
+                "package-games": "賽局數",
+                "no-package-match": "沒有符合這些篩選條件的傳說組合。",
+                "delta-info": "組合數據減去基礎數據。"
             },
             "draft": {
                 "card-drawn-winrate": "抽到勝率",
@@ -963,13 +994,15 @@
                 "locked-premium-info-tooltip": "第 1 次選牌數據向所有使用者免費開放。英雄選擇及後續選牌數據僅供 Premium 會員使用。點此前往訂閱頁面，或至「設定」停用此資訊提示框。",
                 "locked-premium-info": "升級 Premium 解鎖選牌數據",
                 "card-deck-impact": "牌組勝率影響",
-                "card-deck-impact-tooltip": "「牌組勝率影響」為放入該卡牌之牌組原始勝率（{{deckWinrate}}）與該職業整體勝率之間的差距",
+                "card-deck-impact-tooltip": "「牌組影響」為此卡牌的基礎牌組勝率（{{deckWinrate}}）與該職業整體勝率之間的差距。",
                 "card-drawn-impact": "抽到勝率影響",
                 "card-drawn-impact-tooltip": "「抽到勝率影響」為該卡牌原始抽到勝率（{{drawWinrate}}）與該職業整體勝率之間的差距",
                 "remove-locked-premium-info-tooltip": "永久隱藏此功能的提示框",
                 "draft-title": "選牌",
                 "close-tracker-tooltip": "隱藏選牌追蹤器。你可以隨時在「設定」中重新開啟",
-                "no-data-tooltip": "資料不足"
+                "no-data-tooltip": "資料不足",
+                "package-pick-tooltip": "搭配你的「{{legendary}}」傳說組合時，揀選率為 {{rate}}。此卡牌的基礎揀選率為 {{standalone}}。",
+                "package-impact-tooltip": "「牌組影響力」為「{{legendary}}」傳說組合的勝率與該職業整體勝率之間的差距。此卡牌的基礎勝率為 {{standalone}}。"
             },
             "class-tier-list": {
                 "header-hero-name": "英雄名稱",
@@ -3261,6 +3294,29 @@
                 "next": "向左滑動前往下一步",
                 "ok": "我知道了"
             }
+        },
+        "streamers": {
+            "live-only": "僅顯示直播中",
+            "live": "實況中",
+            "wins-losses": "勝敗紀錄",
+            "top-2": "前 2 名",
+            "best-run": "最佳紀錄",
+            "in-progress": "進行中",
+            "vod": "VOD {{value}}",
+            "one-run": "1 輪遊玩",
+            "nobody": "在此期間內，沒有使用 Firestone 的玩家於 Twitch 實況遊玩此模式。",
+            "no-games": "{{name}} 在此期間內沒有實況遊玩此模式。",
+            "just-started": "Firestone 自 {{date}} 起開始記錄實況對戰，所以此處不會顯示更早的場次。",
+            "opt-out": "不要列出我的頻道",
+            "notice-text": "其他玩家將可看見你在 Twitch 直播期間的階級、統計數據與對戰紀錄。未開台時進行的對戰不會顯示。你可以隨時在「設定」>「整合功能」>「Twitch」變更此選項。",
+            "see-my-page": "檢視我的頁面",
+            "run-after-game": "此場對戰後的挑戰",
+            "last-streamed": "上次開台",
+            "one-win": "1 勝",
+            "no-vod": "無 VOD",
+            "notice-title": "你的頻道已列入「實況主」清單",
+            "one-viewer": "1 位觀眾",
+            "no-vod-tooltip": "此 VOD 已過期或未公開發布"
         }
     },
     "turn-timer": {
@@ -3905,17 +3961,25 @@
         "experience": {
             "title": "你希望獲得多少輔助資訊？",
             "simple": {
-                "title": "簡潔俐落",
+                "title": "簡潔",
                 "text": "僅保留核心小工具，讓遊戲畫面盡可能乾淨不雜亂。"
             },
-            "subtitle": "你隨時可以在「設定」中變更，或重新觀看這段引導教學。",
+            "subtitle": "若想在之後變更預設模式，請前往「設定」>「快速設定」>「重新執行設定」。",
             "power": {
-                "title": "完整進階",
+                "title": "進階",
                 "text": "為重度玩家開啟進階設定與更多的輔助覆疊視窗。"
             },
             "recommended": {
                 "title": "推薦配置",
                 "text": "預設的完整體驗，包含常用的覆疊視窗與小工具。強烈推薦擁有 Premium 訂閱的玩家使用。"
+            },
+            "full": {
+                "title": "完整",
+                "text": "新增回合倒數計時器、戰績統計面板與額外的記牌器數據。"
+            },
+            "balanced": {
+                "title": "平衡",
+                "text": "在選擇卡牌或英雄時獲得輔助。"
             }
         },
         "setup-intro": "這段簡短的設定引導能讓你在開始前依個人喜好調整應用程式。",
@@ -3941,13 +4005,46 @@
         },
         "finish": {
             "title": "設定完成！",
-            "experience-simple": "簡潔俐落",
+            "experience-simple": "簡潔",
             "replay-warning": "這會依照你的選擇套用覆疊視窗與小工具的設定。日後你隨時可以在「設定」→「應用程式」→「管理」還原先前的設定。",
-            "text": "你選擇了「{{experience}}」。你隨時可以點選齒輪圖示開啟設定，或在「設定」→「應用程式」→「管理」重新播放這段教學。",
-            "experience-power": "完整進階",
-            "experience-recommended": "推薦配置"
+            "text": "你已選擇「{{experience}}」。",
+            "experience-power": "進階",
+            "experience-recommended": "推薦配置",
+            "experience-balanced": "平衡",
+            "experience-full": "完整"
         },
-        "subtitle-2": "它主要包含兩大核心：能在遊戲中提供即時戰況以協助你做出最佳決策的「遊戲內覆疊視窗」，以及能檢視對戰紀錄、卡牌收藏等詳細數據的「桌面應用程式」。"
+        "subtitle-2": "它主要包含兩大核心：能在遊戲中提供即時戰況以協助你做出最佳決策的「遊戲內覆疊視窗」，以及能檢視對戰紀錄、卡牌收藏等詳細數據的「桌面應用程式」。",
+        "comparison": {
+            "title": "對比預設",
+            "sessions": "競技場與英雄戰場戰績統計",
+            "tavern": "滑鼠移入時顯示旅店數據",
+            "contextual": "依情境顯示",
+            "selected": "目前選擇",
+            "trackers": "核心記牌工具",
+            "timer": "回合倒數計時器",
+            "rates": "牌組與對戰勝率",
+            "back": "返回預設模式",
+            "tribes": "英雄戰場手下種族清單",
+            "actions": "英雄戰場動作次數",
+            "advanced": "進階設定",
+            "limited": "精簡顯示",
+            "feature": "功能",
+            "recommended": "推薦",
+            "arena-discover": "競技場[發現]輔助",
+            "mulligan": "起手換牌建議",
+            "constructed-discover": "構築模式發現輔助",
+            "counters": "計數器",
+            "dark-gifts": "滑鼠移入時顯示黑暗贈禮",
+            "discover": "[發現]輔助",
+            "overview": "起手換牌牌組總覽",
+            "order": "手下打出順序",
+            "standard": "標準",
+            "on": "開啟",
+            "off": "關閉",
+            "arena": "進階競技場卡牌數據"
+        },
+        "skip-balanced": "略過並使用「平衡」模式",
+        "quick-setup": "你可以在 {{path}} 中變更預設模式、選擇語言並調整所有小工具的大小。"
     },
     "new-version": {
         "title": "更新內容 - 版本 {{value}}",
@@ -4279,7 +4376,10 @@
         "unknown-card-drawn": "於第 {{value}} 回合抽出",
         "unknown-card-kept": "起手保留",
         "gift-created-by-unknown": "由其他卡牌衍生",
-        "stolen-away-tooltip": "被對方偷走並在對方控制下死亡。"
+        "stolen-away-tooltip": "被對方偷走並在對方控制下死亡。",
+        "mulligan-pending": "正在進行起手換牌",
+        "mulligan-kept": "保留在起始手牌",
+        "mulligan-replacement": "起手換牌後抽到"
     },
     "battlegrounds": {
         "menu": {
@@ -5145,7 +5245,9 @@
                 "appear-on-live-streams-desc": "將你的實況顯示於 Firestone 的「實況直播」分頁。",
                 "status-nobody-desc": "開始對戰時將自行啟動。",
                 "require-obs-desc": "關閉 OBS Studio 會清除 Twitch 覆疊視窗並暫停由此電腦傳送更新；重新開啟 OBS Studio 即可恢復。",
-                "broadcast-help": "同一時間只能有一個應用程式將對戰資料傳送至你的頻道。如果你同時執行多個程式（例如多位實況主同時在同一個 Twitch 頻道開台），將由最先進入對戰的程式取得傳送權。此列會顯示目前正在傳送資料的程式。"
+                "broadcast-help": "同一時間只能有一個應用程式將對戰資料傳送至你的頻道。如果你同時執行多個程式（例如多位實況主同時在同一個 Twitch 頻道開台），將由最先進入對戰的程式取得傳送權。此列會顯示目前正在傳送資料的程式。",
+                "streamers-list-label": "顯示於「實況主」清單中",
+                "streamers-list-desc": "其他玩家將能在 Firestone 中找到你的頻道，並看見你的階級、統計數據以及直播期間進行的對戰。未開台時的對戰絕不會顯示。關閉此選項即可移除包含過去對戰在內的所有資料。"
             },
             "launch": {
                 "launch-on-game-start-label": "啟動遊戲時同步啟動 Firestone",
@@ -5194,13 +5296,13 @@
                 "launch-on-windows-start-tooltip": "隨 Windows 開機啟動 Firestone 並常駐於系統匣，以便在啟動《爐石戰記》時隨時就緒覆疊視窗。若你從系統匣完全結束程式，進行遊戲前請重新啟動 Firestone。",
                 "notifications-size": "通知大小",
                 "launch-on-windows-start-label": "隨 Windows 開機啟動 Firestone",
-                "replay-ftue-button-label": "重新播放新手導覽",
+                "replay-ftue-button-label": "重新執行設定",
                 "restore-ftue-settings-button-text": "還原",
                 "restore-ftue-settings-button-label": "還原先前設定",
                 "replay-ftue-tooltip": "再次顯示初次安裝設定導覽。選擇熟練度將會更新覆疊視窗設定。",
                 "replay-ftue-button-text": "開始",
                 "restore-ftue-settings-confirmation": "要還原至套用上次新手設定檔之前的設定嗎？",
-                "restore-ftue-settings-tooltip": "還原至上次套用新手設定檔之前的覆疊視窗設定。後續對設定檔所做的變更不會覆蓋此備份。",
+                "restore-ftue-settings-tooltip": "還原至上次套用新手設定檔之前的覆疊視窗設定。",
                 "close-app-on-game-exit-label": "離開遊戲時結束應用程式",
                 "disable-low-memory-rendering-label": "停用低記憶體繪製",
                 "disable-low-memory-rendering-tooltip": "預設情況下，應用程式會以較小的圖形緩衝區繪製視窗與覆疊畫面，在遊戲中可節省約 100 MB 記憶體。若視窗或覆疊畫面顯示異常或滾動不順暢，請開啟此選項。將於下次啟動應用程式時生效。",
@@ -5221,7 +5323,8 @@
                 "beta-updates-label": "Beta 測試版更新",
                 "beta-updates-tooltip": "搶先體驗 Firestone 最新測試版本。關閉此選項即可切回目前的正式穩定版。",
                 "text-font": "文字字型",
-                "number-font": "數字字型"
+                "number-font": "數字字型",
+                "fonts": "字型"
             },
             "localization": {
                 "title": "語系與在地化",
@@ -5275,7 +5378,9 @@
                 "import-settings-button-confirmed-label": "設定匯入成功",
                 "refresh-signed-out": "你必須先登入帳號，才能從伺服器重新下載完整的對戰歷史紀錄。",
                 "keep-local-games-label": "保留本機對戰紀錄",
-                "keep-local-games-tooltip": "重新整理時，保留應用程式中既有、但伺服器上已不存在的對戰紀錄（例如已被自動清除）。關閉此選項將只保留來自伺服器的對戰紀錄，並移除你的本機對戰紀錄。"
+                "keep-local-games-tooltip": "重新整理時，保留應用程式中既有、但伺服器上已不存在的對戰紀錄（例如已被自動清除）。關閉此選項將只保留來自伺服器的對戰紀錄，並移除你的本機對戰紀錄。",
+                "export-widget-positions": "包含遊戲內小工具位置",
+                "import-widget-positions": "還原遊戲內小工具位置"
             },
             "quests": {
                 "title": "任務",
@@ -5511,15 +5616,19 @@
                     "brown": "棕色",
                     "plum": "梅紫色",
                     "magenta": "洋紅色",
-                    "results-hint": "用於勝利、平手與落敗標示，以及由差到佳的數據漸層色彩。"
+                    "results-hint": "用於勝利、平手與落敗標示，以及由差到佳的數據漸層色彩。",
+                    "preview-battle": "英雄戰場",
+                    "preview-history": "最近 10 場對戰",
+                    "preview": "預覽",
+                    "preview-deck": "記牌器"
                 }
             },
             "notifications": {
                 "title": "通知"
             },
             "widgets": {
-                "lock-widgets-tooltip": "鎖定小工具的位置，防止誤觸拖曳移動",
-                "lock-widgets-label": "鎖定小工具位置",
+                "lock-widgets-tooltip": "解鎖後可移動小工具、拖曳邊緣調整大小，或拖曳角落進行縮放。重新鎖定可防止誤觸變更。",
+                "lock-widgets-label": "鎖定小工具位置與大小",
                 "size": "全域小工具大小",
                 "size-tooltiplabel": "全域修改應用程式所有小工具的大小",
                 "card-tooltip-size": "卡牌提示視窗大小",
@@ -5904,15 +6013,21 @@
                 "current-effects-label": "顯示當前效果",
                 "current-effects-tooltip": "啟用後，記牌器頂端會出現專屬區塊，顯示當前影響玩家或牌堆的效果",
                 "width-title": "寬度",
-                "extra-info-label": "額外資訊指示標記",
-                "extra-info-tooltip": "當獲知對手手牌的額外資訊時（如法力消耗降低），在該手牌上顯示提示標記",
+                "extra-info-label": "標示法力消耗降低的卡牌",
+                "extra-info-tooltip": "將滑鼠移入回合標記，即可查看法力消耗變化與「預備」數值",
                 "legendary-buckets-off": "關閉",
                 "legendary-buckets-tooltip": "在競技場與地下競技場中，於對手牌組上顯示推測的傳說組合。選擇「摺疊」仍會顯示標題列，方便在對戰中展開檢視。",
                 "legendary-buckets-label": "競技場傳說組合",
                 "legendary-buckets-expanded": "展開",
                 "legendary-buckets-collapsed": "摺疊",
                 "show-card-counts-label": "顯示手牌與牌堆張數",
-                "show-card-counts-tooltip": "在記牌器標題列中顯示手牌張數與牌堆剩餘張數"
+                "show-card-counts-tooltip": "在記牌器標題列中顯示手牌張數與牌堆剩餘張數",
+                "legendary-buckets-hide-revealed": "隱藏已全部揭露的傳說組合",
+                "cost-number-label": "一律在對手手牌標記下方顯示法力消耗變化",
+                "prepare-number-label": "一律在對手手牌標記下方顯示「預備」數值",
+                "preview-size-label": "關聯卡牌大小",
+                "preview-size-tooltip": "調整卡牌預覽與其圖示的大小",
+                "legendary-buckets-hide-revealed-tooltip": "如果對手牌組中只顯示一個傳說組合，當其中的所有卡牌都已打出或揭露後即予隱藏。"
             },
             "your-deck": {
                 "ignore-decklist-label": "忽略牌組清單",
@@ -6179,7 +6294,9 @@
                 "discovery-zone-label": "[發現]專區",
                 "discovery-zone-tooltip": "啟用後，記牌器將顯示一個新區塊以展示你當前獲得的[發現]選項。這可讓你檢視相關卡牌，並醒目標記與牌堆的連動協同效果",
                 "special-zones-tooltip": "啟用後，記牌器中會顯示一個新區塊，用來追蹤由『背叛者』高佛雷或「伊莉妲‧尋罪者」所處理的卡牌",
-                "special-zones-label": "特殊區域"
+                "special-zones-label": "特殊區域",
+                "follow-cost-order-tooltip": "當「博識者普克爾特」或「法庭裁定」重新排列牌組順序後，在雙方記牌器中優先顯示法力消耗最高的卡牌；當牌組重新洗牌後，便會恢復原本排序。",
+                "follow-cost-order-label": "依牌組法力消耗排序"
             },
             "duels": {
                 "title": "決鬥擂台專屬選項",
@@ -6228,7 +6345,9 @@
             "lobby": {
                 "show-lobby-tracker-tooltip": "在牌組選擇畫面上顯示所選牌組的卡牌清單",
                 "title": "大廳記牌器",
-                "show-lobby-tracker": "顯示大廳記牌器"
+                "show-lobby-tracker": "顯示大廳記牌器",
+                "cards-only": "僅顯示卡牌",
+                "cards-only-warning": "在此檢視模式下會隱藏起手換牌數據。關閉「僅顯示卡牌」即可重新查看。"
             },
             "max-resources-widget": {
                 "always-on": "持續顯示",
@@ -6655,6 +6774,15 @@
             "in-game-sharing": {
                 "description": "只要對方安裝了 Firestone 且啟用了重播檢視器模組，你就能與其分享重播。若要分享重播，只需點選「重播」標籤中的複製連結按鈕即可。"
             }
+        },
+        "quick-setup": {
+            "title": "快速設定",
+            "language": "語言",
+            "language-link": "更多語言設定",
+            "widgets-link": "所有小工具設定",
+            "resize": "一併調整所有小工具大小",
+            "language-keywords": "語言, 地區, 翻譯",
+            "size-keywords": "調整所有小工具大小, 縮放, 太小, 太大, 小工具比例"
         }
     },
     "twitch": {
@@ -9526,6 +9654,13 @@
         "details": "滑鼠移入時顯示陣容詳情",
         "all": "全部",
         "CYCLE": "刷牌",
-        "ADDON": "搭配"
+        "ADDON": "搭配",
+        "showComps": "在發現選項中顯示推薦陣容",
+        "close": "關閉陣容建議",
+        "restore": "你可以隨時在「設定」中重新開啟陣容建議。",
+        "cancel": "取消",
+        "hide": "這次先隱藏",
+        "disable": "關閉發現陣容建議",
+        "quota": "每日免費 {{count}} 場對戰，升級 Premium 即可無限使用"
     }
 }
