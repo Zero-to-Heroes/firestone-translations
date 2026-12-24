@@ -602,7 +602,7 @@
                 "title": "全新传统对战回放查看器"
             },
             "cardTooltipUseCanvasFallback": {
-                "blurb": "当卡牌图片加载失败时，改为绘制卡牌。此功能默认关闭。",
+                "blurb": "当卡牌图片加载失败时，改为绘制卡牌。",
                 "title": "绘制未能加载的卡牌图片"
             },
             "cardsDiscoverAssembleTabs": {
@@ -688,6 +688,18 @@
             "arenaLegendaries": {
                 "title": "竞技场传说",
                 "blurb": "竞技场 > 卡牌 > 传说列出选牌中出现的每张传说，以及其配套卡、选取率和平均胜场。"
+            },
+            "startupLaunchAction": {
+                "title": "启动时自动打开 Battle.net 或《炉石传说》",
+                "blurb": "选择手动启动 Firestone 时打开的页面。"
+            },
+            "bgsUseNewTribeIcons": {
+                "blurb": "在酒馆战棋中切换到新版随从类型图标。",
+                "title": "新版酒馆战棋随从类型图标"
+            },
+            "opponentArenaLegendaryBuckets": {
+                "blurb": "在竞技模式和地下竞技场中，通过对手记牌器查看系统推测的对手传说卡牌组合。",
+                "title": "对手的传说组合"
             }
         },
         "menu": {
@@ -1513,7 +1525,8 @@
                 },
                 "matrix-title": "按对局职业统计胜率",
                 "turn-order-all": "先/后手总计",
-                "cell-tooltip": "{{games}}场对局"
+                "cell-tooltip": "{{games}}场对局",
+                "reset-sort-tooltip": "恢复默认排序"
             },
             "personal-stats-ranking": {
                 "header": "晋级赛"
@@ -1735,7 +1748,8 @@
                     "last-patch": "最新补丁",
                     "past-100": "所有时段的数据",
                     "past-30": "最近30天内",
-                    "all-time": "全部时间"
+                    "all-time": "全部时间",
+                    "current-season": "本赛季"
                 },
                 "tier": {
                     "all-tiers": "不限等级",
@@ -2639,8 +2653,9 @@
             "average-winrate": "平均胜率",
             "copy-deck": "复制套牌",
             "few-games": "对局场数较少",
-            "average-mark-tooltip": "此标记表示 Firestone 用户在该场乱斗中的平均胜率（{{value}}%）",
-            "started": "开始"
+            "average-mark-tooltip": "此标记显示 Firestone 用户在本次乱斗中的平均胜率 ({{value}}%)。",
+            "started": "开始",
+            "no-data": "暂无本期乱斗数据。"
         },
         "lottery": {
             "title": "抽奖点数",
@@ -2790,7 +2805,9 @@
                 "title": "订阅{{plan}}方案",
                 "subscribe-button": "带我前往！",
                 "text": "你将被带往Tebex结账页面完成订阅，该页面会在你的默认浏览器中打开。你可以任意时间在应用中取消订阅。",
-                "text-legacy": "你将被带往Overwolf结账页面完成订阅，该页面会在你的默认浏览器中打开。你可以任意时间在应用中取消订阅。"
+                "text-legacy": "你将被带往Overwolf结账页面完成订阅，该页面会在你的默认浏览器中打开。你可以任意时间在应用中取消订阅。",
+                "checkout-failed": "Firestone 无法打开结账页面。请重试。",
+                "sign-in-required": "请在「设置 > 通用 > 账号」中登录 Firestone，然后重试。如果已登录，请先退出登录。"
             },
             "subscribe-button": "订阅",
             "unsubscribe-button": "取消订阅",
@@ -3843,7 +3860,8 @@
             "player": "本回合还需有{{value}}个友方随从死亡"
         },
         "yshaarj-titan-bane": {
-            "player": "本局对战中还需在随从牌上消耗{{value}}点法力值（已消耗{{spent}}点）"
+            "player": "本局对战中还需在随从牌上消耗{{value}}点法力值（已消耗{{spent}}点）",
+            "opponent": "本局对战中，对手还有{{value}}点法力值可用于随从 (已消耗{{spent}}点)"
         },
         "colossus-of-the-cold": {
             "player": "“冰寒巨人守护者”解冻前，还需在法术牌上消耗{{value}}点法力值（已消耗{{spent}}点）"
@@ -3861,7 +3879,8 @@
         },
         "crash-of-thunder": {
             "player": "你在本回合已施放{{value}}个自然法术。“雷电崩鸣”的法力值消耗为{{cost}}。"
-        }
+        },
+        "possible-legendary-bucket-card": "可能来自传说卡牌组合的卡牌"
     },
     "loading": {
         "hotkey": "使用快捷键查看应用",
@@ -4112,7 +4131,8 @@
             "discovery": "发现",
             "current-effects": "当前效果",
             "void": "虚空",
-            "legendary-bucket": "传说团队 - {{cardName}}"
+            "legendary-bucket": "传说团队 - {{cardName}}",
+            "possible-cards": "可能的卡牌"
         },
         "cards-in-hand-tooltip": "手牌",
         "cards-left-in-deck-tooltip": "牌库",
@@ -4250,7 +4270,11 @@
             "minion-type": "随从类型",
             "minion-types": "随从类型",
             "attack": "攻击力",
-            "health": "生命值"
+            "health": "生命值",
+            "bloodrune": "鲜血",
+            "frostrune": "冰霜",
+            "runes": "符文",
+            "unholyrune": "邪恶"
         },
         "tourist": "游客：{{className}}",
         "burns-in": "{{value}}回合后弃掉",
@@ -4277,7 +4301,8 @@
         "unknown-cards-count": "{{value}}张未知卡牌",
         "unknown-card-kept": "起手保留",
         "gift-created-by-unknown": "由其他卡牌创建",
-        "unknown-card-drawn": "第{{value}}回合抽到"
+        "unknown-card-drawn": "第{{value}}回合抽到",
+        "stolen-away-tooltip": "被另一方玩家夺取，并在其控制下死亡。"
     },
     "battlegrounds": {
         "menu": {
@@ -4728,7 +4753,10 @@
                 "bracket-all": "全部玩家",
                 "stats-for": "{{value}} 的数据。将鼠标悬停在数字上可查看 {{other}}。",
                 "picked": "选取率",
-                "bracket-top-25": "前25%的玩家"
+                "bracket-top-25": "前25%的玩家",
+                "free-games-text": "今天剩余{{value}}次",
+                "free-games-tooltip": "每天可在 {{max}} 场对局中免费查看饰品统计。今天还可查看 {{left}} 场。",
+                "locked-premium-info-tooltip": "每天可在 {{value}} 场对局中免费查看饰品统计。订阅会员即可不限次数查看。"
             },
             "action-count": {
                 "actions-title": "本回合操作数",
@@ -4969,7 +4997,9 @@
     },
     "quests": {
         "quests-completed": "您已完成所有任务",
-        "bloodstones-daily": "每日血石"
+        "bloodstones-daily": "每日血石",
+        "brawl-games": "完成乱斗模式对局即可获得奖励",
+        "brawl-wins": "赢得乱斗模式对局即可获得奖励"
     },
     "settings": {
         "title": "设置",
@@ -5178,18 +5208,38 @@
                 "todo-2": "2. 点击下面的按钮关联您的Twitch账户和Firestone",
                 "todo-3": "3. 调整您的选项： ",
                 "link": "此处",
-                "login-button-text": "使用Twitch登录",
-                "logout-button-text": "取消关联",
+                "login-button-text": "使用 Twitch 登录",
+                "logout-button-text": "登出",
                 "logged-in-as-text": "登录身份：",
                 "configuration-title": "直播设置",
-                "delay-label": "直播延迟（毫秒）",
+                "delay-label": "直播延迟",
                 "delay-label-tooltip": "延迟推流给Twitch的时长。如果您被狙击了，这将很有用",
                 "other-options-title": "其他选项",
                 "appear-on-live-streams-label": "在直播时显示",
                 "appear-on-live-streams-tooltip": "在”直播”选项卡上显示。 此功能仍在开发中，将列出所有正在使用Firestone的主播及其当前游戏模式，并链接到他们的Twitch直播间。",
                 "broadcast-from-this-pc": "用这台电脑直播",
                 "another-pc-sending": "当前正通过另一台电脑在该频道直播。",
-                "sending-overlay": "当前正通过这台电脑直播。"
+                "sending-overlay": "当前正通过这台电脑直播。",
+                "account-title": "账号",
+                "logged-in-as": "当前登录账号",
+                "appear-on-live-streams-desc": "在 Firestone 的「直播」标签页中列出你的直播。",
+                "broadcast-from-this-app": "从这台电脑开播",
+                "broadcast-title": "直播状态",
+                "delay-desc": "延后更新浮窗，使其与直播画面同步。",
+                "install-extension-link": "安装 Firestone 扩展",
+                "install-extension-text": "即可在你的频道中显示浮窗。",
+                "logged-out": "未连接",
+                "logged-out-desc": "连接 Twitch 账号后，Firestone 就能将你的对局数据发送到频道中的扩展。",
+                "require-obs-desc": "关闭 OBS Studio 后，Twitch 浮窗的内容会清空，这台电脑也会暂停发送更新。重新打开 OBS Studio 即可恢复。",
+                "require-obs-label": "仅在 OBS Studio 运行时发送游戏数据",
+                "status-nobody": "未开播",
+                "status-nobody-desc": "开始对局后会自动发送游戏数据。",
+                "status-other-app": "当前由{{label}}发送游戏数据",
+                "status-other-app-unnamed": "当前由另一个 Firestone 实例发送游戏数据",
+                "status-this-app": "此应用正在发送游戏数据：{{label}}",
+                "status-this-app-desc": "观众会看到此应用实时发送的更新。",
+                "broadcast-help": "同一时间只能有一个应用向你的频道发送游戏数据。如果同时运行多个应用 (例如多位主播在同一个 Twitch 频道直播)，最先进入对局的应用会负责发送数据。此处会显示当前正在发送数据的应用。",
+                "status-other-app-desc": "观众目前看到的是那台电脑发送的数据。你可以接管，改由本应用发送。"
             },
             "launch": {
                 "launch-on-game-start-label": "游戏开始时启动 Firestone",
@@ -5261,7 +5311,11 @@
                     "hearthstone": "启动炉石传说",
                     "battle-net": "打开 Battle.net"
                 },
-                "startup-launch-action-label": "启动 Firestone 时"
+                "startup-launch-action-label": "启动 Firestone 时",
+                "beta-updates-label": "Beta 测试版更新",
+                "beta-updates-tooltip": "提前体验 Firestone 的最新测试版。关闭此选项即可返回当前正式版。",
+                "number-font": "数字字体",
+                "text-font": "文本字体"
             },
             "localization": {
                 "title": "本地化",
@@ -5538,7 +5592,7 @@
                 "unlink-battlenet-label": "Battle.net",
                 "unlink-battlenet-tooltip": "取消 Battle.net 与你的 Overwolf Firestone 账户的关联。取消后，每次登录将只显示各自的游戏历史记录。",
                 "link-battlenet-button": "关联",
-                "link-battlenet-tooltip": "请先使用 Overwolf 登录，然后关联 Battle.net。之后您可以使用 Battle.net 登录并刷新您的数据。",
+                "link-battlenet-tooltip": "关联你的 Battle.net 账号后，即可用该账号登录。",
                 "link-battlenet-need-overwolf": "请先使用 Overwolf 登录，然后关联 Battle.net。",
                 "log-out-button": "登出",
                 "sign-in-tooltip": "打开登录页面。",
@@ -5615,6 +5669,44 @@
                 "manage-button": "管理",
                 "manage-label": "广告隐私设置",
                 "title": "隐私"
+            },
+            "hdt-import": {
+                "browse": "选择 HDT 文件夹",
+                "confirm": "导入对局和套牌",
+                "detect": "扫描默认的 HDT 文件夹",
+                "guide": "查看迁移指南",
+                "sign-in": "请在登录 Firestone 后重新扫描 HDT 文件夹。",
+                "title": "从 Hearthstone Deck Tracker 导入",
+                "view-all": "加载全部历史记录",
+                "done": "新增{{added}}条记录，另有{{existing}}条已导入。跳过{{skipped}}场对局，无法读取{{files}}个文件。在历史记录设置中选择「所有时段的数据」即可查看较早的对局。",
+                "failed": "未能完成导入。请检查账号和网络连接，然后重试。已保存的记录会保留。",
+                "lost": "负",
+                "open-replay": "在 HSReplay 上打开",
+                "preview": "将导入到账号 {{account}}。找到{{games}}场对局和{{decks}}副套牌 ({{range}})。各模式对局数为{{modes}}。跳过{{skipped}}场对局，无法读取{{files}}个文件。",
+                "progress": "已处理{{saved}}条记录，共{{total}}条。",
+                "scanning": "正在扫描 HDT 文件夹…",
+                "tied": "平",
+                "unknown-dates": "日期未知",
+                "won": "胜",
+                "intro": "将 HDT 的对局记录和已保存的套牌导入你的 Firestone 账号。",
+                "no-data": "未找到可导入的 HDT 对局记录或套牌。请选择 HDT 数据文件夹或备份。"
+            },
+            "offline-pack": {
+                "file-type": "Firestone 数据包",
+                "import": "导入数据包",
+                "imported": "已导入 {{date}} 的数据包 ({{language}})。重启 Firestone 后即可使用。",
+                "importing": "正在导入数据包…",
+                "invalid": "此文件不是有效的 Firestone 数据包，可能未下载完整。请重新下载后再试。",
+                "other-language": "此数据包的语言为{{language}}，与 Firestone 当前使用的语言不一致。请在设置中切换语言，或导入与当前语言匹配的数据包。",
+                "restart": "重启 Firestone",
+                "title": "离线数据包",
+                "unreadable": "无法读取此文件。请确认文件仍然存在，然后重试。",
+                "unsupported-version": "此数据包需要更新版本的 Firestone。请先更新应用，然后重试。",
+                "up-to-date": "无需导入。你当前的数据与此数据包 ({{date}}，{{language}}) 一样新，或比它更新。",
+                "write-failed": "无法保存数据包。请检查磁盘剩余空间，然后重试。",
+                "cache-disabled": "本地缓存已禁用，无法导入数据包。请关闭上方的「禁用本地缓存」选项，然后重试。",
+                "intro": "如果 Firestone 在你当前的网络下无法连接服务器，请下载对应语言的数据包，并在此处导入。数据包包含卡牌、译文和游戏内使用的数据，不含图片。",
+                "outdated": "你的卡牌数据来自 {{date}}，早于补丁 {{patch}}。Firestone 未能下载更新版本，近期推出的卡牌可能缺失。导入更新的数据包即可解决。"
             }
         },
         "decktracker": {
@@ -5820,7 +5912,9 @@
                     "cards-discarded-tooltip": "显示对手在本局对战中弃掉的卡牌数量",
                     "cthun-cost-label": "克苏恩法力值消耗",
                     "cthun-cost-tooltip": "显示“克苏恩，帝国之眼”降低的法力值消耗",
-                    "hero-attacks-tooltip": "显示对手的英雄在本局对战中攻击的次数"
+                    "hero-attacks-tooltip": "显示对手的英雄在本局对战中攻击的次数",
+                    "yshaarj-titan-bane-label": "亚煞极，泰坦杀神",
+                    "yshaarj-titan-bane-tooltip": "对手消耗法力值使用随从后，显示其还需在随从上消耗多少法力值，才能触发「亚煞极，泰坦杀神」的战吼"
                 },
                 "size-title": "尺寸和透明度",
                 "opacity-title": "透明度",
@@ -5840,7 +5934,9 @@
                 "legendary-buckets-tooltip": "在竞技模式和地下竞技场中，在对手的套牌上显示推测的传说团队。折叠时仍会显示标题，方便在游戏过程中展开查看",
                 "legendary-buckets-collapsed": "折叠",
                 "legendary-buckets-expanded": "展开",
-                "legendary-buckets-off": "关闭"
+                "legendary-buckets-off": "关闭",
+                "show-card-counts-label": "显示手牌和牌库的卡牌数量",
+                "show-card-counts-tooltip": "在记牌器标题栏显示手牌数量和牌库剩余卡牌数量"
             },
             "your-deck": {
                 "ignore-decklist-label": "忽略套牌内容",
@@ -6191,7 +6287,8 @@
                 "show-transformed-info-tooltip": "显示变形后的卡牌（如“变形术”变出的绵羊）",
                 "show-transformed-info-label": "显示变形后的卡牌",
                 "remove-duplicate-in-tooltip-label": "移除提示中的重复项",
-                "remove-duplicate-in-tooltip-tooltip": "当鼠标悬停在记牌器的某些卡牌时，仅显示每张关联卡牌的一份副本（如鼠标悬停在一张与已死亡的随从关联的卡牌时）"
+                "remove-duplicate-in-tooltip-tooltip": "当鼠标悬停在记牌器的某些卡牌时，仅显示每张关联卡牌的一份副本（如鼠标悬停在一张与已死亡的随从关联的卡牌时）",
+                "always-show-set-counts-label": "始终显示收藏中各系列的已拥有卡牌数和金色卡牌数"
             },
             "history-show-only-new-cards": "只显示新卡牌",
             "pack-stats-show-only-buyable-packs": "只显示可购买的卡牌包",
@@ -6430,7 +6527,9 @@
                 "tavern-stats-tooltip": "鼠标悬停在酒馆升级按钮上时，显示适合你所选英雄的升级曲线，以及玩家通常升至下一级酒馆的回合数。",
                 "leaderboard-as-list-label": "在独立列表中显示排行榜信息",
                 "leaderboard-as-list-tooltip": "在一个可移动到屏幕任意位置的独立列表中显示玩家名称、等级积分和酒馆等级，而不显示在各英雄头像下方。",
-                "leaderboard-list-size-label": "排行榜列表尺寸"
+                "leaderboard-list-size-label": "排行榜列表尺寸",
+                "keep-battle-odds-open-until-next-fight-label": "持续显示胜率浮窗，直到下一场战斗开始",
+                "keep-battle-odds-open-until-next-fight-tooltip": "将鼠标悬停在胜率上后，即使移开鼠标，胜率也会保持展开，直到确定下一位对手"
             },
             "session-widget": {
                 "title": "战绩记录小组件",
@@ -7409,8 +7508,33 @@
                         "battlegrounds": {
                             "title": "酒馆战棋",
                             "body": "<ul><li>英雄统计：<code>https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-%tribeSuffix%-%timeSuffix%.gz.json</code><ul><li>例如：\n<a href=\"https://static.zerotoheroes.com/api/bgs/heroes/bgs-global-stats-all-tribes-last-patch.gz.json\" target=\"_blank\" rel=\"noopener noreferrer\">bgs-global-stats-all-tribes-last-patch.gz.json</a></li><li>\n<a href=\"https://github.com/Zero-to-Heroes/cron-build-bgs-hero-stats\" target=\"_blank\" rel=\"noopener noreferrer\">cron-build-bgs-hero-stats</a></li></ul></li><li>完美对局：\n<a href=\"https://static.zerotoheroes.com/api/bgs-perfect-games.json\" target=\"_blank\" rel=\"noopener noreferrer\"><code>https://static.zerotoheroes.com/api/bgs-perfect-games.json</code></a><ul><li>\n<a href=\"https://github.com/Zero-to-Heroes/trigger-publish-bgs-perfect-game\" target=\"_blank\" rel=\"noopener noreferrer\">trigger-publish-bgs-perfect-game</a></li></ul></li><li>任务统计：<code>\nhttps://static.zerotoheroes.com/api/bgs/quests/bgs-global-stats-%timeSuffix%.gz.json</code><ul><li><a href=\"https://github.com/Zero-to-Heroes/cron-build-bgs-hero-stats\" target=\"_blank\" rel=\"noopener noreferrer\">cron-build-bgs-hero-stats</a></li></ul></li></ul>"
+                        },
+                        "data": {
+                            "extracts": "酒馆战棋和构筑模式的每日对局数据导出",
+                            "title": "可申请的数据",
+                            "battlegrounds": "酒馆战棋英雄统计接口",
+                            "constructed": "传统对战的套牌和套牌类型统计接口",
+                            "arena": "竞技模式职业和卡牌统计接口",
+                            "cards": "卡牌参考数据，包括标识符、名称和本地化文本"
+                        },
+                        "usage": {
+                            "commercial": "请勿将 Firestone 数据用于面向公众的应用或商业项目，包括借此建立自己的统计数据库。",
+                            "simulator": "酒馆战棋模拟器独立于这些数据集。我们保留所有权利，任何再使用均须获得我们的明确许可。",
+                            "title": "使用规范",
+                            "research": "如用于研究或个人项目，请先取得许可，并注明数据来源为 Firestone。"
+                        },
+                        "projects": {
+                            "invite": "想在这里展示你的项目？请把项目链接发给我们，并简要说明项目如何使用 Firestone 数据。",
+                            "submit-link": "在 Discord 上推荐项目",
+                            "title": "使用 Firestone 数据的项目",
+                            "reports": "glormagic 在 X 上定期发布的标准和狂野环境报告"
                         }
-                    }
+                    },
+                    "access-subtitle": "如何申请访问 Firestone 数据",
+                    "contact-link": "在 Discord 上申请访问权限",
+                    "permission": "使用任何 Firestone API、数据集或其他资源前，请先取得许可。",
+                    "access-blurb": "查看使用规则，了解可以申请获取哪些《炉石传说》数据。",
+                    "contact": "即使可以打开链接，数据访问仍受限制。请向 Firestone 维护者说明你的项目和所需的数据。"
                 },
                 "setup": {
                     "blurb": "调整 Firestone 设置，将各项功能配置成你喜欢的样子。",
@@ -7505,6 +7629,29 @@
                     "multiple-uses": "<p>部分代码可以多次使用 - 这意味着你可以连续多个月重复兑换。</p>",
                     "subtitle": "要兑换 Firestone 会员代码，请打开“会员”页面，选择 Tebex 的单月订阅方案，然后在“优惠券/礼品卡(Coupon/Gift Card)”栏中输入代码。",
                     "intro": "<p>兑换 Firestone 会员代码的方法：</p><ul><li>前往会员页面：<ul><li>在应用中，点击主窗口左下角的“会员”按钮（金色爱心图标），或点击顶部的“升级会员”按钮</li><li>在网站中，点击顶部的“会员”按钮</li></ul></li><li>选择方案：请选择 Tebex 的单月会员方案</li><li>进入 Tebex 页面后，在“优惠券/礼品卡”栏中输入你收到的代码</li></ul>"
+                },
+                "migrate-from-hearthstone-deck-tracker": {
+                    "sections": {
+                        "backup": {
+                            "body": "<p>关闭 HDT。按下 <strong>Windows 键 + R</strong>，输入 <code>%APPDATA%\\HearthstoneDeckTracker</code>，再按 <strong>回车</strong>。如果你设置了其他数据存放位置，请使用对应的文件夹。</p>",
+                            "title": "找到你的 HDT 文件夹"
+                        },
+                        "import": {
+                            "title": "导入你的对局历史和套牌",
+                            "body": "<ol><li>安装 <a href='/downloads'>Firestone 桌面应用</a>并登录。</li><li>打开 <strong>设置 → 通用 → 数据 → 从 Hearthstone Deck Tracker 导入</strong>。</li><li>扫描默认文件夹，或选择你复制的 HDT 文件夹。核对目标账号、对局数量、日期范围和套牌数量后，点击 <strong>导入对局和套牌</strong>。</li><li>打开对局历史，选择 <strong>全部时间</strong>，即可查看较早的对局。打开个人套牌库即可找到已导入的套牌。</li></ol>"
+                        },
+                        "stats": {
+                            "title": "导入的对局会如何影响统计数据",
+                            "body": "<p>导入的对局会保留原始对局日期。上赛季的对局会计入该赛季和全部时间的统计数据。无法恢复日期的对局不会计入按日期统计的数据。</p>"
+                        },
+                        "hsreplay": {
+                            "body": "<p>如果 HDT 保存了回放链接，你可以点击回放列表中的 <strong>在 HSReplay 上打开</strong> 按钮，在 HSReplay 上查看该场对局。</p>",
+                            "title": "打开 HDT 保存的回放"
+                        }
+                    },
+                    "title": "如何从 Hearthstone Deck Tracker (HDT) 迁移到 Firestone",
+                    "blurb": "将 HDT 中的对局历史和已保存的《炉石传说》套牌导入 Firestone。",
+                    "intro": "<p>你可以通过 Hearthstone Deck Tracker 的数据文件夹，将以往的对局记录和已保存的套牌导入你的 Firestone 账号。</p>"
                 }
             },
             "nav-label": "文档",
@@ -8088,14 +8235,14 @@
             "constructed": "传统对战",
             "general": "通用",
             "language-auto": "自动",
-            "page-title": "配置页面",
+            "page-title": "Firestone 浮窗设置",
             "title": "Firestone 浮窗",
             "horizontal-offset": "水平偏移",
             "invert-tracker": "反转记牌器位置",
             "language": "语言",
             "invert-tracker-help": "将记牌器显示在屏幕左侧，方便观众查看。他们仍可自行移动记牌器。",
             "magnifier-bottom": "底部",
-            "magnifier-help": "固定放大镜图标的位置，避免它遮挡你的直播画面。",
+            "magnifier-help": "设置放大镜图标在排行榜上的位置，也可以隐藏图标。",
             "magnifier": "放大镜图标置顶",
             "magnifier-user": "用户",
             "widgets": "小组件",
@@ -8108,8 +8255,97 @@
             "battle-simulator": "战斗模拟",
             "battlegrounds": "酒馆战棋",
             "horizontal-offset-help": "将鼠标悬停棋盘横向移动。请根据你的捕获区域设置进行调整。",
-            "language-help": "使用你在 Twitch 设置的语言。如果 Twitch 未提供语言，则使用浏览器语言。"
-        }
+            "language-help": "使用你在 Twitch 设置的语言。如果 Twitch 未提供语言，则使用浏览器语言。",
+            "not-connected-title": "尚未收到游戏数据。请完成以下三步：",
+            "offset-error": "请输入 -40 到 40 之间的数值。",
+            "offset-help-details": "游戏采集画面未居中时可使用此设置，例如画面放在摄像头画面栏旁边时。",
+            "offset-label": "游戏采集画面偏移",
+            "status-checking": "正在检查 Firestone 是否已连接…",
+            "status-connected-named": "已连接，{{label}}正在向此频道发送游戏数据",
+            "status-last-update": "上次更新于{{value}}秒前",
+            "status-unknown": "无法检查连接状态。",
+            "status-waiting": "Firestone 已关联。对局开始后会显示游戏信息。",
+            "step-1-link": "安装 Firestone",
+            "step-2": "在 Firestone 中打开「设置 › Twitch」，使用此频道的 Twitch 账号登录。",
+            "step-3": "在《炉石传说》分类下开播，并开始一场对局。",
+            "theme-light": "浅色",
+            "hidden": "隐藏",
+            "hover-boards": "对手阵容",
+            "hover-boards-desc": "将鼠标悬停在排行榜中的玩家头像上，即可查看该玩家最近一次记录的场上阵容。",
+            "hover-boards-desc-details": "观众可以在自己的设置中开启或关闭此功能。",
+            "hover-cards": "画面中的卡牌",
+            "hover-cards-desc": "观众随时可以将鼠标悬停在画面中的卡牌上，查看完整卡牌",
+            "hovers-group": "直播画面中的鼠标悬停功能",
+            "magnifier-label": "排行榜放大镜图标",
+            "magnifier-off": "关闭",
+            "mode-bg": "酒馆战棋",
+            "mode-hs": "经典对战",
+            "preview-group": "预览",
+            "preview-help": "虚线框标出卡牌悬停区域与游戏画面的对齐位置。",
+            "profile-desc": "观众可以查看你的排名、今日战绩和近期对局。",
+            "profile-desc-details": "默认关闭",
+            "profile-group": "主播资料",
+            "profile-includes": "面板包含的内容",
+            "profile-rank": "排名和等级积分",
+            "profile-recent": "近期对局",
+            "profile-today": "今日战绩",
+            "profile-toggle": "向观众显示「主播统计」按钮",
+            "shown": "显示",
+            "side-help-details": "观众仍可自行移动记牌器。",
+            "side-label": "记牌器显示位置",
+            "side-left": "左",
+            "side-right": "右",
+            "widget-minions-desc": "按酒馆等级、随从类型和机制查看随从。",
+            "widget-opponent": "对手记牌器",
+            "widget-opponent-desc": "对手已打出的卡牌。",
+            "widget-sim": "战斗模拟器",
+            "widget-tracker": "你的记牌器",
+            "widget-tracker-desc": "显示你的套牌列表，并提供「复制套牌代码」按钮。",
+            "profile-modes": "游戏模式",
+            "profile-preview": "观众看到的内容",
+            "save-checking": "已发送至 Twitch，正在确认是否保存成功…",
+            "save-dirty": "有尚未保存的更改。",
+            "save-idle": "所有更改均已保存。",
+            "save-idle-at": "所有更改均已保存。上次保存时间为 {{time}}。",
+            "save-never": "开始记录保存时间之前",
+            "save-saved": "已保存。正在观看直播的观众将在几秒内看到更改。",
+            "save-unconfirmed": "设置已发送，但 Twitch 仍返回旧版设置 ({{time}})。请在一分钟后重试保存。",
+            "defaults-group": "观众默认看到的内容",
+            "defaults-help-details": "设置新观众打开浮窗时看到的内容。每位观众仍可在自己的设置中开启或关闭任意组件。",
+            "layout-group": "直播布局",
+            "magnifier-help-details": "请选择最少遮挡直播画面的位置。",
+            "offset-help": "横向移动卡牌的鼠标悬停区域。",
+            "preview-help-details": "方框展示了观众最初看到的记牌器。",
+            "save-error": "Twitch 返回错误，无法保存。请稍后重试。",
+            "save-unavailable": "请从 Twitch 扩展设置中打开此页面，才能保存更改。",
+            "side-help": "设置观众初次看到记牌器时的显示位置。",
+            "status-connected": "已连接，Firestone 正在向此频道发送游戏数据",
+            "step-1": "在用于直播的电脑上 {{link}}。",
+            "widget-sim-desc": "显示上一场战斗的胜、平、负概率。"
+        },
+        "minimize-tracker-tooltip": "最小化记牌器。你可以在直播画面左侧的设置面板中重新显示记牌器",
+        "settings-title": "浮窗设置",
+        "stats": {
+            "average-placement": "平均名次",
+            "empty": "暂无近期对局。",
+            "legend": "传说 {{value}}",
+            "loading": "正在加载主播统计…",
+            "recent": "近期对局",
+            "title": "主播统计",
+            "top-4": "前四",
+            "league-rank": "{{league}} {{value}}",
+            "result-lost": "负",
+            "result-tied": "平",
+            "result-won": "胜",
+            "versus": "对阵{{value}}"
+        },
+        "widget-hidden-by-default": "此频道默认隐藏此组件",
+        "widget-use-channel-default": "使用频道默认设置",
+        "widget-viewer-choice": "由你决定",
+        "copy-deck-code-manual": "浏览器阻止了复制。请选中下方的套牌代码并手动复制。",
+        "opponent-hover-buddy-title": "伙伴",
+        "show-opponent-board-hover": "鼠标悬停时显示对手阵容",
+        "show-opponent-board-hover-tooltip": "将鼠标悬停在排行榜中的玩家头像上，即可查看该玩家最近一次记录的场上阵容"
     },
     "archetype": {
         "mech-rogue": "机械贼",
@@ -9130,7 +9366,10 @@
         "elemental_deathrattle": "亡语流元素",
         "mech_divine_shield": "圣盾流机械",
         "dragon_end_of_turn": "回合结束流龙族",
-        "murloc_spell": "法术流鱼人"
+        "murloc_spell": "法术流鱼人",
+        "murloc_squirky": "滑滑流鱼人",
+        "neutral_eclectic_musician": "多面乐师流",
+        "murloc_apm": "手速流鱼人"
     },
     "androidDeckTracker": {
         "onboarding": {
@@ -9249,5 +9488,26 @@
             "restartTitle": "重启炉石传说",
             "readerTracking": "记牌中"
         }
+    },
+    "bg-discover": {
+        "ADDON": "附加",
+        "CORE": "核心",
+        "CYCLE": "循环",
+        "empty": "不属于任何流派",
+        "heading": "流派",
+        "less": "收起",
+        "limit": "每个选项显示的流派数量",
+        "loading": "正在加载流派…",
+        "manyComps": "用于{{count}}个流派",
+        "more": "更多",
+        "oneComp": "用于1个流派",
+        "owned": "已拥有的其他核心卡牌",
+        "pin": "固定后在酒馆中高亮显示",
+        "title": "发现",
+        "unpin": "取消固定",
+        "all": "全部",
+        "details": "鼠标悬停时显示流派详情",
+        "missing": "暂无当前版本的流派数据",
+        "showWithQuota": "在发现选项上显示流派 (每天可免费使用{{count}}场，订阅会员后不限场次)"
     }
 }
